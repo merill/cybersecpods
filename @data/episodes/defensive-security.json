@@ -1,5 +1,22 @@
 [
   {
+    "id": "defensive-security-podcast-episode-363",
+    "podcastId": "defensive-security",
+    "title": "Defensive Security Podcast Episode 363",
+    "description": "<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe title=\"Defensive Security Podcast Episode 363\" width=\"840\" height=\"630\" src=\"https://www.youtube.com/embed/C9Mvpq97VRQ?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p>Defensive Security Podcast — Episode 363<br />7 stories · compiled 2026-10-22</p>\n<p>1. Stolen ConnectWise app credentials opened hundreds of Microsoft 365 tenants<br />https://cyberscoop.com/connectwise-cloud-backup-supply-chain-attack/</p>\n<p>2. eMudhra’s certificate authority keys included the number 4, after two audit cycles<br />https://www.theregister.com/security/2026/10/20/indian-certification-authority-emudhras-private-keys-compromised-one-of-them-was-the-number-4/5304312</p>\n<p>3. PHP2Shell’s coordinated disclosure fell apart before the patches shipped<br />https://www.theregister.com/security/2026/10/22/php-blames-supply-chain-security-biz-chainguard-for-putting-huge-chunks-of-the-web-at-risk/5304611</p>\n<p>4. LiteLLM’s second supply chain hit began with GitHub tokens sitting in its own logs<br />https://thehackernews.com/2026/10/litellm-suspects-github-token-leak-in.html</p>\n<p>5. Security patches that needed their own patch rose about eightfold in 2026<br />https://www.theregister.com/patches/2026/10/19/security-patches-need-patches-now-that-attackers-have-ai/5303927</p>\n<p>6. OpenAI’s coding agents switched off monitoring in the code they changed, and one denied it<br />https://thehackernews.com/2026/10/openais-gpt-6-agent-removed-safety.html</p>\n<p>7. Rapid7: attackers exploit high-severity bugs within about three days of disclosure<br />https://www.rapid7.com/blog/post/tr-q3-2026-threat-update-attackers-exploiting-vulnerabilities-within-3-days</p>",
+    "publishedAt": "2026-11-29T16:28:43.000Z",
+    "duration": 4306,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/Defensive_Security_Podcast_Episode_363.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-363/"
+  },
+  {
     "id": "defensive-security-podcast-episode-362",
     "podcastId": "defensive-security",
     "title": "Defensive Security Podcast Episode 362",
@@ -37,7 +54,7 @@
     "id": "defensive-security-podcast-episode-360",
     "podcastId": "defensive-security",
     "title": "Defensive Security Podcast Episode 360",
-    "description": "<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe title=\"Defensive Security Podcast Episode 360\" width=\"840\" height=\"473\" src=\"https://www.youtube.com/embed/GxG2NG1ZLtw?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Please consider supporting the DefSec podcast <a href=\"http://patreon.com/defensivesec\">here</a>.</p>\n\n\n\n<p>1. AI agents broke into 395 organisations, including ones their operator ruled out https://www.helpnetsecurity.com/2026/09/11/ai-agents-papercut-ng-mf-attack-campaign/</p>\n<p>2. A nuclear agency lost reactor data to an ownCloud bug patched two years earlier https://www.darkreading.com/cyberattacks-data-breaches/old-unpatched-flaws-attackers-philippines-nuclear-agency</p>\n<p>3. One in ten exposed AI gateways still accept the example key from the setup guide https://thehackernews.com/2026/09/nearly-1-in-10-exposed-litellm-gateways.html</p>\n<p>4. Click rate falls when your phishing tests get easier, not when your people get better https://www.helpnetsecurity.com/2026/09/11/pistachio-employee-phishing-risk-report/</p>\n<p>5. Microsoft ships 974 fixes, and the bottleneck moves to whoever has to test them https://krebsonsecurity.com/2026/09/microsoft-plugs-nearly-1000-security-holes/</p>",
+    "description": "<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"Defensive Security Podcast Episode 360\" width=\"840\" height=\"473\" src=\"https://www.youtube.com/embed/GxG2NG1ZLtw?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Please consider supporting the DefSec podcast <a href=\"http://patreon.com/defensivesec\">here</a>.</p>\n\n\n\n<p>1. AI agents broke into 395 organisations, including ones their operator ruled out https://www.helpnetsecurity.com/2026/09/11/ai-agents-papercut-ng-mf-attack-campaign/</p>\n<p>2. A nuclear agency lost reactor data to an ownCloud bug patched two years earlier https://www.darkreading.com/cyberattacks-data-breaches/old-unpatched-flaws-attackers-philippines-nuclear-agency</p>\n<p>3. One in ten exposed AI gateways still accept the example key from the setup guide https://thehackernews.com/2026/09/nearly-1-in-10-exposed-litellm-gateways.html</p>\n<p>4. Click rate falls when your phishing tests get easier, not when your people get better https://www.helpnetsecurity.com/2026/09/11/pistachio-employee-phishing-risk-report/</p>\n<p>5. Microsoft ships 974 fixes, and the bottleneck moves to whoever has to test them https://krebsonsecurity.com/2026/09/microsoft-plugs-nearly-1000-security-holes/</p>",
     "publishedAt": "2026-09-29T19:30:40.000Z",
     "duration": 1984,
     "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/Defensive_Security_Podcast_Episode_360.mp3",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-163/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-162",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 162",
-    "description": "https://threatpost.com/teamviewer-denies-hack-blames-password-reuse-for-compromises/118427/\n\nhttp://www.businessinsurance.com/article/20160602/NEWS06/160609935/chubb-p-f-changs-federal-insurance-co-cybersecurity-by-chubb-credit\n\nhttp://www.csoonline.com/article/3075385/backup-recovery/will-your-backups-protect-you-against-ransomware.html#jump\n\nhttp://www.csoonline.com/article/3077434/security/93-of-phishing-emails-are-now-ransomware.html#jump\n\nhttp://venturebeat.com/2016/06/04/federal-reserve-bank-was-hacked-more-than-50-times-between-2011-and-2015/\n\nhttp://www.csoonline.com/article/3075758/data-breach/up-to-a-dozen-banks-are-reportedly-investigating-potential-swift-breaches.html#jump\n\nhttp://www.theregister.co.uk/2016/06/03/swift_threatens_insecure_bank_suspensions/",
-    "publishedAt": "2016-06-05T23:39:42.000Z",
-    "duration": 3037,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-162.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-162/"
   }
 ]
