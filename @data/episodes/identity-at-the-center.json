@@ -1,5 +1,22 @@
 [
   {
+    "id": "464-the-authorization-gap-with-prithvi-poreddy",
+    "podcastId": "identity-at-the-center",
+    "title": "#464 - The Authorization Gap with Prithvi Poreddy",
+    "description": "<p>Jim McDonald goes solo with Prithvi Poreddy, a longtime listener and identity practitioner in financial services whose path runs through the World Bank, Deloitte, and four and a half years in workforce identity at Facebook. Prithvi walks through the talk he brought to InfoSec World, The Authorization Gap: When Every API Call Is Valid, But the Outcome Isn't. His example is a support agent capped at $500 per refund that pays out a $2,400 balance in five $480 refunds. Every call was allowed and no human ever approved the total. Jim and Prithvi discuss why daily limits, tighter RBAC, and smaller scopes don't close the gap, how segregation of duties thinking can move from review time to runtime, where the industry stands on agent identity versus authorization, and four steps identity teams can take now, starting with an agent inventory where every agent has a human owner. On the lighter note, Jim asks whether Prithvi expects an age of abundance or is an AI doomer.</p><p><br></p><p><br></p><p>Connect with Prithvi: https://www.linkedin.com/in/pporeddy/</p><p><br></p><p>Connect with us on LinkedIn:</p><p><br></p><p>Jim McDonald: https://www.linkedin.com/in/jimmcdonaldpmp/</p><p><br></p><p>Jeff Steadman: https://www.linkedin.com/in/jeffsteadman/</p><p><br></p><p>Visit the show on the web at http://idacpodcast.com</p><p><br></p><p><br></p><p>00:00 Welcome</p><p>02:10 Prithvi's origin story: from pen testing ambitions to SailPoint</p><p>04:08 What hooked him: identity at scale</p><p>05:33 From APIs to agents: identity now answers what and why</p><p>06:50 The authorization gap explained</p><p>08:44 Green logs, wrong outcomes</p><p>10:01 Why daily limits and fixing the agent aren't enough</p><p>12:20 Where the context gets lost</p><p>13:21 Authorize the task, not the call</p><p>15:32 Agent speed and persistence vs. RBAC and static scopes</p><p>18:42 Applying segregation of duties at runtime</p><p>20:30 Where the industry stands</p><p>24:15 Inventory first, authorization next</p><p>27:48 Four things practitioners can do now</p><p>30:18 Lighter note: age of abundance or doomer?</p><p>36:39 Scarcity, abundance, and what humans still bring</p><p>40:54 Wrap-up</p><p><br></p><p><br></p><p>IDAC, Identity at the Center, Jeff Steadman, Jim McDonald, Prithvi Poreddy, authorization gap, AI agents, agentic AI, agent identity, non-human identity, NHI, authorization, runtime authorization, API security, outcome policy, segregation of duties, toxic combinations, RBAC, least privilege, entitlements, identity governance, workforce identity, InfoSec World, financial services, IAM, identity security</p>",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "duration": 2558,
+    "audioUrl": "https://anchor.fm/s/c5fefcc/podcast/play/129838560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F39b67598-c900-87af-d120-228d0c5ba5bb.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/1976139/1976139-1687984222617-91fa1466c536c.jpg",
+    "episodeNumber": 464,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/identity-at-the-center/episodes/464---The-Authorization-Gap-with-Prithvi-Poreddy-e3sos10"
+  },
+  {
     "id": "463-verify-once-with-kyle-kilcoyne-at-authenticate-2026",
     "podcastId": "identity-at-the-center",
     "title": "#463 - Verify Once with Kyle Kilcoyne at Authenticate 2026",
