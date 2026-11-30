@@ -1,5 +1,22 @@
 [
   {
+    "id": "7ms-750-tales-of-pentest-pwnage-part-93",
+    "podcastId": "7-minute-security",
+    "title": "7MS #750: Tales of Pentest Pwnage - Part 93",
+    "description": "<p>Hey friends! I'm a few days late because of Thanksgiving (blame the turkey and french silk pie, ok?), but I've got a timely tale of pentest pwnage for you. It involves an SMB/LDAP bypass attack that can lead to domain admin dancing – especially when coupled with the <a href= \"https://7minsec.wiki/cmd/windows/schtasks/#queue-up-a-scheduled-task-when-you-have-nt-authoritysystem-privileges\" target=\"_blank\" rel=\"noopener\">schtasks escalation trick</a>. Check out the links below and go try this before the environments you test get patched!</p> <ul> <li><a href= \"https://specterops.io/blog/2026/10/23/ldap-signing-bypass-ntlm-relay/\" target=\"_blank\" rel=\"noopener\">Signing bypass article from SpecterOps</a></li> <li><a href= \"https://blackfield.ch/blog/defeating-enforced-smb-signing/\" target=\"_blank\" rel=\"noopener\">Defeating enforced SMB signing</a></li> <li><a href=\"https://github.com/fortra/impacket/pull/2345\" target= \"_blank\" rel=\"noopener\">Impacket pull request that brings in tooling to abuse SMB/LDAP signing protections</a></li> </ul>",
+    "publishedAt": "2026-11-29T21:59:00.000Z",
+    "duration": 878,
+    "audioUrl": "https://traffic.libsyn.com/secure/7minsec/7MS-750-Tales_of_Pentest_Pwnage-Part_93.mp3?dest-id=1921835",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://7minsec.libsyn.com/7ms-750-tales-of-pentest-pwnage-part-93"
+  },
+  {
     "id": "7ms-749-how-to-succeed-in-business-without-really-crying-part-23",
     "podcastId": "7-minute-security",
     "title": "7MS #749: How to Succeed in Business Without Really Crying – Part 23",
