@@ -1,5 +1,22 @@
 [
   {
+    "id": "atomdrift-malware-scanner-with-thomas-stromberg",
+    "podcastId": "open-source-security",
+    "title": "Atomdrift malware scanner with Thomas Strömberg",
+    "description": "<p dir=\"auto\">Josh chats with Thomas Strömberg about an open source malware scanner he's building called Atomdrift. This is a scanner that is open source, and can find malware in other software. It uses some really clever machine learning models to do this along with some other extremely clever tools. Thomas has clearly thought about this problem a ton. The discussion is fantastic, covers a ton of ground, and explains more about malware scanning than you ever wanted to know.</p> <p dir=\"auto\">The show notes and blog post for this episode can be found at <a href= \"https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift\" rel= \"nofollow\">https://opensourcesecurity.io/2026/2026-11-thomas-atomdrift</a></p>",
+    "publishedAt": "2026-11-30T01:00:00.000Z",
+    "duration": 3219,
+    "audioUrl": "https://traffic.libsyn.com/secure/opensourcesecuritypodcast/2026-11-thomas-atomdrift.mp3?dest-id=542864",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/d/c/c/4/dcc4443617598396a04421dee9605cbd/square-atom.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://opensourcesecuritypodcast.libsyn.com/atomdrift-malware-scanner-with-thomas-strmberg"
+  },
+  {
     "id": "open-source-attestations-with-sivana",
     "podcastId": "open-source-security",
     "title": "Open source attestations with Sivana",

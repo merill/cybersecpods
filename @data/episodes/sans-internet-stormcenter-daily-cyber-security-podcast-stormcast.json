@@ -1,5 +1,22 @@
 [
   {
+    "id": "backdoored-php-obfuscator-realvnc-rce-cve-2026-137738-1password-pcloud-attacks-n",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Backdoored PHP Obfuscator; RealVNC RCE (CVE-2026-137738); 1Password, pCloud Attacks (Nov 30th 2026)",
+    "description": "<br/>\nA backdoored PHP obfuscator at obfuscator.tools plants a file-upload web shell, RealVNC patches a critical pre-auth RCE in UDP connections (CVE-2026-137738), and 1Password and pCloud report password-manager security incidents.<br/>\nBackdoored PHP Obfuscator<br/>\nPatrick Scholing of dnsbunker.org found that the PHP obfuscation site obfuscator.tools returns code that reports the backdoor's URL to the attacker and adds a simple file-upload feature that writes mrz.php. The command-and-control site looks like a construction-company template and may be compromised or a decoy.<br/>\n<a href=\"https://isc.sans.edu/diary/33556\">https://isc.sans.edu/diary/33556</a><br/>\nRealVNC Pre-Authentication RCE (CVE-2026-137738)<br/>\nRealVNC patched a critical pre-authentication memory-safety vulnerability (CVE-2026-137738, CVSS 9.8) in UDP-based connections that can allow remote code execution or a crash in both the server and the client. The company is not aware of exploitation in the wild; TCP-only direct connections are not exposed, and updates are available for Viewer, Server, and related apps.<br/>\n<a href=\"https://help.realvnc.com/hc/en-us/articles/40824627217949-Security-Advisory-UDP-based-connection-vulnerability\">https://help.realvnc.com/hc/en-us/articles/40824627217949-Security-Advisory-UDP-based-connection-vulnerability</a><br/>\nPassword Manager Attacks<br/>\n1Password says an attacker accessed backend systems and copied names and email addresses for a subset of customers; customer vaults were not affected. pCloud confirmed a cyberattack on pCloud Pass that exposed some user email addresses and led to login attempts, which triggered automatic new-device notifications, including for some users who use multi-factor authentication; the company says stored passwords were not compromised.<br/>\n<a href=\"https://1password.com/blog/update-on-nov-2026-security-incident\">https://1password.com/blog/update-on-nov-2026-security-incident</a><br/>\n<a href=\"https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/\">https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/</a><br/>\n<a href=\"https://www.reddit.com/r/pcloud/comments/1y6emos/got_a_new_device_connected_to_pcloud_pass_email/\">https://www.reddit.com/r/pcloud/comments/1y6emos/got_a_new_device_connected_to_pcloud_pass_email/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-11-30T02:00:02.000Z",
+    "duration": 474,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10196.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10196,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10196"
+  },
+  {
     "id": "aggressive-ssh-scanning-from-10916032024-vmware-vmsa-2026-0011-vcenter-auth-bypa",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Aggressive SSH Scanning from 109.160.32.0/24; VMware VMSA-2026-0011 vCenter Auth Bypass (CVE-2026-123903) (Nov 25th 2026)",
