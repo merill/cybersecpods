@@ -1,5 +1,22 @@
 [
   {
+    "id": "appsec-news-roundup-on-secure-architectures-vulns-and-migrating-code-asw-411",
+    "podcastId": "application-security-weekly",
+    "title": "AppSec News Roundup on Secure Architectures, Vulns, and Migrating Code - ASW #411",
+    "description": "<p>AppSec has a lot of advice that's easy to give and hard to follow -- maintain an asset inventory, maintain your software, eliminate tech debt. We go through the news this week to see real-world examples of Anthropic migrating an API from Python to Rust, Apple describing their security architecture for protecting data from a camera and microphone, a Microsoft outage, and more!</p> <p>Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://www.securityweekly.com/asw\">https://www.securityweekly.com/asw</a> for all the latest episodes!</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/asw-411\">https://securityweekly.com/asw-411</a></p>",
+    "publishedAt": "2026-12-01T10:00:00.000Z",
+    "duration": 2803,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/aswaudio/ASW_411_1--9f9d7842-da20-4055-9a3a-a172009a5786--audio-converted--3eedf48a-3fd5-43a7-a2df-e9199ea16104.mp3?dest-id=626765",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/0/3/d/8/03d81e06e4c0777e5f2e77a3093c12a1/BSW_411_Thumbnail_ASW_1920x1920_e7a08345-7b24-4f7c-88be-d66d1a5c4703.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://aswaudio.libsyn.com/appsec-news-roundup-on-secure-architectures-vulns-and-migrating-code-asw-411"
+  },
+  {
     "id": "memory-safety-is-more-than-a-technical-problem-bob-lord-asw-410",
     "podcastId": "application-security-weekly",
     "title": "Memory Safety Is More Than a Technical Problem - Bob Lord - ASW #410",

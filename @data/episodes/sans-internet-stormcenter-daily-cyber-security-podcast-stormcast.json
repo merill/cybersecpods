@@ -1,5 +1,22 @@
 [
   {
+    "id": "php-obfuscator-web-shell-anthropic-post-quantum-review-apple-app-store-spyware-d",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)",
+    "description": "<br/>\nJohannes covers a webshell dropped through a backdoored PHP obfuscator, Anthropic's lattice post-quantum cryptanalysis and the Cryptography Incident Review Group's assessment, and Italian government spyware that sat in Apple's App Store for six months.<br/>\nBackdoored PHP Obfuscator Update<br/>\nAfter the November 30 episode on a backdoored PHP obfuscator that reports victim URLs and accepts file uploads, an attacker early this morning used that backdoor to install a webshell hosted on a compromised Polish church WordPress site. The tooling appears Iranian-themed, but overall more like script-kiddie work, and the operator left an open directory of similar tools and banners apparently meant for hacked pages.<br/>\n<a href=\"https://isc.sans.edu/diary/33556\">https://isc.sans.edu/diary/33556</a><br/>\nAnthropic Lattice Post-Quantum Findings<br/>\nRumors have swirled around a leaked title for an Anthropic paper on lattice-based encryption, the schemes often used for post-quantum cryptography. The independent Cryptography Incident Review Group published an initial assessment on November 30: Anthropic reports a quantum, quasi-polynomial-time attack on certain structured lattice problems, but CIRG says current NIST standards such as ML-KEM and ML-DSA are not practically broken and recommends continuing the post-quantum transition.<br/>\n<a href=\"https://cirg.org/statements/1/\">https://cirg.org/statements/1/</a><br/>\n<a href=\"https://cirg.org/\">https://cirg.org/</a><br/>\nGovernment Spyware in the Apple App Store<br/>\nResearchers found UltraMob, government spyware from Italian company Robco, disguised as the MySupport network-diagnostics app in Apple's official App Store, where it remained for six months until Apple removed it after the report. Government-sponsored spyware has typically relied on zero-day exploits; this case shows malicious software can also pass App Store review, so install only what you need.<br/>\n<a href=\"https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/\">https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-01T02:00:02.000Z",
+    "duration": 305,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10198.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10198,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10198"
+  },
+  {
     "id": "backdoored-php-obfuscator-realvnc-rce-cve-2026-137738-1password-pcloud-attacks-n",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Backdoored PHP Obfuscator; RealVNC RCE (CVE-2026-137738); 1Password, pCloud Attacks (Nov 30th 2026)",

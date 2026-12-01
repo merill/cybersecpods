@@ -1,5 +1,22 @@
 [
   {
+    "id": "dtsr-episode-734-dave-hatter-ai-just-ate-your-software",
+    "podcastId": "down-the-security-rabbithole",
+    "title": "DtSR Episode 734 - Dave Hatter AI Just Ate Your Software",
+    "description": "<p><b>TL;DR: </b>Dave Hatter joins Rafal Los *live* from Queen City Con 2026 in rainy Cincinnatti, OH to talk about what #AI is doing to #software #security. Hint: It's not good. Listen into this interview, and let us know what you think.</p><p><b>Guest:</b></p><ul><li><a href='https://www.linkedin.com/in/davehatter/'>Dave Hatter</a></li></ul><p><b>YouTube Video: </b><a href='https://youtu.be/eC6u-3JOtx0'>https://youtu.be/eC6u-3JOtx0</a></p><p><b>Long Description</b></p><p>Software is eating the world and sometimes it’s doing it with sloppy teeth. From Queen City Con in Cincinnati, Rafal sits down with cybersecurity consultant and “<em>reformed software engineer</em>” Dave Hatter to unpack the abysmal state of software security and why the same failures keep resurfacing, from preventable outages to vulnerabilities we’ve known about for decades.<br/><br/>We dig into the uncomfortable truth behind secure software development: incentives. When teams optimize for speed to market, MVPs, and feature checklists, security and privacy slide to the back of the backlog. Dave explains why so many developers still miss fundamentals like OWASP Top 10, secure-by-design thinking, CIS Controls, and even basics like safe dependency use and SBOM awareness. Then we jump into vibe coding and low-code reality: it’s never been easier to publish an app, and it’s never been easier to publish exposed credentials, shadow IT, and compliance nightmares involving PII, PHI, HIPAA, and CMMC.<br/><br/>From there, the conversation widens to what “bad software” looks like outside laptops. We talk critical infrastructure and operational technology (OT), including attacks that hit refrigeration systems, the risks to water plants, and why incidents like vehicle recalls from faulty updates should change how we think about resilience. We also wrestle with AI: it can help find vulnerabilities and prioritize risk, but it can also help chain exploits faster across the dependency stack that powers most of the internet.<br/><br/>If you care about cybersecurity, secure coding, DevOps, and what happens when everything becomes smart and fragile, hit play. Subscribe, share this with a friend, and leave a review so more builders and defenders find the conversation.</p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2153215/fan_mail/new\">Have something to say? Let's hear it.</a></p><p><a rel=\"payment\" href=\"https://www.buzzsprout.com/2153215/support\">Support the show</a></p><p><em>>>> Please consider clicking the link above to support the show!</em><br/>-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=<br/><b>YouTube home:</b> <a href='https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq'>https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq</a><br/><b>LinkedIn Page:</b> <a href='https://www.linkedin.com/company/down-the-security-rabbithole-podcast/'>https://www.linkedin.com/company/down-the-security-rabbithole-podcast/</a><br/><b>X/Twitter:</b> <a href='https://twitter.com/dtsr_podcast'>https://twitter.com/dtsr_podcast</a></p>",
+    "publishedAt": "2026-12-01T11:00:00.000Z",
+    "duration": 1275,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2153215/episodes/20205449-dtsr-episode-734-dave-hatter-ai-just-ate-your-software.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 734,
+    "seasonNumber": 16,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "dtsr-episode-733-the-ai-tech-debt-apocalypse-is-now",
     "podcastId": "down-the-security-rabbithole",
     "title": "DtSR Episode 733 - The AI Tech Debt Apocalypse is Now",
