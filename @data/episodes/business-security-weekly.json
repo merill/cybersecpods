@@ -1,5 +1,22 @@
 [
   {
+    "id": "best-practices-for-agent-access-as-threats-increase-and-leaders-lost-in-delegati",
+    "podcastId": "business-security-weekly",
+    "title": "Best Practices for Agent Access as Threats Increase and Leaders Lost in Delegation - Oryan Perlmutter - BSW #476",
+    "description": "<p>To move fast, most AI agents inherit a person's or an admin's permissions and run on shared keys that never expire, so they hold far more access than they use, keep running unowned when their builder leaves, and leave no record of which agent did what. What's the best way to solve agent access?</p> <p>Oryan Perlmutter, Head of Research at Oak, joins Business Security Weekly to break down where agent access goes wrong in real enterprise environments and why an agent should never be able to reach more than the person behind it. He'll walk through the practices that fix it:</p> <ol> <li>give every agent its own identity and an accountable owner,</li> <li>right-size access from actual usage,</li> <li>decide each request based on who invoked the agent and why, and</li> <li>replace standing credentials with short-lived, task-scoped access that can be revoked in one click.</li> </ol> <p>Segment Resources:</p> <ul> <li><a rel=\"noopener\" target=\"_blank\" href= \"https://www.oak.id/use-cases/ai-agents-access-governance\">https://www.oak.id/use-cases/ai-agents-access-governance</a></li> </ul> <p>This segment is sponsored by Oak, the Identity Operating System built for the agentic era. Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/oak\">https://securityweekly.com/oak</a> to learn more about them!</p> <p>In the leadership and communications segment, As Threats Intensify, Just 27% of Companies Proactively Use Risk Intelligence, The dark side of leadership, 5 Habits for Keeping Up with an Ever-Increasing Workload, and more!</p> <p>Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://www.securityweekly.com/bsw\">https://www.securityweekly.com/bsw</a> for all the latest episodes!</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/bsw-476\">https://securityweekly.com/bsw-476</a></p>",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "duration": 3532,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/sswaudio/BSW_476_1--2163f128-56a8-45e4-b39e-f5faaf43fcb0--audio-converted--639586a3-6003-45dd-8bd1-7feb84de70c1.mp3?dest-id=406369",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/7/7/f/4/77f45ce0f3465c4e5f2e77a3093c12a1/BSW_476_Thumbnail_BSW_1920x1920_456fbc28-607f-4e89-90a8-2c7ad4ffb5c5.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://sswaudio.libsyn.com/best-practices-for-agent-access-as-threats-increase-and-leaders-lost-in-delegation-oryan-perlmutter-bsw-476"
+  },
+  {
     "id": "ai-agent-collisions-as-dreams-of-1990s-cybersecurity-leads-to-solving-wrong-prob",
     "podcastId": "business-security-weekly",
     "title": "AI Agent Collisions as Dreams of 1990s Cybersecurity Leads To Solving Wrong Problem - James Robinson - BSW #475",

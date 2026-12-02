@@ -1,5 +1,22 @@
 [
   {
+    "id": "anthropic-lattice-crypto-authenticator-ios-crash-raspberry-pi-os-fake-game-cheat",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)",
+    "description": "<br/>\nAnthropic's lattice-cryptography findings are not a practical threat; a Google Authenticator update crashed on iOS 27; Raspberry Pi OS is moving to daily images and optional browsers; JFrog found thousands of Hugging Face Spaces pushing malware as game cheats; and Johannes will step down as Internet Storm Center director at year end.<br/>\nAnthropic Lattice Cryptography Findings Are Not a Practical Threat<br/>\nAnthropic has published research on a new quantum algorithm affecting some lattice-based post-quantum schemes, including Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM) and Module-Lattice-Based Digital Signature Algorithm (ML-DSA). The results do not weaken currently used parameter sets or practical encryption; the Cryptography Incident Review Group (CIRG) sees no immediate operational risk, and the advice is to keep working on cryptographic agility rather than treat this as an emergency.<br/>\n<a href=\"https://isc.sans.edu/diary/33562\">https://isc.sans.edu/diary/33562</a><br/>\nGoogle Authenticator Update Crashes on iOS 27<br/>\nGoogle Authenticator version 5.2.2 crashed on launch for users running iOS 27, blocking access to multi-factor authentication (MFA) codes. Google halted the rollout within a few hours and released version 5.2.3, which fixes the crash and leaves existing codes intact.<br/>\n<a href=\"https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/\">https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</a><br/>\nRaspberry Pi OS Moves to Daily Images and Optional Browsers<br/>\nRaspberry Pi OS will now publish an up-to-date download image daily so new installs already include recent security patches. The first-boot wizard will no longer preinstall Firefox and Chromium; users can install one browser or none, avoiding a large source of vulnerabilities, which matters for uses such as honeypots.<br/>\n<a href=\"https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/\">https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/</a><br/>\nFake Game Cheats Deliver Malware via Hugging Face Spaces<br/>\nJFrog Security Research found more than 3,500 Hugging Face Spaces, linked to about 1,559 GitHub repositories, advertising game cheats that lead to malware, including information stealers. The Spaces were abused as a trusted hosting and advertising platform rather than as malicious models, and Hugging Face has disabled the affected Spaces.<br/>\n<a href=\"https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/\">https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/</a><br/>\nJohannes to Step Down as Internet Storm Center Director<br/>\nDr. Johannes Ullrich will step down as director of the SANS Internet Storm Center at the end of the year. The Stormcast is planned to continue, he will introduce his successor in the middle of the month, and ISC handlers will publish a December diary series reflecting on the Storm Center and its community.<br/>\n<a href=\"https://isc.sans.edu/diary/33564\">https://isc.sans.edu/diary/33564</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-02T02:00:02.000Z",
+    "duration": 450,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10200.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10200,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10200"
+  },
+  {
     "id": "php-obfuscator-web-shell-anthropic-post-quantum-review-apple-app-store-spyware-d",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)",

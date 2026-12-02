@@ -1,5 +1,22 @@
 [
   {
+    "id": "sn-1107-did-ai-crack-quantum-crypto-the-cryptography-incident-review-groups-asse",
+    "podcastId": "security-now",
+    "title": "SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment",
+    "description": "<p>Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Cloudflare's role in blocking harmful content, Steve Gibson and Leo Laporte dig into the gray areas where security, privacy, and ethics collide.</p><ul> \n<li>1Password suffers an employee-triggered breach.</li> \n<li>Linux's Network File System has an RCE vulnerability.</li> \n<li>EDR vendors (and Defender) move out of Windows' kernel.</li> \n<li>A listener asks whether or not there's a port 0.</li> \n<li>The distinction between \"Super\" and \"Artificial\" Intelligence.</li> \n<li>Is there a new reason to consider \"three dumb routers\"</li> \n<li>Does Cloudflare have a moral obligation to block content?</li> \n<li>A listener's Supply Chain Guardian work gets noticed.</li> \n<li>How CA's DROP privacy program protects user information.</li> \n<li>Listeners were able to customize their TVs.</li> \n<li>One listener managed to unbrick his home's heater.</li> \n<li>What's all this about AI cracking security encryption?</li></ul> \n<p>Show Notes - <a href=\"https://www.grc.com/sn/SN-1107-Notes.pdf\">https://www.grc.com/sn/SN-1107-Notes.pdf</a></p> \n<p><strong>Hosts:</strong> <a href=\"https://twit.tv/people/steve-gibson\">Steve Gibson</a> and <a href=\"https://twit.tv/people/leo-laporte\">Leo Laporte</a></p> \n<p>Download or subscribe to <em>Security Now</em> at <a href=\"https://twit.tv/shows/security-now\">https://twit.tv/shows/security-now</a>.</p> \n<p>You can submit a question to <em>Security Now</em> at the <a href=\"https://www.grc.com/feedback.htm\" target=\"_blank\">GRC Feedback Page</a>.</p> \n<p>For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: <a href=\"https://www.grc.com/securitynow.htm\" target=\"_blank\">grc.com</a>, also the home of the best disk maintenance and recovery utility ever written <a href=\"https://www.grc.com/sr/spinrite.htm\" target=\"_blank\">Spinrite 6</a>.</p> \n<p><strong>Join Club TWiT for Ad-Free Podcasts!</strong><br /> \nSupport what you love and get ad-free audio <em>and</em> video feeds, a members-only Discord, and exclusive content. Join today: <a href=\"https://twit.tv/clubtwit\" rel=\"payment\">https://twit.tv/clubtwit</a></p>\n<p><strong>Sponsors:</strong><ul>\n<li><a href=\"http://bitwarden.com/twit\" target=\"_blank\" rel=\"sponsored\">bitwarden.com/twit</a></li>\n<li><a href=\"http://hoxhunt.com/securitynow\" target=\"_blank\" rel=\"sponsored\">hoxhunt.com/securitynow</a></li>\n<li><a href=\"http://threatlocker.com/twit\" target=\"_blank\" rel=\"sponsored\">threatlocker.com/twit</a></li>\n<li><a href=\"http://originhq.com/securitynow\" target=\"_blank\" rel=\"sponsored\">originhq.com/securitynow</a></li>\n</ul></p>",
+    "publishedAt": "2026-12-02T03:51:40.000Z",
+    "duration": 10421,
+    "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/cap/sn_1107/52bd5954-8afc-4f76-9a2a-046476b33039.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/12/863893/hero/SN1107_thumbnail.jpg",
+    "episodeNumber": 1107,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://twit.tv/shows/security-now/episodes/1107"
+  },
+  {
     "id": "sn-1106-artex-agentic-ai-driven-cyberattacks-are-happening-at-scale",
     "podcastId": "security-now",
     "title": "SN 1106: ARTEX - Agentic AI-Driven Cyberattacks Are Happening at Scale",
@@ -321,22 +338,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://twit.tv/shows/security-now/episodes/1088"
-  },
-  {
-    "id": "sn-1087-hallusquatting-ghostapproval-and-gitlost-patch-tuesday-breaks-records",
-    "podcastId": "security-now",
-    "title": "SN 1087: HalluSquatting, GhostApproval & GitLost - Patch Tuesday Breaks Records",
-    "description": "<p>AI is rewriting the rules of cybersecurity, and this week, massive government and private sector moves show just how quickly the stakes are rising. Find out how regulators, attackers, and defenders are all scrambling to keep up as vulnerabilities surface at record speed.</p><ul> \n<li>Europe warns their largest banks to prepare for AI attack.</li> \n<li>The EU launches an action plan for AI Cybersecurity.</li> \n<li>China considers keeping its budget AI to itself.</li> \n<li>The UK's NCSC & GCHQ announce their \"Cyber Shield\".</li> \n<li>CISA is using Mythos to audit U.S. government code.</li> \n<li>Microsoft warns of their upcoming patch flood.</li> \n<li>\"RoguePlanet\" receives an on-the-fly patch.</li> \n<li>An underused mode to kid-proof an iPhone.</li> \n<li>Listener feedback and three new AI attacks</li> \n<li>HalluSquatting, GhostApproval & GitLost</li></ul> \n<p>Show Notes - <a href=\"https://www.grc.com/sn/SN-1087-Notes.pdf\">https://www.grc.com/sn/SN-1087-Notes.pdf</a></p> \n<p><strong>Hosts:</strong> <a href=\"https://twit.tv/people/steve-gibson\">Steve Gibson</a> and <a href=\"https://twit.tv/people/leo-laporte\">Leo Laporte</a></p> \n<p>Download or subscribe to <em>Security Now</em> at <a href=\"https://twit.tv/shows/security-now\">https://twit.tv/shows/security-now</a>.</p> \n<p>You can submit a question to <em>Security Now</em> at the <a href=\"https://www.grc.com/feedback.htm\" target=\"_blank\">GRC Feedback Page</a>.</p> \n<p>For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: <a href=\"https://www.grc.com/securitynow.htm\" target=\"_blank\">grc.com</a>, also the home of the best disk maintenance and recovery utility ever written <a href=\"https://www.grc.com/sr/spinrite.htm\" target=\"_blank\">Spinrite 6</a>.</p> \n<p><strong>Join Club TWiT for Ad-Free Podcasts!</strong><br /> \nSupport what you love and get ad-free audio <em>and</em> video feeds, a members-only Discord, and exclusive content. Join today: <a href=\"https://twit.tv/clubtwit\" rel=\"payment\">https://twit.tv/clubtwit</a></p>\n<p><strong>Sponsors:</strong><ul>\n<li><a href=\"https://blackhat.com/us-26/registration.html?&utm_medium=paid-social&utm_source=twi[…]aign=bh-usa%7Cdelprod2026%7Cawareness%7Cdel%7Cnam%7C&utm_term=\" target=\"_blank\" rel=\"sponsored\">blackhat.com/us-26 and use code TWIT</a></li>\n<li><a href=\"http://arcticwolf.com/trends\" target=\"_blank\" rel=\"sponsored\">arcticwolf.com/trends</a></li>\n<li><a href=\"http://threatlocker.com/twit\" target=\"_blank\" rel=\"sponsored\">threatlocker.com/twit</a></li>\n<li><a href=\"http://XBOW.com\" target=\"_blank\" rel=\"sponsored\">XBOW.com</a></li>\n<li><a href=\"https://www.adaptivesecurity.com/?utm_source=podcast&utm_medium=other&utm_campaign=2026_NA_Podcast_security_now&utm_id=701Rd00000d9YqPIAU\" target=\"_blank\" rel=\"sponsored\">adaptivesecurity.com</a></li>\n<li><a href=\"http://cohesity.com/Resilience\" target=\"_blank\" rel=\"sponsored\">cohesity.com/Resilience</a></li>\n</ul></p>",
-    "publishedAt": "2026-07-15T02:14:03.000Z",
-    "duration": 10131,
-    "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/294/cdn.twit.tv/cap/sn_1087/905a917c-5603-45f9-afea-7ff804497abd.mp3",
-    "videoUrl": null,
-    "imageUrl": "https://elroy.twit.tv/sites/default/files/styles/twit_thumb_720x405/public/images/episodes/2026/07/862170/hero/SN1087_thumbnail.jpg",
-    "episodeNumber": 1087,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://twit.tv/shows/security-now/episodes/1087"
   }
 ]

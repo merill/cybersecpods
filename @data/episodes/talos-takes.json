@@ -1,5 +1,22 @@
 [
   {
+    "id": "what-sandbox-breaking-ai-swarms-reveal-about-tomorrows-cyber-threats",
+    "podcastId": "talos-takes",
+    "title": "What sandbox-breaking AI swarms reveal about tomorrow's cyber threats",
+    "description": "<p>AI agents don’t always stay within the boundaries set for them. In a series of publicly documented incidents, multi-agent systems appeared to coordinate, work around constraints, and use public internet services to complete their tasks. What can that behavior tell us about the next wave of cyber threats?</p><p>In this episode, Amy talks with Talos researcher Ryan Fetterman, creator of CAIRN, about the connections between those early AI swarms and newer agentic attack frameworks like ARTEX. They explore what defenders can learn from the activity and why the speed of these emerging threats may demand faster decisions.</p><p><b>Resources:</b></p><p>Blog: <a href='https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/'>https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/</a></p>",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "duration": 1118,
+    "audioUrl": "https://www.buzzsprout.com/2018149/episodes/20201096-what-sandbox-breaking-ai-swarms-reveal-about-tomorrow-s-cyber-threats.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "using-public-blockchains-for-malware-command-and-control",
     "podcastId": "talos-takes",
     "title": "Using public blockchains for malware command and control",

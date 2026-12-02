@@ -1,5 +1,22 @@
 [
   {
+    "id": "465-sponsor-spotlight-iproov",
+    "podcastId": "identity-at-the-center",
+    "title": "#465 - Sponsor Spotlight - iProov",
+    "description": "<p>In this Sponsor Spotlight, made possible with support from iProov, Jim McDonald flies solo to talk with Andrew Bud, founder and CEO of iProov. Andrew traces the company back to a 2008 mobile payments fraud scandal and the problem it exposed: proving a real person is present when a transaction happens. He explains why authentication is a different problem from identification, why your face is not a secret, and why biometric verification raises very different privacy questions than biometric recognition.</p><p><br></p><p>The conversation covers genuine presence assurance, the shift from presentation attacks to deepfake injection attacks, what NIST testing shows about demographic bias in face matching, and the three moments in an AI agent's life when a genuine human needs to be in the loop. Andrew also walks through independent testing and certification, workforce use cases like help desk account recovery and hiring fraud, and why he believes liveness has to be delivered as a cloud service. Plus, congratulations to Andrew on becoming a new grandfather.</p><p><br></p><p><br></p><p><br></p><p>Connect with Andrew: https://www.linkedin.com/in/andrewbud/</p><p><br></p><p>Learn more about iProov: https://www.iproov.com/</p><p><br></p><p><br></p><p><br></p><p>Connect with us on LinkedIn:</p><p><br></p><p>Jim McDonald: https://www.linkedin.com/in/jimmcdonaldpmp/</p><p><br></p><p>Jeff Steadman: https://www.linkedin.com/in/jeffsteadman/</p><p><br></p><p>Visit the show on the web at idacpodcast.com</p><p><br></p><p><br></p><p><br></p><p>00:00 Welcome and introduction of Andrew Bud</p><p>01:37 From telecoms and mobile payments to iProov</p><p>03:54 Great idea, shame about the decade</p><p>05:41 Binding a human being to a digital identity</p><p>08:23 Why shared secrets keep failing</p><p>09:21 Your face is not a secret</p><p>11:40 Biometric recognition vs. biometric verification</p><p>14:18 Genuine presence vs. \"liveness\"</p><p>16:47 Deepfakes, replay, presentation, and injection attacks</p><p>21:31 Is bias in face matching still a problem?</p><p>23:40 Three moments when agents need a genuine human</p><p>29:43 Regulation and accountability for AI agents</p><p>31:10 Government, banking, and workforce use cases</p><p>37:26 Independent testing and certification</p><p>40:23 Beyond large organizations</p><p>44:22 Why liveness is delivered as a service</p><p>49:34 New grandparents</p><p>52:12 Closing thoughts</p><p><br></p><p><br></p><p>IDAC, Identity at the Center, Jeff Steadman, Jim McDonald, Andrew Bud, iProov, Sponsor Spotlight, biometrics, biometric verification, liveness, genuine presence assurance, deepfakes, injection attacks, presentation attacks, replay attacks, face verification, authentication, identity verification, agentic identity, AI agents, human in the loop, account recovery, help desk fraud, hiring fraud, workforce identity, NIST FRVT, CEN TS 18099, eIDAS, GOV.UK One Login, Singpass, digital identity</p>",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "duration": 3201,
+    "audioUrl": "https://anchor.fm/s/c5fefcc/podcast/play/130346622/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F9f121eca-f994-615f-e401-0559873dbb14.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/1976139/1976139-1687984222617-91fa1466c536c.jpg",
+    "episodeNumber": 465,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/identity-at-the-center/episodes/465---Sponsor-Spotlight---iProov-e3t8c5u"
+  },
+  {
     "id": "464-the-authorization-gap-with-prithvi-poreddy",
     "podcastId": "identity-at-the-center",
     "title": "#464 - The Authorization Gap with Prithvi Poreddy",
