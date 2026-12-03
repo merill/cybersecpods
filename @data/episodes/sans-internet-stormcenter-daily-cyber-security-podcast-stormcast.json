@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-agent-ssh-bruteforcing-nsa-post-quantum-advice-hpe-cop-backdoor-usb2shell-dec",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)",
+    "description": "<br/>\nLenny Zeltser tracks SSH password guessing against AI agent accounts, the NSA urges an immediate move to post-quantum cryptography, HPE patches hard-coded credentials in Networking Central On-Premises, and researchers publish a working USB2Shell Linux exploit.<br/>\nSSH Bots Are Guessing Passwords for AI Agents' Accounts<br/>\nLenny Zeltser used Internet Storm Center Cowrie honeypot data to show how Secure Shell (SSH) attackers now try usernames tied to AI agents. After OpenClaw was named, that username showed up in bruteforce attempts about a month later; Claude now ranks 20th and OpenClaw 84th among the most-tried SSH usernames.<br/>\n<a href=\"https://isc.sans.edu/diary/SSH+Bots+Are+Guessing+Passwords+for+AI+Agents+Accounts/33570\">https://isc.sans.edu/diary/SSH+Bots+Are+Guessing+Passwords+for+AI+Agents+Accounts/33570</a><br/>\nNSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems<br/>\nThe National Security Agency (NSA) advised an immediate transition to post-quantum cryptography (PQC) to protect national security systems, citing responsible disclosure with frontier artificial intelligence companies after recent discoveries. Johannes reads the short statement as a call for cryptographic agility, not evidence that RSA is broken, and says organizations should keep rolling out PQC and maybe accelerate it.<br/>\n<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a><br/>\nMultiple Vulnerabilities in HPE Networking Central On-Premises (COP)<br/>\nHewlett Packard Enterprise (HPE) released an update for Networking Central On-Premises that fixes hard-coded SSH credentials scored 10.0 on the Common Vulnerability Scoring System (CVSS), plus a privilege escalation vulnerability. Johannes believes exploitation is imminent because such backdoors are easy for attackers to work out.<br/>\n<a href=\"https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US#resolution-4\">https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US#resolution-4</a><br/>\nLinux USB Vulnerability CVE-2026-98232<br/>\nUSB2Shell (CVE-2026-98232) is a bug in the Linux SCSI (Small Computer System Interface) core driver that can be triggered just by plugging in a USB drive, with no need to mount it. Researchers showed a working exploit on a stock Debian kernel with a real USB port and address space layout randomization (ASLR) enabled; it can read 64 bytes of kernel stack and overwrite one stack byte, but it does need brief physical access to a USB port.<br/>\n<a href=\"https://usb2shell.com/\">https://usb2shell.com/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-03T02:00:02.000Z",
+    "duration": 439,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10202.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10202,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10202"
+  },
+  {
     "id": "anthropic-lattice-crypto-authenticator-ios-crash-raspberry-pi-os-fake-game-cheat",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)",

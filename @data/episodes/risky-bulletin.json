@@ -1,5 +1,22 @@
 [
   {
+    "id": "srsly-risky-biz-musks-good-business-is-bad-politics",
+    "podcastId": "risky-bulletin",
+    "title": "Srsly Risky Biz: Musk’s good business is bad politics",
+    "description": "<p>Tom Uren and Amberleigh Jack talk about Washington Post claims that Iran’s military used Starlink terminals in its campaign against American forces in the Middle East. SpaceX and the Pentagon deny the allegations, but there is more than a bit of nuance here. Also, SpaceX CEO Elon Musk was furious that the US military was using kamikaze drones and not paying the $25,000 per month aerial use subscription. Squeezing the Department of War for cash may be good for business but it’s bad politics.</p>\n\n<p>They also discuss the coming age of AI disruption. It is inevitable that agentic hacking will result in disruptions and outages, so organisations should get on the front foot to get stakeholders used to the idea.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                 \t</ul>",
+    "publishedAt": "2026-12-03T02:05:42.000Z",
+    "duration": 1283,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SRB193.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": null,
+    "appleEpisodeId": null,
+    "link": "https://risky.biz/SRB193/"
+  },
+  {
     "id": "risky-bulletin-ai-powered-hacks-cripple-government-services",
     "podcastId": "risky-bulletin",
     "title": "Risky Bulletin: AI-powered hacks cripple government services",
@@ -1681,22 +1698,5 @@
     "episodeType": null,
     "appleEpisodeId": null,
     "link": "https://risky.biz/RBNEWS592/"
-  },
-  {
-    "id": "sponsored-how-ai-is-putting-pressure-on-edr",
-    "podcastId": "risky-bulletin",
-    "title": "Sponsored: How AI is putting pressure on EDR",
-    "description": "<p>In this sponsored interview James Wilson chats with Airlock Digital co-founders David Cottingham and Daniel Schell about how attackers are using LLMs to enumerate EDR detections.</p>\n\n<p>LLMs dramatically reduce the time and specialist labour needed to extract rulesets out of EDR products. What once might have taken months of manual reversing can now be accelerated by “burning tokens”. The takeaway is that defenders increasingly need to assume attackers have visibility into how their endpoint security products work.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                    \t<li><a href=\"\"></a></li>\n\t\t\t\t\t\t\t\t\t\t\n                 \t</ul>",
-    "publishedAt": "2026-07-26T22:39:34.000Z",
-    "duration": 1078,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWSSI137.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": null,
-    "appleEpisodeId": null,
-    "link": "https://risky.biz/RBNEWSSI137/"
   }
 ]
