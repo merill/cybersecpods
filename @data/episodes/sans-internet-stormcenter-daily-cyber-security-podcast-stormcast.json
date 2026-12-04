@@ -1,5 +1,22 @@
 [
   {
+    "id": "cowrie-honeypot-fingerprints-countering-ai-with-ai-linux-pmtu-dos-vbulletin-rce-",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
+    "description": "<br/>\nTrevor Renner documents attackers fingerprinting Cowrie SSH honeypots; Cisco Talos uses AI to reconstruct UAT-10147's attack chain from an exposed server; a forged ICMP path-MTU message can deny service on Linux routers; and unauthenticated remote code execution in vBulletin now has a public proof of concept.<br/>\nShell probes exposed a potential honeypot fingerprint<br/>\nSANS.edu intern Trevor Renner describes attackers probing a DShield Cowrie SSH honeypot to determine whether their commands are running in a decoy, including shell arithmetic, process-ID checks, and a file upload followed by a failed permission change. A newer version of Cowrie already answers some of these probes correctly; a semi-interactive honeypot only needs to be good enough, and Cowrie's author continues to release updates.<br/>\n<a href=\"https://isc.sans.edu/diary/%5BGuest%20Diary%5D%20Shell%20probes%20exposed%20a%20potential%20honeypot%20fingerprint/33546\">https://isc.sans.edu/diary/%5BGuest%20Diary%5D%20Shell%20probes%20exposed%20a%20potential%20honeypot%20fingerprint/33546</a><br/>\nCountering AI with AI: Reconstructing UAT-10147 s observed operational attack chain<br/>\nCisco's Talos research team recovered an open directory left behind by UAT-10147, a persistent but not highly sophisticated group whose scanning, including GeoServer and .env requests, matches patterns seen in honeypots. They organized about 15 GB of evidence and over 6,000 files with the help of AI tools; the activity was broad exposure scanning with limited confirmed outcomes.<br/>\n<a href=\"https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/\">https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/</a><br/>\nLinux kernel >= 4.16 IPv4 forwarding: forged ICMP PMTU below min_pmtu is honoured by routers (remote DoS of forwarded DF traffic); GRE silently drops IPv6 below 1280<br/>\nA denial-of-service against Linux routers abuses path MTU (Maximum Transmission Unit) discovery: a spoofed ICMP fragmentation-required message advertising an MTU below 552 bytes is processed even when the packet is only being forwarded, after which the router refuses to send larger packets. Fixes have been posted to the Linux netdev list, and lowering the route minimum PMTU setting can keep the forged messages from being honored; this affects routers, not necessarily endpoints.<br/>\n<a href=\"https://seclists.org/oss-sec/2026/q4/989\">https://seclists.org/oss-sec/2026/q4/989</a><br/>\nUnauthenticated RCE via PHP Insecure Deserialization in vBulletin (CVE-2026-137330)<br/>\nUnauthenticated remote code execution (RCE) in vBulletin, a commercial PHP bulletin board, is a relatively straightforward deserialization vulnerability. It was patched on November 19, about two weeks before this episode, and a complete write-up with proof-of-concept exploits is now public.<br/>\n<a href=\"https://vbulletin2shell.com/\">https://vbulletin2shell.com/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-04T02:30:12.000Z",
+    "duration": 655,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10204.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10204,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10204"
+  },
+  {
     "id": "ai-agent-ssh-bruteforcing-nsa-post-quantum-advice-hpe-cop-backdoor-usb2shell-dec",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)",
