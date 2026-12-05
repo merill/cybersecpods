@@ -1,5 +1,22 @@
 [
   {
+    "id": "did-ai-just-break-encryption-the-nsas-warning-with-maxime-lamothe-brassard-355",
+    "podcastId": "cybersecurity-defenders",
+    "title": "Did AI just break encryption? The NSA's warning with Maxime Lamothe-Brassard [355]",
+    "description": "<p>On December 1 the NSA told organizations to speed up their move to quantum-resistant encryption, after a private briefing from frontier AI labs. The agency says modern encryption is not broken today. This episode covers how worried to be and what to do about it this month.</p><p>Christopher Luft sits down with Maxime Lamothe-Brassard, co-founder and CEO of LimaCharlie, who spent years in the intelligence community before starting the company.</p><p>In this conversation: why the warning landed so differently depending on who delivered it, the Y2K comparison, a short history of encryption from Diffie-Hellman and RSA through the crypto wars, the recent run of AI results in mathematics, P versus NP in plain language, what an intelligence agency does with years of stored encrypted traffic (\"harvest now, decrypt later\"), why post-quantum cryptography is a different approach rather than bigger keys, why AI makes forgotten systems easy to find, and what LimaCharlie is building in response: one view of where older cryptography is still in use across your environment, and AI-driven mitigations for vulnerabilities that have no patch yet.</p><p>Chapters<br>0:00 Intro<br>0:21 The NSA's warning<br>6:08 A short history of encryption<br>8:46 AI and the unsolved problems of mathematics<br>10:04 P versus NP, explained<br>13:05 What if encryption breaks?<br>17:44 How intelligence agencies see it<br>19:11 Harvest now, decrypt later<br>20:28 Post-quantum cryptography<br>24:17 What LimaCharlie is building<br>29:44 Where to start</p><p>Support our show by sharing your favorite episodes with a friend, subscribe, give us a rating or leave a comment on your podcast platform.</p><p>This podcast is brought to you by LimaCharlie, the security infrastructure AI runs on. Start today for free at https://limacharlie.io/</p><p>Subscribe to The Cybersecurity Defenders Podcast on Spotify: https://open.spotify.com/show/6ep00zeY3S8ffZ4o0UeSps</p>",
+    "publishedAt": "2026-12-04T21:18:12.000Z",
+    "duration": 1887,
+    "audioUrl": "https://media.transistor.fm/8bebfa8f/423f8a46.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 355,
+    "seasonNumber": 4,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://share.transistor.fm/s/8bebfa8f"
+  },
+  {
     "id": "intel-chat-japans-yen10b-cyber-fund-apache-http2-rce-60k-github-repos-france-bla",
     "podcastId": "cybersecurity-defenders",
     "title": "Intel Chat: Japan's ¥10B cyber fund, Apache HTTP/2 RCE, 60K GitHub repos, France blames Iran [354]",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "owasp-top-10-part-9-security-logging-and-alerting-failures-or-ep-205",
+    "podcastId": "the-cyber-threat-perspective",
+    "title": "OWASP Top 10 Part 9: Security Logging and Alerting Failures | Ep 205",
+    "description": "<p>Security logging and alerting failures might be the least exciting entry on the OWASP Top 10, but the community keeps voting it back onto the list for a reason. In Part 9 of our OWASP Top 10 series, Brad and Jordan break down why logging matters for both post-incident forensics and real-time detection, what your applications should actually be logging, and why logs nobody is watching are barely better than no logs at all.</p><p><br /></p><p>In this episode:</p><p>- The two jobs of logging: forensics after an incident and catching attacks as they happen</p><p>- Why failed login attempts matter more than successful ones</p><p>- Key security events to log, including email address and MFA changes</p><p>- Protecting logs from tampering, deletion, and injected payloads</p><p>- What to keep out of your logs, like passwords and other sensitive data</p><p>- Building a logging standard before the app is built, and writing it into vendor contracts</p><p>- How standardized formats and timestamps speed up incident correlation</p><p>- War stories: wiping locally stored logs on a healthcare app, a third-party breach that went undisclosed for years, and a SOC client with no application logs to investigate</p><p>Need a web app pen test? Reach out to the SecurIT360 team.</p>",
+    "publishedAt": "2026-12-04T21:38:13.000Z",
+    "duration": 1698,
+    "audioUrl": "https://api.riverside.com/hosting-analytics/media/c2e6fad1b199d578f19e9041957a3f3c3b597bb45a51d8bd79744ea28ec24a81/eyJlcGlzb2RlSWQiOiIyNTI4NzJkOC1jMDc0LTRiYTQtYTVkNy1hY2JkYTU5NTY3OGUiLCJwb2RjYXN0SWQiOiIwMGJkN2RjZS02NWI0LTQ1MWYtYjkxNC01MzY2MmY3MWZiNmUiLCJhY2NvdW50SWQiOiI2YWVhMzg2MzQwYmFhOTNlOTZjZTNjY2EiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxMzFkNzJlMTQ5MGVmOGRmNDNmYWVmL2N5YmVyLXRocmVhdC1wZXJzcGVjdGl2ZS0wZzYxNS0yMDI2LTEyLTRfXzIxLTM4LTE0Lm1wMyJ9.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://hosting-media.riverside.com/media/podcasts/00bd7dce-65b4-451f-b914-53662f71fb6e/logos/67ec1de1-da98-4be9-8f18-98501539796e.jpeg",
+    "episodeNumber": 205,
+    "seasonNumber": 1,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "replay-every-it-team-has-a-joe-or-ep-195",
     "podcastId": "the-cyber-threat-perspective",
     "title": "[Replay] Every IT Team Has a Joe | Ep 195",
