@@ -1,5 +1,22 @@
 [
   {
+    "id": "keycloak-honeypot-gskill-compromise-crypto-updates-for-chrome-and-openssh-dec-07",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
+    "description": "<br/>\nJohannes reports results from a Java4Shell-vulnerable Keycloak honeypot, a compromise of official G.SKILL software downloads, Chrome's plan to distrust ECDSA P-256 certificate authority keys on March 15, 2027, and OpenSSH's change of default ssh-keygen key type from Ed25519 to ECDSA P-384.<br/>\nExposing a Vulnerable Keycloak Server to the Internet<br/>\nJohannes exposed a fully installed, Java4Shell-vulnerable Keycloak authentication server to the internet for nearly two weeks. Of about 30,000 requests, none attempted to exploit Java4Shell (CVE-2026-114938); only four were Keycloak login attempts, and the most common attack targeted a long-exploited ASUS router flaw instead.<br/>\n<a href=\"https://isc.sans.edu/forums/diary/Exposing+a+Vulnerable+Keycloak+Server+to+the+Internet/33576/\">https://isc.sans.edu/forums/diary/Exposing+a+Vulnerable+Keycloak+Server+to+the+Internet/33576/</a><br/>\nG.SKILL website hacked to distribute malware in software downloads<br/>\nA trojanized version of G.SKILL's Trident Z / Ripjaws RGB lighting utility was offered for download on the official G.SKILL website late last week. The company has not issued a statement and the utility is no longer available; download links had been pointed at gskill.cfd, serving an unsigned MSI that runs a JavaScript backdoor through a legitimately signed Twake.exe.<br/>\n<a href=\"https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/\">https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</a><br/>\n<a href=\"https://www.reddit.com/r/cybersecurity/comments/1ycwdnt/official_gskill_serves_hijackloader_malware_as_of/\">https://www.reddit.com/r/cybersecurity/comments/1ycwdnt/official_gskill_serves_hijackloader_malware_as_of/</a><br/>\nCrypto Updates<br/>\nGoogle announced that starting March 15, 2027, Chrome will stop trusting certificate authority keys that use elliptic-curve DSA P-256, which Johannes reads as a hard deadline even for certificates issued before that date. In the OpenSSH development tree, the default ssh-keygen key type has changed from Ed25519 to ECDSA and the default ECDSA size has been raised from 256 to 384 bits; this is not in the current 10.6p2 release.<br/>\n<a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a><br/>\n<a href=\"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</a><br/>\n<a href=\"https://x.com/IntCyberDigest/status/2129580872013844522\">https://x.com/IntCyberDigest/status/2129580872013844522</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-07T02:15:11.000Z",
+    "duration": 480,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10206.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10206,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10206"
+  },
+  {
     "id": "cowrie-honeypot-fingerprints-countering-ai-with-ai-linux-pmtu-dos-vbulletin-rce-",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
