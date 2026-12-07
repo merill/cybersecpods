@@ -1,5 +1,22 @@
 [
   {
+    "id": "466-itdr-101-identity-threat-detection-and-response-explained",
+    "podcastId": "identity-at-the-center",
+    "title": "#466 - ITDR 101: Identity Threat Detection and Response Explained",
+    "description": "<p>In this special edition of Identity at the Center, Jeff and Jim step outside their usual format to deliver a session recorded as part of the CyberRisk Alliance Identity Virtual Summit. Their talk, titled \"Identity Control at Scale: Safeguarding the New Enterprise Core,\" is a 101-level breakdown of Identity Threat Detection and Response (ITDR). They cover what ITDR actually is, how it differs from traditional identity governance and access management, what it looks like day to day, and where organizations typically start when standing it up for the first time. The conversation touches on continuous identity, zero trust, least privilege, non-human identities and service accounts, common pitfalls, and where ITDR is headed next. Thanks to the CyberRisk Alliance for including IDAC in the summit lineup.</p><p><br></p><p>Connect with us on LinkedIn:</p><p><br></p><p>Jim McDonald: https://www.linkedin.com/in/jimmcdonaldpmp/</p><p><br></p><p>Jeff Steadman: https://www.linkedin.com/in/jeffsteadman/</p><p><br></p><p>Visit the show on the web at http://idacpodcast.com</p><p><br></p><p><br></p><p>00:00 - Welcome to the Identity Virtual Summit special edition</p><p>00:41 - Session overview: Identity Control at Scale</p><p>01:19 - What is ITDR?</p><p>03:13 - Why ITDR is emerging as its own discipline now</p><p>06:17 - How ITDR differs from traditional IAM monitoring</p><p>09:01 - The continuous identity mindset</p><p>10:19 - What ITDR covers day to day</p><p>12:37 - Incident response workflows</p><p>15:57 - ITDR, zero trust, and least privilege</p><p>19:12 - The first gap organizations notice</p><p>20:25 - Blind spots in non-human identities and service accounts</p><p>22:44 - Where to start standing up ITDR</p><p>25:19 - Common pitfalls and misconceptions</p><p>27:45 - What's next for ITDR</p><p>28:39 - Closing thoughts and a lighter note</p><p><br></p><p><br></p><p>IDAC, Identity at the Center, Jeff Steadman, Jim McDonald, ITDR, identity threat detection and response, Identity Virtual Summit, CyberRisk Alliance, CRA, zero trust, least privilege, non-human identities, service accounts, continuous identity, identity governance, IAM, session hijacking, credential theft, privilege escalation</p>",
+    "publishedAt": "2026-12-07T10:00:00.000Z",
+    "duration": 1788,
+    "audioUrl": "https://anchor.fm/s/c5fefcc/podcast/play/130377280/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437994211-44100-2-57c1c805cc24e.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/1976139/1976139-1687984222617-91fa1466c536c.jpg",
+    "episodeNumber": 466,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/identity-at-the-center/episodes/466---ITDR-101-Identity-Threat-Detection-and-Response-Explained-e3t9a40"
+  },
+  {
     "id": "465-sponsor-spotlight-iproov",
     "podcastId": "identity-at-the-center",
     "title": "#465 - Sponsor Spotlight - iProov",
