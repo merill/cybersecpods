@@ -1,5 +1,22 @@
 [
   {
+    "id": "dtsr-episode-735-ai-asymmetry-as-an-inevitability-in-cybersecurity",
+    "podcastId": "down-the-security-rabbithole",
+    "title": "DtSR Episode 735 - AI Asymmetry as an Inevitability in CyberSecurity",
+    "description": "<p><b>TL;DR:</b> Part 2 of 2 featuring Will Gragido, Justin Elze, and the fabulous Gabrielle Hempel on AI asymmetry. We ask \"what happens when the defender timeline collapses to near-zero?\" - a real question about tooling, automation, and defender opportunity in the reality of AI-driven attacks.</p><p><b>Guets:</b></p><ul><li><a href='https://www.linkedin.com/in/gabrielle-hempel/'>Gabrielle Hempel</a></li><li><a href='https://www.linkedin.com/in/justinelze/'>Justin Elze</a></li><li><a href='https://www.linkedin.com/in/gragido/'>Will Gragido</a></li></ul><p><b>YouTube Video: </b><a href='https://youtu.be/T0dDn7YTcDc'>https://youtu.be/T0dDn7YTcDc</a></p><p><b>Description</b></p><p>AI is making cyberattacks feel less like a heist and more like a physics problem: once the process is automated, the timeline collapses. We dig into why the recent wave of agentic AI security tooling on the offensive side (think ARTEX-style frameworks and fast, model-driven decision loops) changes what “fast enough” means for defenders, especially when attackers can probe countless internet-facing assets and turn forgotten web apps into real entry points.<br/><br/>We also get brutally honest about why many security teams fall behind, even with strong SIEM, EDR, and monitoring. The bottleneck is often operations: alerts waiting in queues, slow triage, hesitant remediation, and sprawling environments that are too hard to control. From there, we talk about practical defense-in-depth moves that are suddenly back in fashion, such as shrinking the external footprint, turning the dial back up on WAF and IPS, and focusing on cost imposition rather than perfection.<br/><br/>Then we tackle the most uncomfortable topic: the push for “fully autonomous SOC” platforms. We break down why that promise makes defenders nervous, how a single bad automated decision can cause a company-wide outage, and why liability and governance are not ready for machines making unfettered calls. If you care about AI cybersecurity, SOC automation, agentic attacks, and what it takes to narrow the attacker advantage, this conversation is for you. Subscribe, share it with a teammate, and leave us a review. What part of your security operations would you automate first?</p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2153215/fan_mail/new\">Have something to say? Let's hear it.</a></p><p><a rel=\"payment\" href=\"https://www.buzzsprout.com/2153215/support\">Support the show</a></p><p><em>>>> Please consider clicking the link above to support the show!</em><br/>-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=<br/><b>YouTube home:</b> <a href='https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq'>https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq</a><br/><b>LinkedIn Page:</b> <a href='https://www.linkedin.com/company/down-the-security-rabbithole-podcast/'>https://www.linkedin.com/company/down-the-security-rabbithole-podcast/</a><br/><b>X/Twitter:</b> <a href='https://twitter.com/dtsr_podcast'>https://twitter.com/dtsr_podcast</a></p>",
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "duration": 2846,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2153215/episodes/20233018-dtsr-episode-735-ai-asymmetry-as-an-inevitability-in-cybersecurity.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 735,
+    "seasonNumber": 16,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "dtsr-episode-734-dave-hatter-ai-just-ate-your-software",
     "podcastId": "down-the-security-rabbithole",
     "title": "DtSR Episode 734 - Dave Hatter AI Just Ate Your Software",

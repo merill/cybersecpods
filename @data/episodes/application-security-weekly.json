@@ -1,5 +1,22 @@
 [
   {
+    "id": "building-confidence-in-automation-to-build-defenses-against-attackers-omer-cohen",
+    "podcastId": "application-security-weekly",
+    "title": "Building Confidence in Automation to Build Defenses Against Attackers - Omer Cohen - ASW #412",
+    "description": "<p>Orgs have struggled to implement and maintain basic security practices for decades. Those challenges get highlighted every time there's a shift in attacker tooling and techniques, from the ancient Metasploit to modern bug bounties to so-called \"machine speed\" agent-driven attacks. Omer Cohen shares his experience using agents to establish a system that helps defend an org, from running pentests to conducting security reviews to optimizing the CI/CD pipeline. It's a practitioner's perspective that shows how a small team can get ahead of those basic security principles and manage a mature cybersecurity environment.</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/asw-412\">https://securityweekly.com/asw-412</a></p>",
+    "publishedAt": "2026-12-08T10:00:00.000Z",
+    "duration": 3982,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/aswaudio/ASW_412_1--76ad7368-0e57-4760-a49c-99eb62c3b4c0--audio-converted--3bb44ffa-d54a-47bc-844a-ba01fd4639f2.mp3?dest-id=626765",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/a/a/8/b/aa8b41ed96ff66fd5f2e77a3093c12a1/ASW_412_Thumbnail_ASW_1920x1920_44d54030-3bee-4ecf-b7c9-739834f376ec.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://aswaudio.libsyn.com/building-confidence-in-automation-to-build-defenses-against-attackers-omer-cohen-asw-412"
+  },
+  {
     "id": "appsec-news-roundup-on-secure-architectures-vulns-and-migrating-code-asw-411",
     "podcastId": "application-security-weekly",
     "title": "AppSec News Roundup on Secure Architectures, Vulns, and Migrating Code - ASW #411",

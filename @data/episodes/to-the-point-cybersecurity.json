@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-agents-are-now-the-richest-identity-target-with-jason-lancaster",
+    "podcastId": "to-the-point-cybersecurity",
+    "title": "AI Agents Are Now the Richest Identity Target with Jason Lancaster",
+    "description": "<p>An AI agent's access is the user's own access, bundled into a single place and rarely rotated. Jason Lancaster, Chief Investigations Officer at SpyCloud, explains why that has made agent credentials one of the richest targets available, and how he limits what his own agents can reach.</p> <p>AI is also changing how cybercrime gets investigated. Lancaster explains how language models let his team chase connections buried several steps deep in the data, leads that used to take too long to be worth following. He is clear that every finding has to show its work, because an analyst who cannot explain how the system reached an answer cannot defend it to a CISO or a board.</p> <p>For links and resources discussed in this episode, please visit our show notes at https://www.forcepoint.com/poscast/ai-agents-richest-identity-target</p>",
+    "publishedAt": "2026-12-08T13:30:00.000Z",
+    "duration": 2436,
+    "audioUrl": "https://traffic.libsyn.com/secure/cybersecuritytothepointpodcast/E392_-_Jason_Lancaster_mixdown.mp3?dest-id=770037",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/6/c/2/b/6c2b419c392d77b2a04421dee9605cbd/E392_-_Jason_Lancaster_mixdown.jpg",
+    "episodeNumber": 392,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://www.forcepoint.com/podcast/ai-agents-richest-identity-target"
+  },
+  {
     "id": "quantum-breaks-more-than-encryption-with-eddy-zervigon",
     "podcastId": "to-the-point-cybersecurity",
     "title": "Quantum Breaks More Than Encryption with Eddy Zervigon",
@@ -5081,22 +5098,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://www.forcepoint.com/govpodcast/e72"
-  },
-  {
-    "id": "the-intersection-of-ai-and-cybersecurity",
-    "podcastId": "to-the-point-cybersecurity",
-    "title": "The Intersection Of AI And Cybersecurity",
-    "description": "<p>The intersection of AI and cybersecurity with Steve Orrin, CTO of Intel Federal. For links and resources discussed in this episode, please visit our show notes at <a href= \"https://www.forcepoint.com/govpodcast/e71\">https://www.forcepoint.com/govpodcast/e71</a></p>",
-    "publishedAt": "2020-03-24T12:00:00.000Z",
-    "duration": 1543,
-    "audioUrl": "https://traffic.libsyn.com/secure/cybersecuritytothepointpodcast/E071_AI_and_Cybersecurity_mixdown.mp3?dest-id=770037",
-    "videoUrl": null,
-    "imageUrl": "https://static.libsyn.com/p/assets/2/f/8/d/2f8dda468906e531/E071_AI_and_Cybersecurity_mixdown.jpg",
-    "episodeNumber": 71,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://www.forcepoint.com/govpodcast/e71"
   }
 ]
