@@ -1,5 +1,22 @@
 [
   {
+    "id": "feynman-method-for-cryptographic-attacks",
+    "podcastId": "security-cryptography-whatever",
+    "title": "Feynman Method for Cryptographic Attacks",
+    "description": "<p>HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT</p><p>The NSA says to move to post-quantum crypto immediately, because Anthropic/OpenAI disclosed attacks in deployed classical crypto. Looks like 256-bit elliptic curves are now weaker than RSA-2048, and nobody thinks a quantum computer is involved (because they don’t exist yet). David and Thomas skipped the Big Ten championship to work through what we know, what we don’t, and what to rotate first.</p><p>\"I stare at your public key, I think real hard, and out pops your private key. Feynman method for cryptographic attacks.\"</p><p>\"If this plays out the way we sort of think it’s gonna play out, this is the biggest thing that’s happened in our career.\"</p><p>\"Our merch store is currently broken, so you can’t buy merch. We’re being told someone calculated a discrete log and killed it.\"</p><p>\"As a vulnerability researcher, this is fucking amazing. This is the best thing that’s ever happened. I am a pig in shit right now.\"</p><p>Transcript: https://securitycryptographywhatever.com/2026/12/08/feynman-method-for-cryptographic-attacks/</p><p>Chapters:</p><p>00:00 intro<br/>01:19 the nsa december 2 statement<br/>04:58 cnsa guidance demotes p256 below rsa 2048<br/>08:08 frontier lab disclosures<br/>12:51 what n to the one third means<br/>15:35 menezes, pollard rho and index calculus<br/>24:32 botched disclosure and conflicting takes<br/>28:49 the anthropic lattice attack nothingburger<br/>31:31 wireguard and tailscale<br/>33:36 tls handshakes and the web pki<br/>37:50 signal, bitcoin, dnssec, pgp<br/>40:30 prioritizing rotation and wrap-up</p><p>Links:</p><p>- https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF<br/>- https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities<br/>- https://www.anthropic.com/news/joint-statement-cryptography<br/>- https://openai.com/index/joint-statement-recent-advances-cryptography/<br/>- https://words.filippo.io/nsa-advisory/<br/>- https://scottaaronson.blog/?p=10379<br/>- https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf<br/>- https://blog.google/security/keeping-https-connections-safe-in-chrome/<br/>- https://chromium-review.googlesource.com/c/chromium/src/+/8845209<br/>- https://eprint.iacr.org/2015/1018.pdf<br/>- https://eprint.iacr.org/2016/382.pdf<br/>- https://www.linkedin.com/in/alfredmenezes/recent-activity/all/<br/>- https://cryptopals.com/sets/8/challenges/58.txt<br/>- https://cirg.org/statements/1/<br/>- https://en.wikipedia.org/wiki/DKIM<br/>- https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/<br/>- https://www.benkuhn.net/thinkrealhard/</p><p><br/>\"Security Cryptography Whatever\" is hosted by <a href='https://twitter.com/durumcrustulum'>Deirdre Connolly</a> (@durumcrustulum), <a href='https://twitter.com/tqbf'>Thomas Ptacek</a> (@tqbf), and <a href='https://twitter.com/dadrian'>David Adrian</a> (@dadrian)</p>",
+    "publishedAt": "2026-12-08T05:00:00.000Z",
+    "duration": 2572,
+    "audioUrl": "https://www.buzzsprout.com/1822302/episodes/20240353-feynman-method-for-cryptographic-attacks.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 4,
+    "seasonNumber": 6,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "java4shell-with-thai-duong-and-bruce-dang",
     "podcastId": "security-cryptography-whatever",
     "title": "Java4Shell With Thai Duong And Bruce Dang",
