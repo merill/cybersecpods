@@ -1,5 +1,22 @@
 [
   {
+    "id": "recovery-is-the-new-resilience-ai-agents-guardrails-and-clean-backups",
+    "podcastId": "hacker-valley-studio",
+    "title": "Recovery Is the New Resilience: AI Agents, Guardrails, and Clean Backups",
+    "description": "<p>Nine seconds. That’s all it took for an AI agent to wreck a production database. As companies give AI agents more access to critical systems, what happens when a simple mistake moves at machine speed? Recorded at Commvault SHIFT in Nashville, Ron Eddings sits down with Woon Jung, CTO of Clumio Cloud Recover, to unpack the risks of AI agents operating with excessive permissions and why recovery readiness matters as much as prevention.</p>\n<p>Woon explains why a backup is only the start: teams need to rehearse disaster recovery, understand their recovery-point objectives, and restore precisely the data that was affected instead of rolling back everyone. He breaks down Clumio Cloud Recover’s Backtrack approach to granular DynamoDB recovery, how MCP brings recovery into developer workflows, and how Threat Detect can help identify potentially compromised recovery points. They also explore Clumio Cloud Recover’s plans for broader cloud support and an AI copilot that brings hard-won recovery expertise into the disaster recovery war room.</p>\nImpactful Moments\n<p>00:00 - Opening<br>\n00:27 - Introduction: Recovery Is the New Resilience<br>\n00:41 - Nine Seconds to Wreck a Production Database<br>\n04:24 - The Danger of Giving AI Your Own Credentials<br>\n05:14 - Why Fast Innovation Needs a Seatbelt<br>\n05:58 - Backups Aren’t Enough: Practice Your Recovery<br>\n07:15 - Using AI Agents and MCP to Recover Lost Data<br>\n09:24 - Why Database Recovery Isn’t Just One Button<br>\n12:52 - Precision Recovery: Restore Only What You Need<br>\n14:58 - Building Better Products as a Developer at Heart<br>\n16:12 - In a Disaster, Slow Down and Test<br>\n18:00 - Essential Guardrails: Backups, Permissions, and Access<br>\n19:24 - Threat Detect: Finding a Clean Recovery Point<br>\n23:08 - What’s Next for Clumio Cloud Recover: Cloud Expansion and Security<br>\n23:51 - Turning Smart AI into Experienced Recovery AI<br>\n25:09 - An AI Copilot in the Disaster Recovery War Room<br>\n25:59 - Closing Remarks</p>\nLinks\n<p>Learn more about Commvault: <a href='https://www.commvault.com'>https://www.commvault.com</a> </p>\n<p>Check out our upcoming events: <a href='https://www.hackervalley.com/livestreams'>https://www.hackervalley.com/livestreams</a> </p>\n<p>Love Hacker Valley Studio? Pick up some swag: <a href='https://store.hackervalley.com'>https://store.hackervalley.com</a> </p>\n<p>Become a sponsor of the show: <a href='https://hackervalley.com/work-with-us/'>https://hackervalley.com/work-with-us/</a> </p>\n<p>Explore Clumio Cloud Recover’s solutions: <a href='https://www.clumio.com/'>https://www.clumio.com/</a></p>",
+    "publishedAt": "2026-12-09T16:43:10.000Z",
+    "duration": 1613,
+    "audioUrl": "https://mcdn.podbean.com/mf/web/m3ijt8d2pzrmt9na/HVS26_EP454_Commvault_SHIFT_Woon_6debf.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 454,
+    "seasonNumber": 6,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://HackerValleyStudio.podbean.com/e/recovery-is-the-new-resilience-ai-agents-guardrails-and-clean-backups/"
+  },
+  {
     "id": "why-ai-powered-phishing-is-getting-harder-to-detect",
     "podcastId": "hacker-valley-studio",
     "title": "Why AI-Powered Phishing Is Getting Harder to Detect",

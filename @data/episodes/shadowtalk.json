@@ -1,5 +1,22 @@
 [
   {
+    "id": "post-ai-cryptography-why-the-post-quantum-clock-just-sped-up",
+    "podcastId": "shadowtalk",
+    "title": "Post-AI Cryptography: Why the Post-Quantum Clock Just Sped Up",
+    "description": "<p>December’s federal advisories raised an awkward question for security leaders: how do you move faster when officials haven’t publicly named the affected algorithms? On ShadowTalk, John Dilgen and Tehman Tariq explain why the answer starts with knowing what your organization already trusts.</p><p>From public-facing certificates to the systems that sign software and firmware updates, they walk through what to inventory, which signing systems to prioritize, and what to do about equipment that can’t be upgraded.</p><p><b>Resources:</b> <a href='https://linktr.ee/ReliaQuestShadowTalk'>https://linktr.ee/ReliaQuestShadowTalk</a></p><p><b>John Dilgen:</b> Cyber Threat Intelligence Analyst at ReliaQuest, where he specializes in researching cyber threats impacting ReliaQuest customers. With a strong technical background, he previously served as an Incident Response Analyst and Trainer at ReliaQuest.</p><p><b>Tehman Tariq</b>: Sr. Manager of Cyber Operations at ReliaQuest. He has spent a majority of my career leading our Incident Response, Security Architecture, and Detection teams. As well has working hand in hand with CISOs to introduce automation allowing for the maturity of their security programs.</p>",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "duration": 1737,
+    "audioUrl": "https://www.buzzsprout.com/2154459/episodes/20243177-post-ai-cryptography-why-the-post-quantum-clock-just-sped-up.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "from-artex-to-cairn-hunting-ai-hacking-frameworks-in-the-wild",
     "podcastId": "shadowtalk",
     "title": "From ARTEX to Cairn: Hunting AI Hacking Frameworks in the Wild",

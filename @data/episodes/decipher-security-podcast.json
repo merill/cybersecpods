@@ -1,5 +1,22 @@
 [
   {
+    "id": "microsoft-nemesiis-bug-under-attack",
+    "podcastId": "decipher-security-podcast",
+    "title": "Microsoft NemesIIS Bug Under Attack",
+    "description": "<p>The NemesIIS flaw (CVE-2026-142748) was patched on December 8 and was almost immediately targeted for exploitation by attackers. Jake Knott from watchTowr Labs joins Dennis Fisher to talk about the vulnerability, exploit activity, and what defenders can do right now. <br>NemesIIS coverage: <a href=\"https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hZ2dmUHhjTFh0Q2xYbm9sUGxqR1A3T3xBQnJ0NjlrR1oxeFBFX01mZzJiRG4wTzZYUmhmaUx6b0J1aUEyMGZyOWw4cHFvRkdPT2hyMHZZMW92TWJaV2J4TEFoSlZjLUhpM0pQNEVZcUlWSS1TOEw4eHlrTmZmQ0R3Sk5i&q=https%3A%2F%2Fdecipher.sc%2Fincidents%2Fmicrosoft-nemesiis-exploits%2F&v=zblzVGtVTkA\" target=\"_blank\" rel=\"nofollow\">https://decipher.sc/incidents/microso...</a><br></p><p><strong>Timestamps</strong><a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5\">00:00</a> — Jake Knott and the Nemesis bug<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=107s&pp=0gcJCWMAwfN6Pr3D\">01:47</a> — Nemesis: pre-auth remote code execution in IIS ASP.NET<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=169s\">02:49</a> — AI-assisted discovery and why prompt patching matters<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=269s\">04:29</a> — Watchtower tracks over 300 exploitation attempts<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=332s\">05:32</a> — Comparisons to older wormable IIS bugs<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=403s\">06:43</a> — AI makes vulnerability reproduction more accessible<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=507s&pp=0gcJCWMAwfN6Pr3D\">08:27</a> — .NET in forgotten enterprise apps and embedded devices<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=564s\">09:24</a> — Patching and temporary mitigations, with bypass risks<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=661s\">11:01</a> — Offensive frameworks and custom application paths<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=735s\">12:15</a> — Why legacy .NET apps are hard to locate and patch<a href=\"https://www.youtube.com/watch?v=zblzVGtVTkA&list=TLPQMDcxMjIwMjYFhfwUrPQO0g&index=5&t=780s\">13:00</a> — Closing the interview</p>",
+    "publishedAt": "2026-12-09T19:22:17.000Z",
+    "duration": 799,
+    "audioUrl": "https://anchor.fm/s/10f4f36c4/podcast/play/131035119/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438905273-44100-2-bf53327e06b65.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45418169/ae5daf86dcb3b47b.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/ianastbury-cult/episodes/Microsoft-NemesIIS-Bug-Under-Attack-e3ttchf"
+  },
+  {
     "id": "the-odyssey-through-a-hackers-lens",
     "podcastId": "decipher-security-podcast",
     "title": "The Odyssey Through a Hacker's Lens",
