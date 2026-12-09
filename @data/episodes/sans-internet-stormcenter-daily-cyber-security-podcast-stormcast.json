@@ -1,5 +1,22 @@
 [
   {
+    "id": "microsoft-patch-tuesday-iis2bleed-httpsys-memory-leak-linux-tcp-port-hijack-dec-",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Microsoft Patch Tuesday; IIS2Bleed HTTP.sys Memory Leak; Linux TCP Port Hijack (Dec 09th, 2026)",
+    "description": "<br/>\nJohannes reviews Microsoft's December 2026 Patch Tuesday with 1,329 fixes, the IIS2Bleed (CVE-2026-145705) memory leak in Windows HTTP.sys that can expose web.config on IIS, and a patched Linux kernel bug (CVE-2026-143532) that lets any local user hijack another program's TCP port.<br/>\nMicrosoft December 2026 Patch Tuesday<br/>\nMicrosoft released patches for 1,329 vulnerabilities, 107 of them critical, in line with the recent run of Patch Tuesday releases exceeding 1,000 fixes; two vulnerabilities are already being exploited and two others were made public but not yet exploited. The exploited ones are the Outlook Web Access (OWA) cross-site scripting (XSS) vulnerability Johannes mentioned yesterday, which now has a patch, and an Azure API Management elevation-of-privilege vulnerability that was fixed about two weeks ago but still requires customers to rotate potentially leaked API keys; Johannes also flags many critical Exchange Server and Microsoft Office vulnerabilities and around 30 Hyper-V vulnerabilities, many of them critical.<br/>\n<a href=\"https://dshield.org/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588\">https://dshield.org/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588</a><br/>\nIIS2Bleed Vulnerability (CVE-2026-145705)<br/>\nIIS2Bleed is a memory leak in the Windows HTTP.sys driver under Microsoft Internet Information Services (IIS): by requesting a public file, then web.config by its 8.3 short name (WEB~1.CON), and then the public file again with an HTTP/2 range header, an unauthenticated attacker can read past the end of the cached file and obtain web.config, including the ASP.NET machine keys that can be used for remote code execution. Microsoft's December 8 updates fix it; until then, disabling HTTP/2 may help, and HTTP/3 can be used as an alternative to HTTP/2 for the attack.<br/>\n<a href=\"https://iis2bleed.com/\">https://iis2bleed.com/</a><br/>\nTCP: hijacking another user's port through a bind shortcut (CVE-2026-143532)<br/>\nA patched Linux kernel bug lets any unprivileged local user listen on a TCP port that another program is already listening on and intercept its new connections, without needing packet-capture capabilities or root. It only works when the victim service listens on IPv4 only: the attacker first binds an IPv6-only socket on the port, and because the responses are cached, a follow-up dual-stack bind is not distinguished from it.<br/>\n<a href=\"https://agus.red/writeups/tcp-port-hijack/\">https://agus.red/writeups/tcp-port-hijack/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-09T02:00:02.000Z",
+    "duration": 667,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10210.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10210,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10210"
+  },
+  {
     "id": "agentic-ai-attacks-exchange-0-day-stolen-hashicorp-keys-p7zip-vulnerabilities-de",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
