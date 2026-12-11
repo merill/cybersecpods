@@ -1,5 +1,22 @@
 [
   {
+    "id": "risky-bulletin-repent-ye-sinners-for-the-iis-cybergeddon-acometh",
+    "podcastId": "risky-bulletin",
+    "title": "Risky Bulletin: Repent, ye sinners, for the IIS cybergeddon acometh",
+    "description": "<p>Microsoft patches three IIS vulnerabilities… two of them are already causing a lot of problems, AI attacks take down unemployment insurance systems in 17 US states, Portugal investigates a mega-hack, and HashiCorp takes down its HCP Terraform platform following a hack.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                    \t<li><a href=\"https://risky.biz/risky-bulletin-three-bugs-bring-the-iis-cyberpocalypse/\">Risky Bulletin: Three bugs bring the IIS cyberpocalypse</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                 \t</ul>",
+    "publishedAt": "2026-12-11T03:34:28.000Z",
+    "duration": 714,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWS645.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": null,
+    "appleEpisodeId": null,
+    "link": "https://risky.biz/RBNEWS645/"
+  },
+  {
     "id": "srsly-risky-biz-kneecapping-its-own-crypto-research-wont-save-the-usa",
     "podcastId": "risky-bulletin",
     "title": "Srsly Risky Biz: Kneecapping its own crypto research won’t save the USA",
@@ -1681,22 +1698,5 @@
     "episodeType": null,
     "appleEpisodeId": null,
     "link": "https://risky.biz/RBNEWS595/"
-  },
-  {
-    "id": "sponsored-the-intrusion-signals-hiding-in-plain-sight",
-    "podcastId": "risky-bulletin",
-    "title": "Sponsored: The intrusion signals hiding in plain sight",
-    "description": "<p>In this sponsored interview James Wilson chats with Permiso CTO Ian Ahl about detecting ShinyHunters-style attackers as they move through cloud and SaaS environments.</p>\n\n<p>Ian explains how ordinary-looking events such as a password reset, a new MFA device, unusual searches and a first-time AWS role assumption can combine to reveal an intrusion. Permiso’s platform connects these signals across identity providers, cloud platforms and SaaS applications. They also discuss how AI is helping attackers move from initial access to extortion in just four hours.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                 \t</ul>",
-    "publishedAt": "2026-08-03T00:22:38.000Z",
-    "duration": 936,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWSSI138.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": null,
-    "appleEpisodeId": null,
-    "link": "https://risky.biz/RBNEWSSI138/"
   }
 ]

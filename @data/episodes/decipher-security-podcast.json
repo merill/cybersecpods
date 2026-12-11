@@ -1,5 +1,22 @@
 [
   {
+    "id": "the-week-of-nemesiis-exploitation",
+    "podcastId": "decipher-security-podcast",
+    "title": "The Week of NemesIIS Exploitation",
+    "description": "<p>This week we dig into the Microsoft NemesIIS vulnerability exploitation and talk about why it's so dangerous for enterprises, then we talk about some more encryption news, including NSA politely asking the frontier labs to \"pause\" their cryptographic research and Microsoft calling for regulation of AI models and labs.</p><p><br></p><p><br><strong>Timestamps</strong><a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E\">00:00</a> — Nemesis and crypto news<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=49s\">00:49</a> — Nemesis IIS bug enables one-request remote code execution<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=145s\">02:25</a> — Early exploitation, compromised hosts and persistence<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=260s\">04:20</a> — Worm comparisons, patching and hidden .NET apps<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=383s\">06:23</a> — IIS and .NET risks in gateways and legacy apps<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=472s\">07:52</a> — Why Nemesis gets less mainstream coverage<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=561s\">09:21</a> — Severity warnings and long-tail exploitation<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=677s\">11:17</a> — Rapid exploitation and network-wide patching<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=812s\">13:32</a> — Defender fatigue and Log4J comparisons<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=963s\">16:03</a> — Defender playbook, AI-assisted exploits and patch urgency<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=1094s\">18:14</a> — Immediate threats versus post-quantum cryptography research<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=1244s&pp=0gcJCWMAwfN6Pr3D\">20:44</a> — Reported NSA request to pause AI cryptography research<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=1450s\">24:10</a> — Chinese open-weight models and uncertainty about AI oversight<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=1600s\">26:40</a> — Neuralese, AI regulation and competition among tech companies<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=1846s\">30:46</a> — Ongoing cryptography research, accessible math and RSA<a href=\"https://www.youtube.com/watch?v=7AdDDqNB87E&t=2055s\">34:15</a> — The Odyssey, a possible Silicon Valley discussion and closing</p>",
+    "publishedAt": "2026-12-11T11:17:17.000Z",
+    "duration": 2182,
+    "audioUrl": "https://anchor.fm/s/10f4f36c4/podcast/play/131154130/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439071018-44100-2-3c3f4ce3a34be.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45418169/ae5daf86dcb3b47b.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/ianastbury-cult/episodes/The-Week-of-NemesIIS-Exploitation-e3u10oi"
+  },
+  {
     "id": "microsoft-nemesiis-bug-under-attack",
     "podcastId": "decipher-security-podcast",
     "title": "Microsoft NemesIIS Bug Under Attack",

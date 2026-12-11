@@ -1001,9 +1001,9 @@
     "cadence": "weekly",
     "format": "narrative",
     "authors": [],
-    "lastEpisodeDate": "2026-12-08T08:00:00.000Z",
+    "lastEpisodeDate": "2026-12-11T08:00:00.000Z",
     "firstEpisodeDate": "2022-01-21T14:59:00.000Z",
-    "episodeCount": 399,
+    "episodeCount": 400,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1305,9 +1305,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-10T12:16:00.000Z",
+    "lastEpisodeDate": "2026-12-11T08:00:00.000Z",
     "firstEpisodeDate": "2020-08-04T21:12:08.000Z",
-    "episodeCount": 1915,
+    "episodeCount": 1916,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1475,8 +1475,8 @@
     "cadence": "daily",
     "format": "interview",
     "authors": [],
-    "lastEpisodeDate": "2026-12-10T14:30:07.000Z",
-    "firstEpisodeDate": "2026-04-13T15:41:02.000Z",
+    "lastEpisodeDate": "2026-12-11T15:04:17.000Z",
+    "firstEpisodeDate": "2026-04-14T13:59:48.000Z",
     "episodeCount": 500,
     "hasVideo": false,
     "isActive": true,
@@ -1929,9 +1929,9 @@
         "name": "Lindsey O’Donnell-Welch"
       }
     ],
-    "lastEpisodeDate": "2026-12-09T19:22:17.000Z",
+    "lastEpisodeDate": "2026-12-11T11:17:17.000Z",
     "firstEpisodeDate": "2018-08-01T19:00:00.000Z",
-    "episodeCount": 406,
+    "episodeCount": 407,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -2656,9 +2656,18 @@
       "apple": {
         "averageRating": 4.5,
         "ratingCount": 10,
-        "fetchedAt": "2026-12-08T18:02:18.198Z"
+        "fetchedAt": "2026-12-10T22:21:35.961Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Hacker History is important",
+        "content": "Josh is a seasoned host that really excels that diving into the guest’s stories. Hacker History is extremely important to the community as we all stand on shoulders of giants.",
+        "author": "KingKamic",
+        "updatedAt": "2021-03-03T07:12:50-07:00"
+      }
+    ]
   },
   {
     "id": "hacker-valley-studio",
@@ -4031,8 +4040,8 @@
         "name": "Claire Aird"
       }
     ],
-    "lastEpisodeDate": "2026-12-10T02:37:44.000Z",
-    "firstEpisodeDate": "2026-08-03T00:22:38.000Z",
+    "lastEpisodeDate": "2026-12-11T03:34:28.000Z",
+    "firstEpisodeDate": "2026-08-03T03:52:50.000Z",
     "episodeCount": 100,
     "hasVideo": false,
     "isActive": true,
@@ -5524,9 +5533,9 @@
         "websiteUrl": "https://offsec.blog"
       }
     ],
-    "lastEpisodeDate": "2026-12-04T21:38:13.000Z",
+    "lastEpisodeDate": "2026-12-11T18:10:01.000Z",
     "firstEpisodeDate": "2022-04-27T17:00:00.000Z",
-    "episodeCount": 246,
+    "episodeCount": 247,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
