@@ -1,5 +1,22 @@
 [
   {
+    "id": "a-payload-for-every-occasion-research-saturday",
+    "podcastId": "cyberwire-daily",
+    "title": "A payload for every occasion. [Research Saturday]",
+    "description": "<p>Today, <a href=\"https://www.linkedin.com/in/cyb3rhawk/\">Sai Molige</a>, Senior Manager of Threat Hunting at <a href=\"https://www.forescout.com/\">ForeScout</a>–Vedere Labs, discusses their team's work on across two investigations into ROMULUS using ClickFix as a delivery system. Forescout researchers uncovered ROMULUS, a new multi-payload ClickFix delivery platform that allows cybercriminals to distribute different malware families through shared infrastructure. </p>\n<p>Their investigation identified two distinct attack chains, one delivering a previously observed malware loader through trojanized software and another deploying LegionLoader through heavily obfuscated PowerShell scripts and encrypted archives. Researchers identified six ROMULUS-hosting servers and new indicators of compromise, highlighting how ClickFix campaigns continue to evolve and diversify their malware delivery techniques.</p>\n<p><strong>The research and executive brief can be found here:</strong></p>\n<ul>\n  <li><a href=\"https://www.forescout.com/blog/romulus-analysis-of-a-new-multi-payload-clickfix-delivery-platform/\">ROMULUS: Analysis of a New Multi-Payload ClickFix Delivery Platform</a></li>\n</ul>",
+    "publishedAt": "2026-12-12T08:00:00.000Z",
+    "duration": 1460,
+    "audioUrl": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW3936414979.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/8de12534-f4b3-11f1-be01-93601789d13d/image/95b72a93c2ffaf8ff900d662a9bd3735.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+    "episodeNumber": 453,
+    "seasonNumber": 10,
+    "explicit": false,
+    "episodeType": "bonus",
+    "appleEpisodeId": null,
+    "link": "https://thecyberwire.com/podcasts/research-saturday/453/notes"
+  },
+  {
     "id": "iisnt-this-getting-old",
     "podcastId": "cyberwire-daily",
     "title": "IISn't this getting old?",
