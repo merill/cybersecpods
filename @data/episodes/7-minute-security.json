@@ -1,5 +1,22 @@
 [
   {
+    "id": "7ms-752-tales-of-pentest-pwnage-part-94",
+    "podcastId": "7-minute-security",
+    "title": "7MS #752: Tales of Pentest Pwnage – Part 94",
+    "description": "<p>Hey friends! This week's tale of pentest pwnage is about an internal network pentest at a client that had fixed everything from last year's report (I love that for them, and it also stings a little). I was stuck watching relay attempts go nowhere until I found an ntlmrelayx flag I'd never heard of, and now I'm wondering how many wins it cost me in the past. Also, the Johnson household got a new licensed driver this week (so stay off the roads! :-), and I start planning what to do with all the time I'll get back. Oh, and I recently learned you probably <a href= \"https://www.evolvesecurity.com/blog-posts/tools-of-the-trade-ipv6-dns-takeover-with-mitm6\" target=\"_blank\" rel=\"noopener\">shouldn't run mitm6 for more than a few minutes at a time</a>.</p>",
+    "publishedAt": "2026-12-12T20:06:00.000Z",
+    "duration": 1087,
+    "audioUrl": "https://traffic.libsyn.com/secure/7minsec/7MS-752-Tales_of_Pentest_Pwnage-Part_94.mp3?dest-id=1921835",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://7minsec.libsyn.com/7ms-752-tales-of-pentest-pwnage-part-94"
+  },
+  {
     "id": "7ms-751-i-want-to-build-an-epic-cybersecurity-course",
     "podcastId": "7-minute-security",
     "title": "7MS #751: I Want to Build an Epic Cybersecurity Course",
