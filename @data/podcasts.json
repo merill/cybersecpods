@@ -1287,9 +1287,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-11T22:18:00.000Z",
+    "lastEpisodeDate": "2026-12-14T08:00:00.000Z",
     "firstEpisodeDate": "2020-08-04T21:12:08.000Z",
-    "episodeCount": 1917,
+    "episodeCount": 1918,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1851,16 +1851,7 @@
         "ratingCount": 3,
         "fetchedAt": "2026-12-14T06:34:43.774Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Jack is awesome",
-        "content": "Congrats on launch of Spanish version.",
-        "author": "Gotchayeah",
-        "updatedAt": "2025-05-22T18:24:35-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "decipher-security-podcast",
