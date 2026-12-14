@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-breaks-encryption-not-so-fast",
+    "podcastId": "defensive-security",
+    "title": "AI Breaks Encryption? Not So Fast",
+    "description": "<p>In this Defensive Security Deep Dive, Andrew Kalat separates fact from speculation surrounding three recent developments:</p>\n<p>• The unsubstantiated rumors that a frontier AI laboratory cracked RSA-2048.<br />\n• Anthropic's AI-discovered quantum attack against structured lattice cryptography, the mathematical foundation of two of NIST's post-quantum cryptographic standards.<br />\n• The December 2, 2026, US government warning about undisclosed AI-assisted discoveries affecting cryptography currently in use.</p>",
+    "publishedAt": "2026-12-14T15:19:04.000Z",
+    "duration": 794,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/riverside_edit-ai_breaks_encryption-not_so_fast_defsec_s_studio.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/ai-breaks-encryption-not-so-fast/"
+  },
+  {
     "id": "defensive-security-podcast-episode-363",
     "podcastId": "defensive-security",
     "title": "Defensive Security Podcast Episode 363",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-164/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-163",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 163",
-    "description": "http://www.darkreading.com/vulnerabilities---threats/windows-badtunnel-attack-hijacks-network-traffic/d/d-id/1325875\nhttp://krebsonsecurity.com/2016/06/adobe-update-plugs-flash-player-zero-day/\nhttp://krebsonsecurity.com/2016/06/banks-credit-card-breach-at-cicis-pizza/\nhttp://ieee-security.org/TC/SP2016/papers/0824a018.pdf\nhttps://securelist.com/blog/research/75027/xdedic-the-shady-world-of-hacked-servers-for-sale/\nhttps://www.washingtonpost.com/world/national-security/guccifer-20-claims-credit-for-dnc-hack/2016/06/15/abdcdf48-3366-11e6-8ff7-7b6c1998b7a0_story.html\nhttp://fox4kc.com/2016/06/15/platte-county-commissioners-give-treasurer-one-week-to-repay-funds-lost-to-email-scam/\nhttp://www.abc.net.au/news/2016-06-18/software-legal-battle-could-put-sa-patients'-safety/7522934",
-    "publishedAt": "2016-06-20T00:09:34.000Z",
-    "duration": 3630,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-163.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-163/"
   }
 ]
