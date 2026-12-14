@@ -1,5 +1,22 @@
 [
   {
+    "id": "artexpot-deception-nemesiis-x-cmd-header-unpatched-orjson-bugs-f5-big-ip-rce-dec",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026)",
+    "description": "<br/>\nThis episode covers the ArtexPot honeypot and defensive deception against the ARTEX AI attack harness, NemesIIS exploits that carry commands in an X-Cmd header as the Infocon returns to Green, unpatched critical vulnerabilities in the orjson Python library, and the exploited F5 BIG-IP APM remote code execution flaw CVE-2026-145717.<br/>\nArtexPot: Defensive Deception<br/>\nARTEX is an AI harness for spinning up large numbers of agents to attack systems. NebuSec coined \"ArtexPot\" for its ARTEX honeypots, which tricked ARTEX into attacking itself, and later experiments distracted AI attack bots with games they had to solve before getting promised credentials, a modern form of tarpitting. Handler Tony Carothers wrote an ISC diary on ArtexPot as a defensive decoy.<br/>\n<a href=\"https://isc.sans.edu/forums/diary/ArtexPot%3A%20Defensive%20Deception/33618/\">https://isc.sans.edu/forums/diary/ArtexPot%3A%20Defensive%20Deception/33618/</a><br/>\nNemesIIS Exploits Using X-Cmd Headers For Command Execution<br/>\nISC moved the Infocon back to Green on Friday as NemesIIS attacks reached a steady state, though it may return to Yellow. A NemesIIS campaign now sends the same exploit URL every time and puts the command to execute in an X-Cmd HTTP header, which makes it easier to send different commands without changing the exploit string.<br/>\n<a href=\"https://isc.sans.edu/diary/NemesIIS+Exploits+Using+CmdX+Headers+For+Command+Execution+Moving+back+to+Infocon+Green/33616/\">https://isc.sans.edu/diary/NemesIIS+Exploits+Using+CmdX+Headers+For+Command+Execution+Moving+back+to+Infocon+Green/33616/</a><br/>\norjson Multiple Unpatched Vulnerabilities (CVE-2026-111182, CVE-2026-111186, and CVE-2026-111189)<br/>\nTrail of Bits found unpatched vulnerabilities in orjson, a fast Rust-based JSON library for Python, and released meteorjson, an API-compatible stopgap fork. Python developers should migrate away from orjson, ideally to the built-in Python json library.<br/>\n<a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</a><br/>\nF5 BIG-IP Vulnerability (CVE-2026-145717)<br/>\nF5 released updates for an exploited remote code execution (RCE) vulnerability in BIG-IP Access Policy Manager (APM), CVE-2026-145717, which is exploitable when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured.<br/>\n<a href=\"https://my.f5.com/manage/s/article/K000163963\">https://my.f5.com/manage/s/article/K000163963</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-14T02:00:02.000Z",
+    "duration": 474,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10216.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10216,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10216"
+  },
+  {
     "id": "nemesiis-update-microsoft-iis-emergency-patch-cve-2026-105519-fortinet-0-day-dec",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
