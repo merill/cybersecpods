@@ -1,5 +1,22 @@
 [
   {
+    "id": "why-agentic-security-must-target-the-harness-security-team-size-and-the-news-jus",
+    "podcastId": "enterprise-security-weekly",
+    "title": "Why agentic security must target the harness, security team size, and the news - Justin Dolly - ESW #489",
+    "description": "Interview with Justin Dolly <p>Enterprise Defense in Depth: Why Agentic Security Must Target the Harness</p> <p>AI agents have graduated from pilot sandboxes to core enterprise infrastructure. Yet security teams still default to a thirty-year-old instinct: attempting to enforce control points at the network perimeter. Network chokepoints are fundamentally blind to autonomous tool execution, runtime context, and non-human identity handoffs.</p> <p>In this episode, Justin Dolly breaks down why the agent harness—the runtime layer orchestrating prompts, credentials, API tools, and execution state—must become a primary enterprise control point. Join us to learn how security leaders can establish runtime visibility, enforce least privilege, and govern the autonomous AI lifecycle without stalling developer velocity.</p> <p>Segment Resources:</p> <ul> <li>Want to learn more about security at harness, the point of execution? Start by observing agent activity. Add enforcement and controls when you're ready: <a rel=\"noopener\" target=\"_blank\" href= \"https://www.ory.com/agent-security\">https://www.ory.com/agent-security</a></li> </ul> <p>This segment is sponsored by Ory. Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/ory\">https://securityweekly.com/ory</a> to learn why OpenAI trusts them to power billions of secure logins each week!</p> Topic Segment: Security Team Size <p>How has your security organization changed this year?</p> <ul> <li>46% - Stayed the same size</li> <li>31% - Grown larger</li> <li>15% - Reduced size</li> <li>8% - Other (tell me)</li> </ul> Enterprise Security News <p>Finally, in the enterprise security news,</p> <ol> <li>funding and acquisitions</li> <li>the rationale behind the biggest cybersecurity acquisition ever</li> <li>Anthropic contains agents with… honeytokens?</li> <li>We finally get an AI-discovered vulnerability that's dangerous</li> <li>Unfortunately, we got it with no warning whatsoever</li> <li>ARTEX continues to hound defenders</li> <li>We might talk about encryption kerfuffles AGAIN</li> <li>the UK discusses banning ransom payments for those that provide critical services</li> </ol> <p>All that and more, on this episode of Enterprise Security Weekly.</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/esw-489\">https://securityweekly.com/esw-489</a></p>",
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "duration": 5751,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/eswaudio/ESW_489_1--d745299d-21f3-463e-a66b-bc97b578324a--audio-converted--ebe7748d-1c6d-4402-af3e-37098fc07597.mp3?dest-id=376653",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/2/1/c/e/21ceaa7a4b34151b27a2322813b393ee/ESW_489_Thumbnail_ESW_1920x1920_4e0a3871-ad56-4e5c-a34d-4cda0347e829.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://eswaudio.libsyn.com/why-agentic-security-must-target-the-harness-security-team-size-and-the-news-justin-dolly-esw-489"
+  },
+  {
     "id": "ai-exploits-drive-new-high-for-ransomware-are-cyber-stocks-linked-to-ai-and-the-",
     "podcastId": "enterprise-security-weekly",
     "title": "AI exploits drive new high for ransomware, are cyber stocks linked to AI, & the news - Lauren Winchester - ESW #488",
