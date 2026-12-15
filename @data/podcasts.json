@@ -2121,8 +2121,8 @@
     "cadence": "weekly",
     "format": "panel",
     "authors": [],
-    "lastEpisodeDate": "2026-12-14T15:19:04.000Z",
-    "firstEpisodeDate": "2016-06-30T01:14:03.000Z",
+    "lastEpisodeDate": "2026-12-15T02:26:24.000Z",
+    "firstEpisodeDate": "2016-07-17T22:43:21.000Z",
     "episodeCount": 200,
     "hasVideo": true,
     "isActive": true,
@@ -4215,23 +4215,7 @@
         "ratingCount": 17,
         "fetchedAt": "2026-12-14T06:35:02.100Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Excellent",
-        "content": "Great analysis really, very thoughtful",
-        "author": "SecEnthused",
-        "updatedAt": "2026-08-04T16:30:30-07:00"
-      },
-      {
-        "rating": 5,
-        "title": "Top notch work",
-        "content": "Excellent addition to the Risky podcasts",
-        "author": "Laughedoutloud",
-        "updatedAt": "2026-03-25T03:38:15-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
@@ -4276,9 +4260,9 @@
         "websiteUrl": "https://jbu.me/"
       }
     ],
-    "lastEpisodeDate": "2026-12-14T02:00:02.000Z",
+    "lastEpisodeDate": "2026-12-15T02:00:03.000Z",
     "firstEpisodeDate": "2016-04-01T01:40:02.000Z",
-    "episodeCount": 2579,
+    "episodeCount": 2580,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -6043,16 +6027,7 @@
         "ratingCount": 15,
         "fetchedAt": "2026-12-14T06:35:16.791Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "When Podcasting Is Elevated In Thought and Execution",
-        "content": "I am no stranger to podcasts or podcasting. I've hosted and appeared on dozens and listened to thousands over the years. It's a difficult medium to master especially at a level that rivals professional programming that you might encounter through organizations like NPR (whether you are a fan or not, they do deliver professional programing). @NickSelby and the team at @TrailOfBits have done an excellent job in doing just that -- delivering a high quality, engaging form of informative story telling that leaves the listener better off than were when they began and wanting more. Give it a listen and find out for yourselves.\n\n#podcast #trailofbits #cybersecurity #openinguptheworldonedownloadatatime #nickselby #danguido",
-        "author": "When Podcasting Is Elevated",
-        "updatedAt": "2022-06-28T14:44:42-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "unsupervised-learning",

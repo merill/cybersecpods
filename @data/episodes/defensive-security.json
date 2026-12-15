@@ -1,5 +1,22 @@
 [
   {
+    "id": "defensive-security-podcast-episode-364",
+    "podcastId": "defensive-security",
+    "title": "Defensive Security Podcast Episode 364",
+    "description": "<p class=\"wp-block-paragraph\"><a href=\"https://defensivesecurity.org/defensive-security-podcast-episode-363/\"></a></p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe title=\"Defensive Security Podcast Episode 364\" width=\"840\" height=\"473\" src=\"https://www.youtube.com/embed/buksMs4CETg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p>Links:</p>\n<p>1. Polymarket’s page-speed script was rerouted at its vendor’s domain registrar<br />https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/</p>\n<p>2. GMO’s security arm flagged Desktop Cloud holes in 2024; its CEO says attackers used them<br />https://www.theregister.com/security/2026/10/27/japanese-virtual-desktop-cloud-hacked-so-hard-it-asks-to-be-banned/5305610</p>\n<p>3. Stolen cloud logins are running up AI bills past $100,000 in a single day<br />https://www.theregister.com/security/2026/11/02/token-thieves-costing-companies-100k-per-day-in-illicit-llm-charges/5306967</p>\n<p>4. A forgotten Popcorn Time updater left 2.5 million PCs one domain away from takeover<br />https://www.darkreading.com/application-security/undead-software-projects-raise-security-risks</p>\n<p>5. Binance’s $6.3 billion loss started with a DevOps laptop, but didn’t end there<br />https://www.theregister.com/security/2026/10/30/in-the-year-ai-re-wrote-the-infosec-rulebook-its-comforting-to-know-crypto-exchanges-still-have-bad-security/5306539</p>",
+    "publishedAt": "2026-12-15T02:26:24.000Z",
+    "duration": 3532,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/Defensive_Security_Podcast_Episode_364.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-364/"
+  },
+  {
     "id": "ai-breaks-encryption-not-so-fast",
     "podcastId": "defensive-security",
     "title": "AI Breaks Encryption? Not So Fast",
@@ -54,7 +71,7 @@
     "id": "defensive-security-podcast-episode-361",
     "podcastId": "defensive-security",
     "title": "Defensive Security Podcast Episode 361",
-    "description": "<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe title=\"Defensive Security Podcast Episode 361\" width=\"840\" height=\"473\" src=\"https://www.youtube.com/embed/iAoTSdnXOzA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p>Please consider supporting the DefSec podcast <a href=\"http://patreon.com/defensivesec\">here</a>.</p>\n<p>Links:</p>\n<p>1. ShinyHunters breaks into Clop’s leak site and starts extorting the extortionists<br />https://www.darkreading.com/cyberattacks-data-breaches/shinyhunters-hacked-clop-what-about-clops-victims</p>\n<p>2. CrowdSec kept a leaver’s GitHub access open and lost 170 private repositories<br />https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html</p>\n<p>3. Anthropic’s Glasswing found 225 CVEs, and attackers have exploited exactly one<br />https://www.theregister.com/security/2026/09/21/anthropic-linked-cves-pile-up-attackers-mostly-shrug/5298018</p>\n<p>4. One infected laptop at a meter vendor held logins for 167 utility tenants<br />https://cyberscoop.com/spycloud-study-water-utilities-infostealer-exposure/</p>\n<p>5. A fake LastPass installer kills 145 security products with a Microsoft-signed driver<br />https://thehackernews.com/2026/09/fake-lastpass-authenticator-installer.html</p>\n<p>6. Australia says an OpenAI agent hacked a Medicare portal whose own code let it in<br />https://therecord.media/openai-australia-breach-cyber</p>\n<p>7. CISA wants decoys back in your network to catch attackers who log in normally<br />https://www.darkreading.com/cybersecurity-operations/deception-by-design-cisa-s-guide-to-tricking-cybercriminals</p>",
+    "description": "<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"Defensive Security Podcast Episode 361\" width=\"840\" height=\"473\" src=\"https://www.youtube.com/embed/iAoTSdnXOzA?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<p>Please consider supporting the DefSec podcast <a href=\"http://patreon.com/defensivesec\">here</a>.</p>\n<p>Links:</p>\n<p>1. ShinyHunters breaks into Clop’s leak site and starts extorting the extortionists<br />https://www.darkreading.com/cyberattacks-data-breaches/shinyhunters-hacked-clop-what-about-clops-victims</p>\n<p>2. CrowdSec kept a leaver’s GitHub access open and lost 170 private repositories<br />https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html</p>\n<p>3. Anthropic’s Glasswing found 225 CVEs, and attackers have exploited exactly one<br />https://www.theregister.com/security/2026/09/21/anthropic-linked-cves-pile-up-attackers-mostly-shrug/5298018</p>\n<p>4. One infected laptop at a meter vendor held logins for 167 utility tenants<br />https://cyberscoop.com/spycloud-study-water-utilities-infostealer-exposure/</p>\n<p>5. A fake LastPass installer kills 145 security products with a Microsoft-signed driver<br />https://thehackernews.com/2026/09/fake-lastpass-authenticator-installer.html</p>\n<p>6. Australia says an OpenAI agent hacked a Medicare portal whose own code let it in<br />https://therecord.media/openai-australia-breach-cyber</p>\n<p>7. CISA wants decoys back in your network to catch attackers who log in normally<br />https://www.darkreading.com/cybersecurity-operations/deception-by-design-cisa-s-guide-to-tricking-cybercriminals</p>",
     "publishedAt": "2026-10-21T19:10:24.000Z",
     "duration": 2024,
     "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/Defensive_Security_Podcast_Episode_361.mp3",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-165/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-164",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 164",
-    "description": "http://blog.erratasec.com/2016/06/etheriumdao-hack-similfied.html#.V3BKyvkrJhE\n\nhttp://www.zdnet.com/article/cvss-scores-are-not-enough-for-modern-security/\n\nhttp://www.crn.com/news/security/300081157/sophos-slams-cylance-in-blog-post-as-market-for-endpoint-security-heats-up.htm?itc=refresh",
-    "publishedAt": "2016-06-30T01:14:03.000Z",
-    "duration": 3776,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-164.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-164/"
   }
 ]

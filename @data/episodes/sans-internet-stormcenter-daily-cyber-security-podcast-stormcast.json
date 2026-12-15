@@ -1,5 +1,22 @@
 [
   {
+    "id": "hidden-div-phishing-lure-apple-273-updates-citrix-netscaler-flaws-bluetooth-fix-",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Hidden div Phishing Lure; Apple 27.3 Updates; Citrix NetScaler Flaws; Bluetooth Fix (Dec 15 2026)",
+    "description": "<br/>\nJohannes covers Xavier Mertens' ISC diary on a multi-stage phishing page that hides a clone of a legitimate website in a display:none div to fool automated scanners, Apple's December 14 updates to iOS/iPadOS 27.3 and macOS Golden Gate 27.3, Citrix updates for critical NetScaler ADC, Gateway and SVM vulnerabilities including an improper authentication flaw, and Microsoft's fix for a Bluetooth hands-free calling issue caused by the December 2026 Windows security update.<br/>\nMultiple Stages Phishing with Lure Stored in an HTML <div><br/>\nIn his ISC diary, Xavier Mertens describes a phishing email with an attached HTML file that hid a clone of a legitimate Florida rental housing website inside a <div> set to display: none, a technique used to dilute keyword and heuristic scoring by phishing scanners and web reputation crawlers. The fake Microsoft \"Email Security Login\" asks for the password twice, geolocates victims via ip-api.com and sends the credentials to a Telegram bot.<br/>\n<a href=\"https://isc.sans.edu/forums/diary/Multiple%20Stages%20Phishing%20with%20Lure%20Stored%20in%20an%20HTML%20%3Cdiv%3E/33622/\">https://isc.sans.edu/forums/diary/Multiple%20Stages%20Phishing%20with%20Lure%20Stored%20in%20an%20HTML%20%3Cdiv%3E/33622/</a><br/>\nApple Patches<br/>\nApple released iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3 on December 14, 2026; the macOS 27.3 security page lists 268 distinct CVEs and the iOS 27.3 page lists 137. Johannes says no already exploited vulnerability is being fixed and that the hotd0g sandbox escape does not appear to be fixed, although other sandbox escape vulnerabilities have been addressed.<br/>\n<a href=\"https://support.apple.com/en-us/100100\">https://support.apple.com/en-us/100100</a><br/>\nCitrix Updates<br/>\nCitrix released security bulletin CTX697390 for NetScaler ADC, NetScaler Gateway and NetScaler SVM, covering 12 CVEs (CVE-2026-141110 through CVE-2026-141121), most with CVSS v4.0 scores in the 8 to 9 range. Johannes highlights CVE-2026-141110, an improper authentication vulnerability (CVSS 9.4) that lets an unauthenticated attacker bypass authentication controls, while most of the others are memory corruption issues that can lead to denial of service and potential remote code execution.<br/>\n<a href=\"https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390\">https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390</a><br/>\nWindows Fixes Patch Induced Bluetooth Flaw<br/>\nMicrosoft says the December 2026 Windows security update (KB5135566) could break Bluetooth Hands-Free Profile (HFP) calling, including in Phone Link, and resolved the issue in Windows updates released December 11, 2026 (KB5143899) and later. Johannes recommends checking for additional updates if you had problems with Bluetooth hands-free calling.<br/>\n<a href=\"https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-26h2#5123msgdesc\">https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-26h2#5123msgdesc</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-15T02:00:03.000Z",
+    "duration": 306,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10218.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10218,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10218"
+  },
+  {
     "id": "artexpot-deception-nemesiis-x-cmd-header-unpatched-orjson-bugs-f5-big-ip-rce-dec",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026)",
