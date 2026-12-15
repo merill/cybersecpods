@@ -1,5 +1,22 @@
 [
   {
+    "id": "appsec-gets-some-teeth-erez-yalon-asw-413",
+    "podcastId": "application-security-weekly",
+    "title": "AppSec Gets Some Teeth - Erez Yalon - ASW #413",
+    "description": "<p>With the rise of ARTEX and similar tools, agent-based pentesting is shining a huge spotlight on the security struggles that orgs have been going through for decades. Erez Yalon explains the relentless threat that agent-driven attackers pose and how using those same tools can help orgs identify flaws, mitigate them in the short term, and create more secure designs for the long term. He talks about the benefits of building context about an org over time and how that makes security testing more efficient as well as creating better guidance on what to fix. And he stresses the importance of appsec teams and tools doing more than just pointing out problems in order to become part of the solution.</p> <p>Resources</p> <ul> <li><a rel=\"noopener\" target=\"_blank\" href= \"https://pentera.io/blog/artex-ai-pentest-framework-security-risks/\"> https://pentera.io/blog/artex-ai-pentest-framework-security-risks/</a></li> </ul> <p>This segment is sponsored by Pentera. Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/pentera\">https://securityweekly.com/pentera</a> to learn more about them!</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/asw-413\">https://securityweekly.com/asw-413</a></p>",
+    "publishedAt": "2026-12-15T10:00:00.000Z",
+    "duration": 4064,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/aswaudio/ASW_413_1--8336c0f5-6975-4ced-a77d-b252a8f88956--audio-converted--92029bd6-3a3a-4421-92b0-148c2695f5ac.mp3?dest-id=626765",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/b/6/9/c/b69cbd2a4bdda56de55e3c100dce7605/ASW_413_Thumbnail_ASW_1920x1920_7f73904c-9296-42bf-8c31-1b9898bdbf55.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://aswaudio.libsyn.com/appsec-gets-some-teeth-erez-yalon-asw-413"
+  },
+  {
     "id": "building-confidence-in-automation-to-build-defenses-against-attackers-omer-cohen",
     "podcastId": "application-security-weekly",
     "title": "Building Confidence in Automation to Build Defenses Against Attackers - Omer Cohen - ASW #412",
