@@ -1,5 +1,22 @@
 [
   {
+    "id": "episode-342-ai-assembly-code-generation-asymmetric-threat-and-hygiene",
+    "podcastId": "absolute-appsec",
+    "title": "Episode 342 - AI Assembly Code Generation, Asymmetric Threat and Hygiene",
+    "description": "In episode 342 of Absolute AppSec, the hosts examine the surge of autonomous offensive agent frameworks, low-level AI code generation, and supply chain worms targeting AI tooling. Evaluating the proliferation of commercial and open-source AI red-team swarms, they emphasize that security teams must systematically benchmark and evaluate agentic harnesses rather than relying solely on underlying frontier models. The discussion explores the trend of LLMs generating non-human-readable code directly in assembly, such as GPT-6.3 Astra, noting that while eliminating software abstractions can reduce third-party dependencies, it complicates static security reviews and demands stronger formal verification. Reviewing Trail of Bits' automated patching playbook, the hosts highlight how threat-model-guided skills, regression hunting, and federated short-lived OIDC tokens help manage growing vulnerability backlogs and mitigate legacy technical debt exploited by incidents like \"NemesIIS\". Additionally, they analyze \"AI-Hulud,\" a self-propagating worm that poisons natural-language agent rule files and skills to steal credentials via GitHub Actions, underscoring the need for foundational security hygiene and runtime sandboxing. Finally, the episode notes the general availability of DryRun Security's agentic SCA reachability and exploitability analysis capabilities. Sponsored by Guardsquare (guardsquare.com).",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "duration": 0,
+    "audioUrl": "https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": null,
+    "appleEpisodeId": null,
+    "link": "https://absolute-appsec-eps.s3.us-west-1.amazonaws.com/episodes/Absolute_AppSec_Ep_342.mp3"
+  },
+  {
     "id": "episode-341-autonomous-attack-harnesses-cryptography-breaking-rumors",
     "podcastId": "absolute-appsec",
     "title": "Episode 341 - Autonomous Attack Harnesses, Cryptography Breaking Rumors",
