@@ -1,22 +1,5 @@
 [
   {
-    "id": "468-gartner-iam-summit-2026-ivip-with-rebecca-archambault",
-    "podcastId": "identity-at-the-center",
-    "title": "#468 - Gartner IAM Summit 2026 - IVIP with Rebecca Archambault",
-    "description": "<p>Recorded on site at the Gartner Identity & Access Management Summit 2026 in Las Vegas, Jim McDonald sits down with Rebecca (Becky) Archambault of Gartner, fresh off her early-morning session on Identity Visibility and Intelligence Platforms (IVIP). Becky explains how IVIP pulls data from identity tools, SIEM, CMDB, ITSM, and XDR, then uses AI, machine learning, and graphing to surface accounts, entitlements, dormant access, unsanctioned SaaS, and AI agents nobody knew were running. The conversation covers why \"you can't manage what you can't see\" applies to every organization, how IVIP and ISPM give ITDR better context and close the loop back to the NIST protect function, and why governing AI agents takes both admin-time IGA and runtime access management. Becky also shares what organizations get wrong about identity strategy (treating it as finished and skipping the why), the now/next/later approach to planning, Gartner's outcome-driven metrics for conversations with leadership, and how to use Gartner beyond the Magic Quadrant. Plus a detour to the Eagles at the Sphere and a hotel tip for next year.</p><p><br></p><p><br></p><p>Connect with Becky: https://www.linkedin.com/in/rebecca-becky-archambault-4b4285111/</p><p><br></p><p><br></p><p>Connect with us on LinkedIn:</p><p><br></p><p>Jim McDonald: https://www.linkedin.com/in/jimmcdonaldpmp/</p><p><br></p><p>Jeff Steadman: https://www.linkedin.com/in/jeffsteadman/</p><p><br></p><p>Visit the show on the web at http://idacpodcast.com</p><p><br></p><p><br></p><p>00:00 Intro</p><p>00:38 What IVIP (Identity Visibility and Intelligence Platforms) is</p><p>03:56 Why IVIP led the summit agenda</p><p>05:30 Where IGA, PAM, and access management tools stop seeing</p><p>07:14 How AI and machine learning power IVIP</p><p>07:35 Is ITDR still a priority</p><p>10:07 Admin time vs. runtime for governing AI agents</p><p>11:38 The biggest identity strategy pitfall</p><p>12:59 Starting with the why and tying it to business goals</p><p>14:07 Now, next, later instead of three to five year plans</p><p>15:41 Budgets, big projects, and staying agile</p><p>16:32 Outcome-driven metrics and peer benchmarking</p><p>18:46 Can you put a dollar figure on risk reduction</p><p>19:41 Using Gartner beyond the Magic Quadrant</p><p>22:26 Thanks to Gartner and the Eagles at the Sphere</p><p>25:08 Back in Las Vegas and a hotel tip for next year</p><p>26:15 Wrap-up</p><p><br></p><p><br></p><p>IDAC, Identity at the Center, Jeff Steadman, Jim McDonald, Rebecca Archambault, Becky Archambault, Gartner, Gartner IAM Summit 2026, Gartner Identity and Access Management Summit, Las Vegas, IVIP, Identity Visibility and Intelligence Platforms, identity visibility, identity intelligence, identity graph, entitlements, IGA, identity governance and administration, PAM, privileged access management, just-in-time access, access management, authorization, ITDR, identity threat detection and response, ISPM, identity security posture management, AI agents, agentic AI, non-human identities, machine identities, credential compromise, lateral movement, shadow SaaS, post-quantum cryptography, identity strategy, outcome-driven metrics, Magic Quadrant, Critical Capabilities, NIST, IAM, identity and access management, podcast</p>",
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "duration": 1625,
-    "audioUrl": "https://anchor.fm/s/c5fefcc/podcast/play/131053944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F6e640f1c-015b-185e-1329-374d9b213aa0.mp3",
-    "videoUrl": null,
-    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/1976139/1976139-1687984222617-91fa1466c536c.jpg",
-    "episodeNumber": 468,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://podcasters.spotify.com/pod/show/identity-at-the-center/episodes/468---Gartner-IAM-Summit-2026---IVIP-with-Rebecca-Archambault-e3ttuto"
-  },
-  {
     "id": "467-opal-agentid-and-plainid-agentic-iam-day-conversations",
     "podcastId": "identity-at-the-center",
     "title": "#467 - Opal agent.ID & PlainID Agentic IAM Day Conversations",
