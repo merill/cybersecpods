@@ -1,5 +1,22 @@
 [
   {
+    "id": "getting-started-with-artex-without-getting-fired",
+    "podcastId": "defensive-security",
+    "title": "Getting Started with ARTEX Without Getting Fired",
+    "description": "<p>Getting Started with ARTEX Without Getting Fired | Defensive Security Podcast</p>\n<p>Threat actors are already using autonomous AI-powered penetration testing frameworks like ARTEX to compromise organizations. Why not put that same technology to work defending your own infrastructure?</p>\n<p>In this episode, I discuss how security teams can begin experimenting with autonomous penetration testing without inadvertently creating their own security incident or résumé-generating event.</p>\n<p>Topics covered:</p>\n<p>• What ARTEX is and how it differs from traditional vulnerability scanners<br />• The changing economics of offensive security<br />• Software supply chain risks, including backdoored ARTEX distributions<br />• Safely establishing an isolated testing environment<br />• AI governance, data privacy, and legal authorization<br />• Establishing and enforcing rules of engagement<br />• Why a prompt is not a firewall<br />• Using autonomous penetration testing for purple team exercises<br />• Validating findings and improving detection capabilities<br />• A practical 30-day adoption roadmap for security teams</p>\n<p>The objective isn’t to replace human penetration testers or security engineers. It’s to augment existing security capabilities and reduce the time between introducing a security weakness and discovering it.</p>\n<p>REFERENCES AND ADDITIONAL READING</p>\n<p>Microsoft Threat Intelligence — What Defenders Need to Know About ARTEX<br />https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</p>\n<p>CERT-EU — From Penetration Testing to Cyber Threat: Beware of ARTEX<br />https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex</p>\n<p>Google Threat Intelligence — ARTEX and Friends: Enter Agentic Offensive Frameworks<br />https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks</p>\n<p>Cloud Security Alliance — Trojanized Offensive AI Tooling: The ARTEX Docker Backdoor<br />https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/</p>\n<p>Check Point Research — Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns<br />https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/</p>\n<p>PRACTICAL RESOURCES</p>\n<p>OWASP Juice Shop — An intentionally vulnerable web application for security testing and education<br />https://owasp.org/www-project-juice-shop/</p>\n<p>NIST SP 800-115 — Technical Guide to Information Security Testing and Assessment<br />https://csrc.nist.gov/pubs/sp/800/115/final</p>\n<p>IMPORTANT SAFETY NOTE</p>\n<p>Only conduct security testing against systems for which you have explicit, written authorization. Autonomous penetration testing frameworks introduce additional operational, legal, data privacy, and software supply chain risks. Do not rely exclusively on AI instructions to enforce testing boundaries.</p>\n<p>Direct ARTEX download links have been intentionally omitted due to the evolving ecosystem of forks and documented malicious distributions.</p>\n<p>SUPPORT THE SHOW</p>\n<p>If you find the Defensive Security Podcast useful, please consider subscribing, sharing this episode with your colleagues, and supporting the show on Patreon.</p>\n<p>#Cybersecurity #InformationSecurity #ARTEX #PenetrationTesting #AgenticAI #DefensiveSecurity #PurpleTeam #DetectionEngineering #SecurityOperations #AICybersecurity</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+    "publishedAt": "2026-12-15T17:23:41.000Z",
+    "duration": 1245,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/riverside_edit-test_yourself_with_ai_before_others_do_defsec_s_studio.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/getting-started-with-artex-without-getting-fired/"
+  },
+  {
     "id": "defensive-security-podcast-episode-366",
     "podcastId": "defensive-security",
     "title": "Defensive Security Podcast Episode 366",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-168/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-167",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 167",
-    "description": "http://www.csoonline.com/article/3101863/security/report-only-3-percent-of-u-s-companies-pay-attackers-after-ransomware-infections.html\n\nhttp://www.bankinfosecurity.com/fed-reserve-a-9282\n\nhttp://www.tripwire.com/state-of-security/featured/does-dropping-malicious-usb-sticks-really-work-yes-worryingly-well/\n\nhttp://arstechnica.com/security/2016/08/frequent-password-changes-are-the-enemy-of-security-ftc-technologist-says/\n\nhttp://spectrum.ieee.org/tech-talk/telecom/security/nigerian-scammers-infect-themselves-with-own-malware-revealing-new-wirewire-fraud-scheme\n\nhttp://www.csoonline.com/article/3106076/data-protection/disable-wpad-now-or-have-your-accounts-and-private-data-compromised.html\n\nhttp://fortune.com/2016/08/12/delta-airlines-outages/",
-    "publishedAt": "2016-08-14T23:46:55.000Z",
-    "duration": 3766,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-167.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-167/"
   }
 ]
