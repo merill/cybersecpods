@@ -1,5 +1,22 @@
 [
   {
+    "id": "dtsr-episode-736-cat-self-crypto-heists-north-korea-threat-actors",
+    "podcastId": "down-the-security-rabbithole",
+    "title": "DtSR Episode 736 - Cat Self Crypto Heists North Korea Threat Actors",
+    "description": "<p><b>TL;DR: </b>Cat Self joins Rafal on a conversation around the massive cryto-coin heists that the North Koreans pulled off, and what's behind this threat actor.</p><p><b>Guest</b></p><ul><li>Cat Self</li></ul><p><b>YouTube: </b><a href='https://youtu.be/GwzXDiQ98Pg'>https://youtu.be/GwzXDiQ98Pg</a></p><p><b>Description</b></p><p>A crypto heist that starts with a fake recruiter should terrify every security leader, because it means the “exploit” is your workflow. I’m joined by Cat Self from Title Cyber to unpack how DPRK threat actors turn social engineering into repeatable access, then hand that access to specialized teams to chase one thing above all: money. When teams are expected to self-fund operations while also feeding the regime, financial crime stops being a side quest and becomes the operating model.<br/><br/>We walk through what makes these North Korea campaigns so effective: targeting the one engineer who matters, learning who touches wallet operations, and treating the organization like a map of people rather than a map of servers. Cat breaks down cluster behaviors you’ll see discussed across reports, including cryptocurrency theft crews like TraderTraitor, and why “nation-state messy” can still be brutally successful. We also zoom out to the geopolitical and cultural layer: how adversaries learn Western trust signals, run longer cons, and exploit hiring pipelines and contractor onboarding where verification often gets sloppy.<br/><br/>Then we hit the part that should change how you think about AI security. AI tools labeled as productivity software can become the cleanest lateral movement bridge in the environment, especially when we grant agents broad permissions to code, docs, and networks. If an attacker can hijack the agent process, they can inherit everything the user already approved. We close with the hard operational lesson from major exchange incidents: when the “red button” doesn’t work and transactions land on-chain, response options shrink fast.<br/><br/>Subscribe for more deep threat intel conversations, share this with a teammate who owns hiring or AI tooling, and leave a review if you want more practical breakdowns like this.</p><p><a target=\"_blank\" href=\"https://www.buzzsprout.com/2153215/fan_mail/new\">Have something to say? Let's hear it.</a></p><p><a rel=\"payment\" href=\"https://www.buzzsprout.com/2153215/support\">Support the show</a></p><p><em>>>> Please consider clicking the link above to support the show!</em><br/>-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=<br/><b>YouTube home:</b> <a href='https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq'>https://youtube.com/playlist?list=PLyo0dkKRvfVtWXjRxNISrhme1MgBj3C2U&si=scHDiTuLXSEQ9qHq</a><br/><b>LinkedIn Page:</b> <a href='https://www.linkedin.com/company/down-the-security-rabbithole-podcast/'>https://www.linkedin.com/company/down-the-security-rabbithole-podcast/</a><br/><b>X/Twitter:</b> <a href='https://twitter.com/dtsr_podcast'>https://twitter.com/dtsr_podcast</a></p>",
+    "publishedAt": "2026-12-15T11:00:00.000Z",
+    "duration": 3214,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2153215/episodes/20274825-dtsr-episode-736-cat-self-crypto-heists-north-korea-threat-actors.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 736,
+    "seasonNumber": 16,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "dtsr-episode-735-ai-asymmetry-as-an-inevitability-in-cybersecurity",
     "podcastId": "down-the-security-rabbithole",
     "title": "DtSR Episode 735 - AI Asymmetry as an Inevitability in CyberSecurity",
