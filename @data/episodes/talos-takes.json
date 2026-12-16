@@ -1,5 +1,22 @@
 [
   {
+    "id": "its-the-most-artex-ful-time-of-the-year",
+    "podcastId": "talos-takes",
+    "title": "It's the most ARTEX-ful time of the year",
+    "description": "<p><em>It’s the most ARTEX-ful time of the year,<br/>With the logs all screaming,<br/>And CyberStrike beaming,<br/>The threat actors near,<br/>It’s the most ARTEX-ful time of the year.</em></p><p><em>There’ll be patches for scanning,<br/>And incident planning,<br/>And SOC lights all a-glow.<br/>There’ll be AOFs flowing,<br/>And ticket queues growing,<br/>And warnings from long, long ago…</em></p><p>In all seriousness, the end of the year has historically been a busy season for cyber threats, and this year is no exception. Amy sits down with Yuri Kramarz and Craig Jackson from Talos IR to discuss the rapid escalation of agentic offensive frameworks like ARTEX and CyberStrikeAI. Yuri and Craig are working these cases on the front lines every single day, so this episode is packed with information on how these frameworks are actually operating in the wild, the specific tactics often overlooked by the news, and the real-world impact these tools are having on organizations right now.</p><p>If you’re looking to better prepare your organization for the new year, don't miss these hard-won lessons directly from the practitioners currently in the trenches.</p>",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "duration": 2171,
+    "audioUrl": "https://www.buzzsprout.com/2018149/episodes/20272191-it-s-the-most-artex-ful-time-of-the-year.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "what-sandbox-breaking-ai-swarms-reveal-about-tomorrows-cyber-threats",
     "podcastId": "talos-takes",
     "title": "What sandbox-breaking AI swarms reveal about tomorrow's cyber threats",
