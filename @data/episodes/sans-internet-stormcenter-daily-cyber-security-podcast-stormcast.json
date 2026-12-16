@@ -1,5 +1,22 @@
 [
   {
+    "id": "holiday-ir-planning-oracle-december-cspu-icloud-private-relay-leak-nemesiis-worm",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Holiday IR Planning; Oracle December CSPU; iCloud Private Relay Leak; NemesIIS Worm (Dec 16 2026)",
+    "description": "<br/>\nThis episode covers Russell Eubanks' ISC diary on deciding who can authorize incident containment over the holidays, Oracle's December 2026 monthly Critical Security Patch Update, the return of an iCloud Private Relay IP address leak in iOS 27.3, and updates on the NemesIIS worm and related breach notifications.<br/>\nWho Can Pull the Plug on December 24?<br/>\nIn his ISC diary, Russell Eubanks asks who is able to declare an incident and initiate containment measures that may affect business continuity, such as during a major ransomware outbreak. Johannes says this is a critical incident response question to answer before the holidays, including who first-line SOC incident responders or analysts should contact.<br/>\n<a href=\"https://isc.sans.edu/diary/Who%20Can%20Pull%20the%20Plug%20on%20December%2024%3F/33628\">https://isc.sans.edu/diary/Who%20Can%20Pull%20the%20Plug%20on%20December%2024%3F/33628</a><br/>\nOracle Critical Security Patch Update Advisory - December 2026<br/>\nOracle's December 2026 Critical Security Patch Update (CSPU), the smaller monthly update, contains 305 new security patches. It includes 110 new security patches for Oracle Communications, 90 of which may be remotely exploitable without authentication, and the CVSS 10.0 vulnerability is CVE-2026-78662 in the Go crypto SSH component of Oracle Communications Unified Assurance.<br/>\n<a href=\"https://www.oracle.com/security-alerts/cspudec2026.html\">https://www.oracle.com/security-alerts/cspudec2026.html</a><br/>\niCloud Private Relay Flaw Reintroduced<br/>\nMysk reports that iOS 27.3 reintroduced a regression in which iCloud Private Relay leaks the device's real IP address through WebTransport, an issue originally fixed in iOS 26.6.1 that remained fixed through iOS 27.2.1. Johannes explains that the earlier problem bypassed iCloud Private Relay when no compatible HTTP/3 relay was available, and that the fix was to refuse the connection so HTTP/3 falls back to HTTP/2.<br/>\n<a href=\"https://x.com/mysk_co/status/2132572645149270119\">https://x.com/mysk_co/status/2132572645149270119</a><br/>\nNemesIIS Worm<br/>\nESET Research identified a self-spreading worm, named NemesIIS Autohunt by its authors, that exploits the NemesIIS vulnerability (CVE-2026-142748) in internet-facing Microsoft IIS web servers. Johannes says the worm appears to be more focused, scanning parts of the internet as instructed by whoever launches it, and that breach notifications have come out for breaches caused by the NemesIIS vulnerability; he urges looking for systems that were missed and for indications of exploitation.<br/>\n<a href=\"https://x.com/esetresearch/status/2132531261348487376\">https://x.com/esetresearch/status/2132531261348487376</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-16T04:25:11.000Z",
+    "duration": 309,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10220.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10220,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10220"
+  },
+  {
     "id": "hidden-div-phishing-lure-apple-273-updates-citrix-netscaler-flaws-bluetooth-fix-",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Hidden div Phishing Lure; Apple 27.3 Updates; Citrix NetScaler Flaws; Bluetooth Fix (Dec 15 2026)",
