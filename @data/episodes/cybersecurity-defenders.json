@@ -1,5 +1,22 @@
 [
   {
+    "id": "everything-is-on-fire-ir-firms-are-full-and-attackers-have-ai-with-maxime-lamoth",
+    "podcastId": "cybersecurity-defenders",
+    "title": "Everything is on fire: IR firms are full and attackers have AI, with Maxime Lamothe-Brassard [356]",
+    "description": "<p>Incident response firms are at capacity. Gene Yu, founder of Blackpanda, wrote on LinkedIn that his responders are turning away breach victims several times a day, because AI-enabled attackers are finding the same basic vulnerabilities and entry points many orders of magnitude faster. This episode covers what that means for defenders and why the response has to run at machine speed.</p><p>Christopher Luft sits down with Maxime Lamothe-Brassard, co-founder and CEO of LimaCharlie.</p><p>In this conversation: why the pressure will not ease once this wave of vulnerabilities is patched, how likely bank and internet outages are, the 30 years of change-management habits that now work against defenders, tar pits and deception that waste an attacking agent's time, letting defensive AI act on its own and pull back on its own, and what LimaCharlie is building in response. That includes Mitigations, which blocks the exploit path for a CVE to buy time until the patch arrives, a crypto readiness view for the move to post-quantum cryptography, case management as the place where people and AI agents meet, and how the team now ships new security capabilities in weeks.</p><p>Mentioned in this episode<br>The Rescue of Evelyn Chang, with Gene Yu of Blackpanda (episode 141): https://youtu.be/pO-KX4ne7kg</p><p>Chapters<br>0:00 Intro<br>0:26 Gene Yu: incident response firms are at capacity<br>2:15 Why the pressure will not ease<br>5:14 How much worse this gets<br>8:01 Defenders and 30 years of slow change management<br>9:58 Deception, tar pits, and wasting an attacker's time<br>12:29 Letting defensive AI act on its own<br>14:18 Built API-first, now run by AI<br>15:37 Mitigations: a tool built for AI to operate<br>24:32 Crypto readiness<br>26:21 AI, mathematics, and magic<br>28:17 Building security products with AI<br>30:17 Pricing for the new reality<br>32:43 An MVP in a week<br>36:11 Cases: where people and AI agents meet<br>39:11 Email Security and what slows a build down<br>44:35 One place for all the telemetry<br>47:03 Advice for the holidays</p><p>Support our show by sharing your favorite episodes with a friend, subscribe, give us a rating or leave a comment on your podcast platform.</p><p>This podcast is brought to you by LimaCharlie, the security infrastructure AI runs on. Start today for free at https://limacharlie.io/</p><p>Subscribe to The Cybersecurity Defenders Podcast on Spotify: https://open.spotify.com/show/6ep00zeY3S8ffZ4o0UeSps</p>",
+    "publishedAt": "2026-12-16T19:10:30.000Z",
+    "duration": 2902,
+    "audioUrl": "https://media.transistor.fm/361e268c/e6f93917.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 356,
+    "seasonNumber": 4,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://share.transistor.fm/s/361e268c"
+  },
+  {
     "id": "did-ai-just-break-encryption-the-nsas-warning-with-maxime-lamothe-brassard-355",
     "podcastId": "cybersecurity-defenders",
     "title": "Did AI just break encryption? The NSA's warning with Maxime Lamothe-Brassard [355]",
