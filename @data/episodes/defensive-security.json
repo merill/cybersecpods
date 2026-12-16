@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-vs-encryption-how-worried-should-security-leaders-actually-be",
+    "podcastId": "defensive-security",
+    "title": "AI vs. Encryption: How Worried Should Security Leaders Actually Be?",
+    "description": "<p>On December 9 we got the first hint of what it might cost to exploit the cryptography weaknesses OpenAI and Anthropic say their AI models found: hundreds of millions to billions of dollars, by researchers’ estimate as reported by the New York Times. In this update to last week’s video, Andrew Kalat looks at what that means for companies. What would actually break if elliptic curve cryptography fell? How does this compare with the attacks that are hurting companies today? What should security leaders do now? He also makes a case that AI finding these weaknesses may turn out to be good for security. As of December 10, 2026.</p>\n<p>The short version<br />– At the reported cost, this is a strategic risk to prepare for, not this year’s emergency. Exploited vulnerabilities, social engineering and identity compromise remain the bigger threats.<br />– The danger nearest to most companies is the migration itself. Chrome plans to stop trusting P-256 certificate authority keys on March 15, 2027, and a missed certificate chain is an outage that nobody had to break any cryptography to cause.<br />– Seven steps: give the work an owner; find where you use cryptography; meet the deadline you know about; ask your vendors hard questions; turn on hybrid post-quantum key exchange; build cryptographic agility; plan your response to a broken algorithm.<br />– Keep patching, keep protecting identities, and keep testing your backups.</p>\n<p>Last week’s video: AI Breaks Encryption? Not So Fast</p>\n<p>Chapters<br />0:00 Opening<br />1:38 What we know now<br />3:54 The reported price tag<br />5:39 Washington<br />7:04 “Breaking encryption” isn’t on or off<br />8:49 What an attack would cost<br />11:08 It’s not just encryption<br />15:23 How would you detect it?<br />16:46 Compared with today’s threats<br />19:06 The AI risk that’s already here<br />20:51 Why this doesn’t mean all encryption is broken<br />22:39 Maybe this is a good thing<br />27:40 The near-term threat: the migration<br />29:51 Who should move faster<br />31:21 What I’d do: seven steps<br />34:53 How much to spend<br />36:16 What would change my assessment<br />37:09 In conclusion</p>\n<p>Sources<br />– OpenAI and Anthropic, joint statement, Dec 5, 2026: https://anthropic.com/news/joint-statement-cryptography<br />– New York Times, “How Anthropic’s AI Discovery Ignited a Race to Protect the Internet”, Dec 9, 2026: https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html<br />– New York Times, Dec 7, 2026: https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html<br />– Google, “Keeping HTTPS connections safe in Chrome”, Dec 3, 2026: https://blog.google/security/keeping-https-connections-safe-in-chrome/<br />– Google Trust Services, P-256 intermediates: https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults<br />– Anthropic, usage policy on cryptanalysis, Dec 8, 2026: https://claude.com/changelog/cyber-safeguards-cryptanalysis<br />– Nextgov/FCW, the NSA’s response, Dec 8, 2026: https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/<br />– Verizon 2026 Data Breach Investigations Report: https://www.verizon.com/business/resources/T5a3/reports/2026-dbir-data-breach-investigations-report.pdf<br />– Mandiant M-Trends 2026: https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026<br />– NIST, first three post-quantum standards (FIPS 203, 204, 205), August 2024: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards<br />– NIST NCCoE, SP 1800-38, Migration to Post-Quantum Cryptography (draft): https://csrc.nist.gov/pubs/sp/1800/38/iprd</p>",
+    "publishedAt": "2026-12-16T15:00:03.000Z",
+    "duration": 2535,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/riverside_magic_episode_defsec_s_studio.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/ai-vs-encryption-how-worried-should-security-leaders-actually-be/"
+  },
+  {
     "id": "getting-started-with-artex-without-getting-fired",
     "podcastId": "defensive-security",
     "title": "Getting Started with ARTEX Without Getting Fired",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-169/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-168",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 168",
-    "description": "https://nakedsecurity.sophos.com/2016/08/18/nists-new-password-rules-what-you-need-to-know/\n\nhttp://www.extremetech.com/extreme/234031-your-guide-to-the-shadow-brokers-nsa-theft-which-puts-the-snowden-leaks-to-shame\n\nhttp://phys.org/news/2016-08-people-software-percent.html\n\nhttp://www.csoonline.com/article/3108025/cyber-attacks-espionage/cerber-ransomware-earns-2-3mil-with-0-3-response-rate.html",
-    "publishedAt": "2016-08-21T23:25:19.000Z",
-    "duration": 3088,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-168-1.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-168/"
   }
 ]
