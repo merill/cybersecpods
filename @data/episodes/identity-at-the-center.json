@@ -1,5 +1,22 @@
 [
   {
+    "id": "469-sponsor-spotlight-token-security",
+    "podcastId": "identity-at-the-center",
+    "title": "#469 - Sponsor Spotlight - Token Security",
+    "description": "<p>Jim McDonald reconnects with Ido Shlomo, CTO and co-founder of Token Security, live from the Gartner IAM Summit in Las Vegas. Ido was last on the show in October 2024 (episode 309), when the conversation centered on machine identity. Since then, AI agents have turned that long-simmering problem into an urgent one. Jim and Ido talk through why controlling AI through access beats restricting the model, the maturity path from discovery to enforcement to governance, and why the lessons we never fully learned from service accounts are back on the table. They cover where to start looking for agents, whether agents should act as the employee or get their own identity, who owns department-built agents, MCP gateways as identity-aware control points, and how agent identity fits next to IGA. Ido also describes Token Security's newly launched agent registration and agent access review capabilities. The episode closes with personal AI assistants, privacy, and whether AI will break encryption.</p><p><br></p><p><br></p><p><br></p><p>Made possible with support from Token Security. Learn more at token.security/idac</p><p><br></p><p>Connect with Ido: https://www.linkedin.com/in/ido--shlomo/</p><p><br></p><p>Connect with us on LinkedIn:</p><p><br></p><p>Jim McDonald: https://www.linkedin.com/in/jimmcdonaldpmp/</p><p><br></p><p>Jeff Steadman: https://www.linkedin.com/in/jeffsteadman/</p><p><br></p><p>Visit the show on the web at idacpodcast.com</p><p><br></p><p><br></p><p>00:00 Intro</p><p>00:30 Welcome back, Ido</p><p>01:14 From machine identity to AI agents</p><p>03:43 Optimist, not a doomer</p><p>04:38 Where did the non-human identity conversation go?</p><p>07:09 Governance lessons from service accounts</p><p>11:42 You can't manage what you can't see</p><p>13:58 Where to look first when discovering agents</p><p>17:36 Auditing agent actions: the user or the agent?</p><p>21:29 Employee identity vs. dedicated agent identity</p><p>25:25 Who owns department-built agents?</p><p>28:59 MCP servers and gateways as control points</p><p>31:36 Sponsor acknowledgment and Token Security's approach</p><p>35:51 Agent identity and your IGA program</p><p>38:09 Where machine identities fit</p><p>39:19 Lifecycle and auditability for ephemeral agents</p><p>41:39 Cleanup and agents that expand their own access</p><p>44:36 Lighter note: personal AI assistants and privacy</p><p>50:53 Not-so-light note: will AI break encryption?</p><p>55:09 Wrap-up</p><p><br></p><p><br></p><p>IDAC, Identity at the Center, Jeff Steadman, Jim McDonald, Ido Shlomo, Token Security, Sponsor Spotlight, AI agents, agentic AI, AI agent identity, agent governance, agent registry, agent access reviews, non-human identity, NHI, machine identity, workload identity, service accounts, MCP, MCP gateway, identity governance, IGA, least privilege, joiner mover leaver, privilege escalation, auditability, crypto agility, Gartner IAM Summit</p>",
+    "publishedAt": "2026-12-16T10:00:00.000Z",
+    "duration": 3376,
+    "audioUrl": "https://anchor.fm/s/c5fefcc/podcast/play/131054002/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fe7f8079f-2fc4-6087-2190-951270c76f24.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/1976139/1976139-1687984222617-91fa1466c536c.jpg",
+    "episodeNumber": 469,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://podcasters.spotify.com/pod/show/identity-at-the-center/episodes/469---Sponsor-Spotlight---Token-Security-e3ttuvi"
+  },
+  {
     "id": "468-gartner-iam-summit-2026-ivip-with-rebecca-archambault",
     "podcastId": "identity-at-the-center",
     "title": "#468 - Gartner IAM Summit 2026 - IVIP with Rebecca Archambault",
