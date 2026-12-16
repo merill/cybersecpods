@@ -1,5 +1,22 @@
 [
   {
+    "id": "nemesiis-how-artex-and-ai-tools-accelerate-mass-exploitation",
+    "podcastId": "shadowtalk",
+    "title": "NemesIIS: How Artex and AI Tools Accelerate Mass Exploitation",
+    "description": "<p>In this episode of ShadowTalk, John Dilgen and Dylan Deane break down NemesIIS (CVE-2026-142748), a critical flaw in classic ASP.NET that attackers began exploiting within a day of Microsoft's patch. They explain how a single web request lets attackers run code on IIS servers, including Exchange and SharePoint, and why the machine keys and cloud credentials attackers stole can outlast the patch.</p><p>Get an exclusive look at ReliaQuest's latest threat research, including the compile trace that reveals exploitation even when attackers change their commands. Learn what defenders can do now, from confirming servers are truly patched and rotating every key they could reach to hunting back to December 8 and automating containment.</p><p><b>Resources:</b> <a href='https://linktr.ee/ReliaQuestShadowTalk'>https://linktr.ee/ReliaQuestShadowTalk</a></p><p><b>John Dilgen:</b> Cyber Threat Intelligence Analyst at ReliaQuest, where he specializes in researching cyber threats impacting ReliaQuest customers. With a strong technical background, he previously served as an Incident Response Analyst and Trainer at ReliaQuest.</p><p><b>Dylan Deane:</b> Technical Product Marketing Manager at ReliaQuest who prior to joining the product marketing team, spent four years in our threat research department as a Threat Hunter where his primary focus was intrusion response and hunting for advanced TTPs.</p>",
+    "publishedAt": "2026-12-16T21:00:00.000Z",
+    "duration": 1606,
+    "audioUrl": "https://www.buzzsprout.com/2154459/episodes/20285955-nemesiis-how-artex-and-ai-tools-accelerate-mass-exploitation.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "post-ai-cryptography-why-the-post-quantum-clock-just-sped-up",
     "podcastId": "shadowtalk",
     "title": "Post-AI Cryptography: Why the Post-Quantum Clock Just Sped Up",
