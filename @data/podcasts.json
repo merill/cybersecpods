@@ -1475,7 +1475,7 @@
     "cadence": "daily",
     "format": "interview",
     "authors": [],
-    "lastEpisodeDate": "2026-12-16T17:06:36.000Z",
+    "lastEpisodeDate": "2026-12-17T14:50:57.000Z",
     "firstEpisodeDate": "2026-04-21T13:38:20.000Z",
     "episodeCount": 500,
     "hasVideo": false,
@@ -1713,9 +1713,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-16T16:05:24.000Z",
+    "lastEpisodeDate": "2026-12-17T14:54:49.000Z",
     "firstEpisodeDate": "2026-07-06T13:49:42.000Z",
-    "episodeCount": 112,
+    "episodeCount": 114,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -2449,7 +2449,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 6,
-        "fetchedAt": "2026-12-16T06:19:06.246Z"
+        "fetchedAt": "2026-12-17T06:19:48.763Z"
       }
     },
     "recentReviews": [
@@ -2656,7 +2656,7 @@
       "apple": {
         "averageRating": 4.5,
         "ratingCount": 10,
-        "fetchedAt": "2026-12-16T06:19:08.422Z"
+        "fetchedAt": "2026-12-17T06:19:51.116Z"
       }
     },
     "recentReviews": [
@@ -3040,16 +3040,7 @@
         "ratingCount": 4,
         "fetchedAt": "2026-12-17T06:19:54.547Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Cyber updates and more",
-        "content": "This is one of the podcasts that helps you catch up on uncovered cyber topics and other key updates of the week",
-        "author": "Wooyilac",
-        "updatedAt": "2025-04-11T00:00:45-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "inside-darknet",
@@ -4788,7 +4779,44 @@
         "ratingCount": 16,
         "fetchedAt": "2026-12-17T06:20:07.768Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 2,
+        "title": "Just ok",
+        "content": "The one with Roland was really good the others have been hit and miss.",
+        "author": "cisoNYC",
+        "updatedAt": "2022-01-04T02:29:33-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "A must listen for all security leaders",
+        "content": "Great podcast. Facinating to get both practical guidance and the historical context from the leaders of one of the planet's biggest tech companies.",
+        "author": "nicfill",
+        "updatedAt": "2021-05-18T10:06:29-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Great new cybersecurity podcast!",
+        "content": "It’s awesome to hear Bret talk cloud security with Mark Russinovich, a true pioneer. Looking forward to hearing who’s next up for an interview! This show’s well worth your time.",
+        "author": "Frogstar5",
+        "updatedAt": "2021-05-13T14:40:00-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Excellent show",
+        "content": "Highly recommend this new show - folks from the CyberWire and Microsoft teaming up is bound to be great!",
+        "author": "Meatball_army_2021",
+        "updatedAt": "2021-05-13T14:24:25-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Depth of Knowledge shines through",
+        "content": "It’s clear that the host has been in this game a while and has the scars, and the Rolodex, to show for it. Great to hear a podcast where a veteran of the game shares his experience alongside others that provide valuable additional perspective, not just affirmation of what the host says.",
+        "author": "GottaRun21",
+        "updatedAt": "2021-05-13T14:16:19-07:00"
+      }
+    ]
   },
   {
     "id": "security-weekly-news-audio",
@@ -5593,7 +5621,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 2,
-        "fetchedAt": "2026-12-16T06:19:41.405Z"
+        "fetchedAt": "2026-12-17T06:20:15.428Z"
       }
     }
   },
