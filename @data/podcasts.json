@@ -2894,7 +2894,16 @@
         "ratingCount": 4,
         "fetchedAt": "2026-12-16T06:19:10.781Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Must-Listen for Identity Pros",
+        "content": "For anyone working in identity security, IAM, or cybersecurity leadership, this podcast offers valuable insights into modern threats, resilience strategies, and the importance of protecting hybrid environments.",
+        "author": "Ilse ☺️",
+        "updatedAt": "2026-02-27T06:06:05-07:00"
+      }
+    ]
   },
   {
     "id": "identity-at-the-center",
@@ -4267,9 +4276,9 @@
         "websiteUrl": "https://jbu.me/"
       }
     ],
-    "lastEpisodeDate": "2026-12-16T04:25:11.000Z",
+    "lastEpisodeDate": "2026-12-17T02:55:12.000Z",
     "firstEpisodeDate": "2016-04-01T01:40:02.000Z",
-    "episodeCount": 2581,
+    "episodeCount": 2582,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
