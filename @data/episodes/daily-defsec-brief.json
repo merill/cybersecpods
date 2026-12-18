@@ -1,5 +1,22 @@
 [
   {
+    "id": "1password-breach-root-cause-a-fake-job-interview-a-stolen-token-a-tag-that-skipp",
+    "podcastId": "daily-defsec-brief",
+    "title": "1Password breach root cause: a fake job interview, a stolen token, a tag that skipped review",
+    "description": "<p>On December 17, 2026, 1Password published the root cause and a technical analysis of its November 2026 security incident. This is 1Password's account of the attack, step by step: someone posing as a recruiter, a coding challenge on a developer's own personal computer, a GitHub command line token stolen from the developer's Linux work laptop, workflow secrets printed to job logs from a new branch, and a release tag on an unreviewed commit that the pipeline built and deployed to production. Much of that is how GitHub works for everyone, so this video covers what teams that ship code can check: who can create a tag that matches the release pattern, and whether deploy secrets sit in an environment limited to release branches and tags. For customers: where the stolen records came from, what 1Password now says about vaults, what the timeline shows about the 1Password-themed phishing KnowBe4 saw from November 15, and what to watch for. Still open: how many customers were affected, and which repositories three stolen GitHub App keys could write to. 1Password has not named the attacker. This is what we know as of the evening of Thursday, December 17, 2026.</p><p>1Password asks customers to report anything suspicious to support@1password.com.</p><p>Sources:<br />1Password, technical analysis (Dec 17, 2026): https://1password.com/blog/security-incident-technical-analysis-nov-2026<br />1Password, root cause and remediation (Dec 17, 2026): https://1password.com/blog/security-incident-root-cause-remediation-nov-2026<br />1Password, incident update (Nov 25, 2026, updated Dec 17): https://1password.com/blog/update-on-nov-2026-security-incident<br />KnowBe4 Threat Lab (Dec 4, 2026): https://blog.knowbe4.com/1password-impersonation-phishing-breach-disclosure<br />Datadog Security Labs, the 1Phish kit: https://securitylabs.datadoghq.com/articles/hook-line-vault-a-deep-dive-into-1phish/<br />GitHub Docs, who can read repository secrets: https://docs.github.com/en/actions/reference/security/secure-use<br />GitHub Docs, deployments and environments: https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments<br />GitHub Docs, rules for rulesets: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets<br />FBI, 2024 advice on hiring tests (the notice is not about 1Password): https://www.ic3.gov/PSA/2024/PSA240903</p>",
+    "publishedAt": "2026-12-18T00:31:35.000Z",
+    "duration": 527,
+    "audioUrl": "https://api.riverside.com/hosting-analytics/media/791f4f9abde8ecaecdca19698d85f30d289cd1c5c375c56a000e41da71b5205a/eyJlcGlzb2RlSWQiOiI2OTc2M2YxNC05MjMxLTRhYTQtOTgyOC1kZTdkNTMyMWViZTAiLCJwb2RjYXN0SWQiOiJkMjFhMzBkMS1iNTAyLTQ3MGUtYjM0YS02MzgxNDU1NzVjNzIiLCJhY2NvdW50SWQiOiI2NzMwZWE2ODJhNzMyZWRiZWNmMWVlMzMiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyNDdlZTdhMTE1MzdkOGFjMzY4YjI2L2RhaWx5LWRlZnNlYy0yMDI2LTEyLTE4X18wLTMxLTM3Lm1wMyJ9.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://hosting-media.riverside.com/media/podcasts/d21a30d1-b502-470e-b34a-638145575c72/logos/d8a2469c-4d27-4790-ac31-ecd6b8f6f449.png",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "microsoft-365-account-hacked-the-cleanup-steps-in-order",
     "podcastId": "daily-defsec-brief",
     "title": "Microsoft 365 account hacked: the cleanup steps, in order",
