@@ -1,5 +1,22 @@
 [
   {
+    "id": "replay-the-crowdstrike-settings-that-actually-stop-us-or-ep-191",
+    "podcastId": "the-cyber-threat-perspective",
+    "title": "[Replay] The CrowdStrike Settings That Actually Stop Us | Ep 191",
+    "description": "<p>Your EDR is only as good as how it's configured. In this replay, Spencer and Tyler open up the CrowdStrike Falcon console and walk through the specific settings that decide whether your team catches an attack or never sees it coming.</p><p>Drawing on what they see during internal pen tests, they cover:</p><ul><li>Why the same EDR product can perform so differently from one environment to the next</li><li>The Falcon settings that actually slow down or stop pen testers</li><li>Where untuned EDR leaves gaps attackers count on</li></ul><p>If you're closing out the year with a security review, this one is worth a listen before 2027.</p><p>Resources:</p><ul><li>Blog: <a href=\"https://offsec.blog\" rel=\"noopener noreferrer nofollow\">https://offsec.blog</a></li><li>Work with us on an internal pen test: <a href=\"https://securit360.com\" rel=\"noopener noreferrer nofollow\">https://securit360.com</a></li></ul>",
+    "publishedAt": "2026-12-18T12:27:12.000Z",
+    "duration": 2282,
+    "audioUrl": "https://api.riverside.com/hosting-analytics/media/9b7a9a266bf76768164391644baeeaececf46e6dc4814932b7f05c8df8f11866/eyJlcGlzb2RlSWQiOiIyMmUzMjA0NS0yOTVmLTQ4ZjctOGVlOC0zYzMzMDBiZjczMTUiLCJwb2RjYXN0SWQiOiIwMGJkN2RjZS02NWI0LTQ1MWYtYjkxNC01MzY2MmY3MWZiNmUiLCJhY2NvdW50SWQiOiI2YWVhMzg2MzQwYmFhOTNlOTZjZTNjY2EiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyNTI2ZmNiNzUyZDY1MWU4ODM5MDcyL2N5YmVyLXRocmVhdC1wZXJzcGVjdGl2ZS0wZzYxNS0yMDI2LTEyLTE4X18xMi0yOC00NS5tcDMifQ==.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://hosting-media.riverside.com/media/podcasts/00bd7dce-65b4-451f-b914-53662f71fb6e/logos/67ec1de1-da98-4be9-8f18-98501539796e.jpeg",
+    "episodeNumber": null,
+    "seasonNumber": 1,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "owasp-top-10-part-10-mishandling-of-exceptional-conditions-or-ep-206",
     "podcastId": "the-cyber-threat-perspective",
     "title": "OWASP Top 10 Part 10: Mishandling of Exceptional Conditions | Ep 206",
