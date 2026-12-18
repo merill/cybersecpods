@@ -1305,9 +1305,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-18T08:00:00.000Z",
+    "lastEpisodeDate": "2026-12-18T21:36:00.000Z",
     "firstEpisodeDate": "2020-08-04T21:12:08.000Z",
-    "episodeCount": 1922,
+    "episodeCount": 1923,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1626,9 +1626,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-17T21:30:00.000Z",
+    "lastEpisodeDate": "2026-12-18T21:55:00.000Z",
     "firstEpisodeDate": "2015-12-21T20:19:00.000Z",
-    "episodeCount": 3855,
+    "episodeCount": 3856,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -4862,9 +4862,9 @@
     "cadence": "weekly",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-15T22:00:00.000Z",
+    "lastEpisodeDate": "2026-12-18T22:00:00.000Z",
     "firstEpisodeDate": "2016-04-28T20:28:38.000Z",
-    "episodeCount": 863,
+    "episodeCount": 864,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -5546,6 +5546,43 @@
         "fetchedAt": "2026-12-18T06:19:21.946Z"
       }
     },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Great information and presentation",
+        "content": "Highly recommend if you are a network defender.",
+        "author": "Rygorr",
+        "updatedAt": "2026-07-17T14:09:41-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Great cybersecurity podcast!",
+        "content": "Awesome and well produced podcast with useful cybersecurity and pentesting content.",
+        "author": "Dave McCollough",
+        "updatedAt": "2025-12-12T06:46:41-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Love it",
+        "content": "Lots of great helpful and actionable cybersecurity content. Easy to follow and well produced.",
+        "author": "dareyoutomove",
+        "updatedAt": "2024-10-12T09:27:57-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Pentesting 101",
+        "content": "My go to podcast for understanding the nuts/bolts of pentesting. Appreciate you guys!",
+        "author": "Rich-Barr",
+        "updatedAt": "2023-11-01T04:42:09-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Worth a listen",
+        "content": "Great insight and advice and actually very entertaining.",
+        "author": "Chris Y Doyle",
+        "updatedAt": "2022-09-14T12:09:26-07:00"
+      }
+    ],
     "submittedBy": "techspence"
   },
   {
