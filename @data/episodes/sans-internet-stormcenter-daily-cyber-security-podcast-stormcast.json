@@ -1,5 +1,22 @@
 [
   {
+    "id": "mcp-scans-and-ai-named-ssh-logins-php-security-update-exploited-barracuda-esg-fl",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
+    "description": "<br/>\nIn this episode of the SANS Internet Storm Center Stormcast for December 18, 2026, Johannes Ullrich discusses an ISC guest diary on scans for Model Context Protocol (MCP) servers and SSH logins using AI-tool usernames, a PHP security update fixing escapeshellcmd shell escaping and MySQL string escaping bypasses, and the exploited unauthenticated command injection vulnerability CVE-2026-151754 in the Barracuda Email Security Gateway (ESG).<br/>\nProbing for AI Tooling: MCP Scans and AI-Named SSH Logins<br/>\nISC intern Mishal Thomas, a SANS.edu undergraduate student, analyzed DShield honeypot data showing a steady stream of scans for exposed MCP servers, many from researchers, along with SSH login attempts using AI-tool usernames such as claude and openclaw. The diary advises not exposing MCP servers, securing SSH access with key-based authentication, and avoiding default usernames.<br/>\n<a href=\"https://isc.sans.edu/diary/Probing%20for%20AI%20Tooling%3A%20MCP%20Scans%20and%20AI-Named%20SSH%20Logins%20%5BGuest%20Diary%5D/33596\">https://isc.sans.edu/diary/Probing%20for%20AI%20Tooling%3A%20MCP%20Scans%20and%20AI-Named%20SSH%20Logins%20%5BGuest%20Diary%5D/33596</a><br/>\nPHP Update<br/>\nPHP released a security update that fixes several memory allocation vulnerabilities and two related injection flaws: a shell escaping bypass in escapeshellcmd (CVE-2026-128988) that is exploitable with certain legacy character sets, and a MySQL string escaping bypass (CVE-2026-151070) affecting mysqli_real_escape_string on gb18030 connections. The fixes are in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1.<br/>\n<a href=\"https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph\">https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph</a><br/>\n<a href=\"https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</a><br/>\nUnauthenticated Command Injection Vulnerability in Barracuda Email Security Gateway (ESG) CVE-2026-151754<br/>\nBarracuda patched an unauthenticated command injection vulnerability in a component of the ESG web interface, which Barracuda says has been exploited against a limited number of appliances to obtain root access, install persistent malicious files, and remove log entries. Patch BNSF-40690 covers firmware 9.2.x through 9.4.x, and 9.1.x and earlier must upgrade to 9.4.0.033.<br/>\n<a href=\"https://trust.barracuda.com/security/cve-2026-151754\">https://trust.barracuda.com/security/cve-2026-151754</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-18T03:05:10.000Z",
+    "duration": 290,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10224.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10224,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10224"
+  },
+  {
     "id": "cisco-asaftd-exploited-vpn-rce-bsi-keenadu-android-warnings-oracle24shell-xdb-rc",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Cisco ASA/FTD Exploited VPN RCE; BSI Keenadu Android Warnings; Oracle24Shell XDB RCE (Dec 17 2026)",
