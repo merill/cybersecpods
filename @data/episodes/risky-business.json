@@ -1,5 +1,22 @@
 [
   {
+    "id": "soap-box-ai-assistants-are-being-attacked-via-email",
+    "podcastId": "risky-business",
+    "title": "Soap Box: AI assistants are being attacked via email",
+    "description": "<p>In this sponsored Soap Box edition of the Risky Business podcast Patrick Gray chats with Sublime Security CEO and co-founder Josh Kamdjou about the latest email attack techniques targeting AI assistants.</p>\n\n<p>So far, attacks against these AI assistants have been few and far between, but that’s starting to change. Josh talks through some of the attacks the Sublime team have observed, before looking at where this is all going.</p>\n\n<p>This is a fascinating chat about new attack classes that are just kicking off now. Don’t miss it!</p>\n\n<p>This episode is also available on <a href=\"https://youtu.be/BFSQrml6HPQ\">YouTube</a>.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                 \t</ul>",
+    "publishedAt": "2026-12-18T00:39:00.000Z",
+    "duration": 1801,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SOAPBOX114.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": null,
+    "appleEpisodeId": null,
+    "link": "https://risky.biz/SOAPBOX114/"
+  },
+  {
     "id": "risky-business-864-iis-had-a-bad-week",
     "podcastId": "risky-business",
     "title": "Risky Business #864 -- IIS had a bad week",
@@ -1681,22 +1698,5 @@
     "episodeType": null,
     "appleEpisodeId": null,
     "link": "https://risky.biz/RB794/"
-  },
-  {
-    "id": "risky-business-793-scattered-spider-is-hijacking-mx-records",
-    "podcastId": "risky-business",
-    "title": "Risky Business #793 -- Scattered Spider is hijacking MX records",
-    "description": "<p>In this week’s edition of Risky Business Dmitri Alperovitch and Adam Boileau join Patrick Gray to talk through the week’s news, including:</p>\n\n<ul>\n  <li>EXCLUSIVE: A Scattered Spider-style crew is hijacking DNS MX entries and compromising enterprises within minutes</li>\n  <li>The SVG format brings the all horrors of HTML+JS to image files, and attackers have noticed</li>\n  <li>Brian Krebs eats a 6.3Tbps DDoS … ‘cause that’s how you demo your packet cannon</li>\n  <li>Law enforcement takes out Lumma Stealer, Qakbot, Danabot and some dark web drug traffickers</li>\n  <li>Iranian behind 2019 Baltimore ransomware mysteriously appears in North Carolina and pleads guilty</li>\n  <li>CISA’s leadership is fleeing in droves, even though the US needs them more than ever.</li>\n</ul>\n\n<p>This week’s episode is sponsored by Thinkst Canary. Long time friend of the show Haroon Meer joins and talks through where he feels the industry is at, having just returned home from the AI-fueled hype at this year’s RSA conference.</p>\n\n<p>This episode is also available on <a href=\"https://youtu.be/VDk__mgXCH4\">Youtube</a>.</p>\n\n                \n                \n                <h3 class=\"panel-title\">Show notes</h3>\n                \t<ul>\n                  \t\n                    \t<li><a href=\"https://www.nextgov.com/cybersecurity/2025/05/china-linked-silk-typhoon-hackers-accessed-commvault-cloud-environments-person-familiar-says/405579/\">China-linked ‘Silk Typhoon’ hackers accessed Commvault cloud environments, person familiar says - Nextgov/FCW\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://risky.biz/risky-bulletin-svg-use-for-phishing-explodes-in-2025/\">Risky Bulletin: SVG use for phishing explodes in 2025 - Risky Business Media\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://krebsonsecurity.com/2025/05/krebsonsecurity-hit-with-near-record-6-3-tbps-ddos/\">KrebsOnSecurity Hit With Near-Record 6.3 Tbps DDoS – Krebs on Security\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/midwestern-cellcom-telcom-cyberattack\">Midwestern telco Cellcom confirms cyber incident after days of service outages | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://www.cybersecuritydive.com/news/microsoft-takedown-lumma-stealer/748727/\">Microsoft leads international takedown of Lumma Stealer | Cybersecurity Dive\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://x.com/g0njxa/status/1925905296137838626?s=46&t=VLIuBKdOq3MvRk4IpV-_-A\">Who said what? on X: \"Message from the administrator of Lumma Stealer on the forums about the recent events🕊️👀 https://t.co/MOjCSMMErK\" / X\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/hackers-charged-infrastructure-dismantled-operation-endgame\">Ransomware hackers charged, infrastructure dismantled in international law enforcement operation | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://krebsonsecurity.com/2025/05/oops-danabot-malware-devs-infected-their-own-pcs/\">Oops: DanaBot Malware Devs Infected Their Own PCs – Krebs on Security\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/doj-charges-man-allegedly-behind-qakbot-malware\">DOJ charges man allegedly behind Qakbot malware | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/global-law-enforcement-arrest-270-tied-to-dark-web-drug-sales\">US, Europol arrest 270 dark web drug traffickers in Operation RapTor | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/iranian-years-decades-guilty-ransomware\">Iranian pleads guilty to launching Baltimore ransomware attack, faces 30 years behind bars | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/decentralized-crypto-platform-cetus-theft\">Decentralized crypto platform Cetus hit with $223 million hack | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/nearly-70000-impacted-coinbase-breach\">Nearly 70,000 impacted by Coinbase breach involving $20 million ransom demand | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://www.9news.com.au/world/usa-new-york-crypto-investor-is-charged-with-kidnapping-and-torturing-a-man/9756fcd9-1e8f-4895-9407-bac5ef0048bd\">USA: Crypto investor charged with kidnapping, torturing man in an NYC apartment\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://therecord.media/vietnam-orders-telegram-messaging-ban\">Vietnam orders ban on Telegram messaging app over security concerns | The Record from Recorded Future News\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://www.reuters.com/world/us/hacker-who-breached-communications-app-used-by-trump-aide-stole-data-across-us-2025-05-21/\">Exclusive: Hacker who breached communications app used by Trump aide stole data from across US government | Reuters\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://www.cybersecuritydive.com/news/cisa-senior-official-departures/748992/\">CISA loses nearly all top officials as purge continues | Cybersecurity Dive\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                    \t<li><a href=\"https://www.washingtonpost.com/national-security/2025/05/23/national-security-council-trump-rubio/\">White House dismisses scores of National Security Council staff - The Washington Post\n</a></li>\n\t\t\t\t\t\t\t\t\t\t\n                 \t</ul>",
-    "publishedAt": "2025-05-28T04:56:57.000Z",
-    "duration": 3892,
-    "audioUrl": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB793.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": null,
-    "appleEpisodeId": null,
-    "link": "https://risky.biz/RB793/"
   }
 ]
