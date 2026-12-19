@@ -1,5 +1,22 @@
 [
   {
+    "id": "7ms-753-tales-of-pentest-pwnage-part-95",
+    "podcastId": "7-minute-security",
+    "title": "7MS #753: Tales of Pentest Pwnage – Part 95",
+    "description": "<p>Hey friends! Today's tale of pentest pwnage is a bit of a scatterbrained one, coming to you live from the pentest muck, where a few hardened networks (and some recent <a href= \"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/11/kb5135557-ntlm-signing-security-improvements\" target=\"_blank\" rel=\"noopener\">NTLM signing changes in Windows</a>) are killing my favorite attacks and seriously chapping my hide. I talk about what I'm trying instead, including digging through SCCM distribution points with <a href= \"https://7minsec.wiki/pentesting/internal/cmloot/\" target=\"_blank\" rel=\"noopener\">cmloot</a>, hunting for secrets with <a href= \"https://github.com/praetorian-inc/titus\" target=\"_blank\" rel= \"noopener\">Titus</a> and <a href= \"https://github.com/trufflesecurity/trufflehog/releases\" target= \"_blank\" rel=\"noopener\">TruffleHog</a>, and keeping <a href= \"https://github.com/S3cur3Th1sSh1t/SnafflePy\" target=\"_blank\" rel= \"noopener\">SnafflePy</a> from getting hopelessly stuck. Oh, and if you've got a favorite general-purpose tool for sniffing out secrets in a big ol' folder of files, please tell me!</p>",
+    "publishedAt": "2026-12-19T01:07:00.000Z",
+    "duration": 1143,
+    "audioUrl": "https://traffic.libsyn.com/secure/7minsec/7MS-753-Tales_of_Pentest_Pwnage-Part_95.mp3?dest-id=1921835",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://7minsec.libsyn.com/7ms-753-tales-of-pentest-pwnage-part-95"
+  },
+  {
     "id": "7ms-752-tales-of-pentest-pwnage-part-94",
     "podcastId": "7-minute-security",
     "title": "7MS #752: Tales of Pentest Pwnage – Part 94",
