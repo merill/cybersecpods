@@ -1,5 +1,22 @@
 [
   {
+    "id": "the-rat-is-out-of-the-bag-research-saturday",
+    "podcastId": "cyberwire-daily",
+    "title": "The RAT is out of the bag. [Research Saturday]",
+    "description": "<p>Today we are joined by <a href=\"https://www.linkedin.com/in/danielmakelley/\">Daniel Kelley</a>, Senior Security Researcher from <a href=\"https://www.varonis.com/\">Varonis</a>' Threat Labs team, discussing StealC Is Back, and This Time It's a RAT. Four months after law enforcement disrupted the StealC infostealer operation through Operation Endgame, its seller has resurfaced with Stadia, a more expansive remote access trojan built using StealC's original code. </p>\n<p>Researchers at Varonis Threat Labs found that Stadia combines credential and cryptocurrency theft with powerful remote access capabilities, including hidden desktop control, command execution, file management, and process monitoring. The investigation reveals how quickly cybercriminal operations can rebuild after a takedown and highlights key indicators organizations can monitor to detect and defend against the new threat.</p>\n<p><strong>The research and executive brief can be found here:</strong></p>\n<ul>\n  <li><a href=\"https://www.varonis.com/blog/stealc-returns\">StealC Is Back, and This Time It's a RAT</a></li>\n</ul>",
+    "publishedAt": "2026-12-19T08:00:00.000Z",
+    "duration": 1111,
+    "audioUrl": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW3433898691.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/95235fac-fb10-11f1-891b-37499e3a4760/image/95b72a93c2ffaf8ff900d662a9bd3735.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+    "episodeNumber": 454,
+    "seasonNumber": 10,
+    "explicit": false,
+    "episodeType": "bonus",
+    "appleEpisodeId": null,
+    "link": "https://thecyberwire.com/podcasts/research-saturday/454/notes"
+  },
+  {
     "id": "when-diplomacy-disconnects",
     "podcastId": "cyberwire-daily",
     "title": "When diplomacy disconnects.",
