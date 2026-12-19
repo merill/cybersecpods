@@ -1,5 +1,22 @@
 [
   {
+    "id": "1leak-what-it-is-how-a-web-page-measured-1passwords-autofill-menu-and-what-to-do",
+    "podcastId": "daily-defsec-brief",
+    "title": "1Leak: what it is, how a web page measured 1Password's autofill menu, and what to do",
+    "description": "<p>1Leak is a way a web page could work out details you've saved in 1Password's browser extension: your name, your email addresses, and the first and last four digits of your saved cards, according to Terra Security, which found it. The page never read 1Password's menu. It had to be built to guess those details, by measuring how tall the autofill menu was while the page typed guesses into its own field, with your vault unlocked and the page in the front tab. 1Password changed how cards and names match in December. Terra says email addresses can still be guessed on default settings, and BleepingComputer's own test didn't reproduce it. We found no reports of attacks using it.</p><p>What to do:<br />1. Update the 1Password extension to 8.12.50.20 or later. In Chrome: Manage Extensions > 1Password > Details shows the version.<br />2. Turn off \"Show emails and usernames in autofill suggestions\": 1Password icon > account menu > Settings > Autofill & save > Suggestions.<br />3. Lock 1Password when you aren't using it, especially on unfamiliar or risky sites.</p><p>Sources:<br />Terra Security, 1Leak write-up (Dec 17, 2026): <a href=\"https://www.terra.security/blog/1leak-1password-autofill-leak\" rel=\"noopener noreferrer nofollow\">https://www.terra.security/blog/1leak-1password-autofill-leak</a><br />Terra's 1Leak demo page: <a href=\"https://1leak.orentest.workers.dev/\" rel=\"noopener noreferrer nofollow\">https://1leak.orentest.workers.dev/</a><br />BleepingComputer: <a href=\"https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/\" rel=\"noopener noreferrer nofollow\">https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</a><br />1Password release notes, 1Password in the browser: <a href=\"https://releases.1password.com/b5x/stable\" rel=\"noopener noreferrer nofollow\">https://releases.1password.com/b5x/stable</a><br />1Password, browser autofill security: <a href=\"https://support.1password.com/browser-autofill-security/\" rel=\"noopener noreferrer nofollow\">https://support.1password.com/browser-autofill-security/</a><br />1Password, update 1Password in your browser: <a href=\"https://support.1password.com/update-1password-browser/\" rel=\"noopener noreferrer nofollow\">https://support.1password.com/update-1password-browser/</a><br />1Password, auto-lock: <a href=\"https://support.1password.com/auto-lock/\" rel=\"noopener noreferrer nofollow\">https://support.1password.com/auto-lock/</a><br />Chrome for Developers, extension updates: <a href=\"https://developer.chrome.com/docs/extensions/develop/concepts/extensions-update-lifecycle\" rel=\"noopener noreferrer nofollow\">https://developer.chrome.com/docs/extensions/develop/concepts/extensions-update-lifecycle</a></p>",
+    "publishedAt": "2026-12-19T03:54:30.000Z",
+    "duration": 492,
+    "audioUrl": "https://api.riverside.com/hosting-analytics/media/05d661ce14ff747e4402bc61948b92de03e459355324ffdc18b80671eb0473ae/eyJlcGlzb2RlSWQiOiIzYzAyZTEyMC05MGYxLTQ2NDQtOGE2ZS0zYTE1MDljYjFlZTkiLCJwb2RjYXN0SWQiOiJkMjFhMzBkMS1iNTAyLTQ3MGUtYjM0YS02MzgxNDU1NzVjNzIiLCJhY2NvdW50SWQiOiI2NzMwZWE2ODJhNzMyZWRiZWNmMWVlMzMiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyNWZmZjZhMTE1MzdkOGFjYzhhNzg0L2RhaWx5LWRlZnNlYy0yMDI2LTEyLTE5X18zLTU0LTMxLm1wMyJ9.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://hosting-media.riverside.com/media/podcasts/d21a30d1-b502-470e-b34a-638145575c72/logos/d8a2469c-4d27-4790-ac31-ecd6b8f6f449.png",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "barracuda-email-gateway-exploited-1password-fake-job-breach-or-cyber-security-ne",
     "podcastId": "daily-defsec-brief",
     "title": "Barracuda email gateway exploited, 1Password fake-job breach | Cyber Security News Dec 18",
