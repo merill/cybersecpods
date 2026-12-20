@@ -604,7 +604,16 @@
         "ratingCount": 15,
         "fetchedAt": "2026-12-20T06:17:54.637Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Must have podcast for Defenders",
+        "content": "Good listen all around.  Best podcast I’ve found for Azure, Microsoft 365 security topics.  Show notes let you dig deep into topics.",
+        "author": "Rljohnson5",
+        "updatedAt": "2023-05-23T14:47:20-07:00"
+      }
+    ]
   },
   {
     "id": "bluehat-podcast",
@@ -1707,7 +1716,16 @@
         "ratingCount": 2,
         "fetchedAt": "2026-12-20T06:18:03.182Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Excellent summary of important infosec news",
+        "content": "Great job.  Thank you for doing this. I’m sure it takes a lot of time and I appreciate it.  I listen almost every day and read the show notes if I don’t listen.\n\nThe Defensive Security podcast is excellent as always also.",
+        "author": "Rygorr",
+        "updatedAt": "2026-10-13T04:33:43-07:00"
+      }
+    ]
   },
   {
     "id": "darknet-diaries",
@@ -1851,7 +1869,16 @@
         "ratingCount": 3,
         "fetchedAt": "2026-12-20T06:18:04.549Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Jack is awesome",
+        "content": "Congrats on launch of Spanish version.",
+        "author": "Gotchayeah",
+        "updatedAt": "2025-05-22T18:24:35-07:00"
+      }
+    ]
   },
   {
     "id": "decipher-security-podcast",
@@ -2574,18 +2601,9 @@
       "apple": {
         "averageRating": 4.5,
         "ratingCount": 10,
-        "fetchedAt": "2026-12-19T06:17:28.622Z"
+        "fetchedAt": "2026-12-20T06:18:10.677Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Hacker History is important",
-        "content": "Josh is a seasoned host that really excels that diving into the guest’s stories. Hacker History is extremely important to the community as we all stand on shoulders of giants.",
-        "author": "KingKamic",
-        "updatedAt": "2021-03-03T07:12:50-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "hacker-valley-studio",
@@ -4115,7 +4133,23 @@
         "ratingCount": 17,
         "fetchedAt": "2026-12-20T06:18:20.729Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Excellent",
+        "content": "Great analysis really, very thoughtful",
+        "author": "SecEnthused",
+        "updatedAt": "2026-08-04T16:30:30-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Top notch work",
+        "content": "Excellent addition to the Risky podcasts",
+        "author": "Laughedoutloud",
+        "updatedAt": "2026-03-25T03:38:15-07:00"
+      }
+    ]
   },
   {
     "id": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
