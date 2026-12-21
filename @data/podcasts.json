@@ -1725,7 +1725,16 @@
         "ratingCount": 2,
         "fetchedAt": "2026-12-20T06:18:03.182Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Excellent summary of important infosec news",
+        "content": "Great job.  Thank you for doing this. I’m sure it takes a lot of time and I appreciate it.  I listen almost every day and read the show notes if I don’t listen.\n\nThe Defensive Security podcast is excellent as always also.",
+        "author": "Rygorr",
+        "updatedAt": "2026-10-13T04:33:43-07:00"
+      }
+    ]
   },
   {
     "id": "darknet-diaries",
@@ -4232,7 +4241,7 @@
     "summary": "A brief daily summary of what is important in cyber security. The podcast is published every weekday and designed to get you ready for the day with a brief, usually about 5 minute long, summary of current network security related events. The content is late breaking, educational and based on listener input as well as on input received by the SANS Internet Stormcenter. You may submit questions and comments via our contact form at https://isc.sans.edu/contact.html .",
     "subtitle": "Daily update on current cyber security threats",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/9c/81/d49c8165-a577-c73c-2bd9-4639ae957f61/mza_487580744484205315.jpg/600x600bb.jpg",
-    "author": "Johannes B. Ullrich",
+    "author": "Jesse La Grew",
     "language": "en-us",
     "categories": [
       "News",
@@ -4267,9 +4276,9 @@
         "websiteUrl": "https://jbu.me/"
       }
     ],
-    "lastEpisodeDate": "2026-12-18T03:05:10.000Z",
+    "lastEpisodeDate": "2026-12-21T02:05:03.000Z",
     "firstEpisodeDate": "2016-04-01T01:40:02.000Z",
-    "episodeCount": 2583,
+    "episodeCount": 2584,
     "hasVideo": false,
     "isActive": true,
     "featured": false,

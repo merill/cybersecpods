@@ -1,5 +1,22 @@
 [
   {
+    "id": "proactive-leadership-communication-mitel-and-sonicwall-0-days-litellm-patch-dec-",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
+    "description": "<br/>\nIn this episode of the SANS Internet Storm Center Stormcast for December 21, 2026, Johannes Ullrich discusses Rick's ISC diary on proactive leadership communication in incident management, the actively exploited Mitel MiCollab and MiVoice Business SVI vulnerabilities in advisory MISA-2026-0015, the SonicWall SMA 1000 management API authentication bypass CVE-2026-152654, and a critical LiteLLM proxy vulnerability that exposes AI provider credentials.<br/>\nProactive Leadership Communication as Part of Incident Management<br/>\nRick's ISC diary from this weekend looks at what happens before an incident, including tabletop exercises and keeping leadership informed, so that questions from leadership during an incident are not a surprise. Johannes notes that the diary is also useful for people who work around incident handling and with the responders.<br/>\n<a href=\"https://isc.sans.edu/diary/Proactive%20Leadership%20Communication%20as%20Part%20of%20Incident%20Management/33636\">https://isc.sans.edu/diary/Proactive%20Leadership%20Communication%20as%20Part%20of%20Incident%20Management/33636</a><br/>\nMitel Product Security Advisory MISA-2026-0015<br/>\nMitel says vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) are being actively exploited and has confirmed active exploitation of eight CVEs, including the critical command injection CVE-2026-146888. Mitel recommends upgrading MiCollab 10.3 (10.3.0.18) and earlier to 10.3 HF1 (10.3.0.105) and MiVB SVI R2.1.0.9-5 and earlier to R2.1.0.9-6, and reviewing its hardening measures.<br/>\n<a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\">https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015</a><br/>\nSonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability CVE-2026-152654<br/>\nAn authentication bypass in the management console REST API (application programming interface) of SonicWall SMA 1000 series appliances lets an unauthenticated attacker read the appliance configuration, which could leak secrets, and take control of the underlying operating system if SSH is also reachable. Johannes advises patching before the holidays and assuming a compromise if the API and SSH are exposed to the internet; SonicWall fixed the flaw in 12.4.3-04052 (platform-hotfix) and reports suspected exploitation attempts.<br/>\n<a href=\"https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024\">https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024</a><br/>\nLiteLLM Vulnerability<br/>\nLiteLLM is a proxy that lets an organization hand out keys to users and forward their AI prompts to various AI models without revealing its own AI provider credentials. A critical vulnerability lets a caller with any valid virtual key access those provider credentials and other environment variables, such as the master key and database settings; fixes are in 1.108.33, 1.112.9, 1.113.7, and 1.114.1, and enterprise images had the fix during a two-week embargo.<br/>\n<a href=\"https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv\">https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-21T02:05:03.000Z",
+    "duration": 307,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10226.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10226,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10226"
+  },
+  {
     "id": "mcp-scans-and-ai-named-ssh-logins-php-security-update-exploited-barracuda-esg-fl",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
