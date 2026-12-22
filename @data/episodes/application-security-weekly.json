@@ -1,5 +1,22 @@
 [
   {
+    "id": "curls-odyssey-through-vuln-noise-vuln-volume-and-software-quality-daniel-stenber",
+    "podcastId": "application-security-weekly",
+    "title": "Curl's Odyssey through Vuln Noise, Vuln Volume, and Software Quality - Daniel Stenberg - ASW #414",
+    "description": "<p>The curl project's experience over 2026 reflects many of the challenges that orgs and open source projects have encountered with the explosion of LLM-backed vuln discovery and code creation. Daniel Stenberg describes how he's seen the quality in vuln reporting shift from the beginning of the year to the end and how the project's approach to managing that volume has changed. He also shares principles that drive curl's adherence to quality and its ongoing attention to detail in every line of code.</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/asw-414\">https://securityweekly.com/asw-414</a></p>",
+    "publishedAt": "2026-12-22T10:00:00.000Z",
+    "duration": 3901,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/aswaudio/ASW_414_1--2c8c817b-d5c2-44fe-b23b-13503834089c--audio-converted--0555c5a7-b1c1-45c2-a0cd-3c0be1b6d8e4.mp3?dest-id=626765",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/3/c/e/e/3ceec5e1256e2234e55e3c100dce7605/ASW_414_Thumbnail_ASW_1920x1920_f89524bd-682b-482d-984e-c7cbe88372ee.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://aswaudio.libsyn.com/curls-odyssey-through-vuln-noise-vuln-volume-and-software-quality-daniel-stenberg-asw-414"
+  },
+  {
     "id": "appsec-gets-some-teeth-erez-yalon-asw-413",
     "podcastId": "application-security-weekly",
     "title": "AppSec Gets Some Teeth - Erez Yalon - ASW #413",
