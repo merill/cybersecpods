@@ -1,5 +1,22 @@
 [
   {
+    "id": "honeypot-log-analysis-script-post-quantum-yubikey-ssh-google-messages-rcs-rce-de",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "Honeypot Log Analysis Script; Post-Quantum YubiKey SSH; Google Messages RCS RCE (Dec 22nd, 2026)",
+    "description": "<br/>\nIn this episode of the SANS Internet Storm Center Stormcast for December 22, 2026, Johannes Ullrich discusses SANS.edu intern Alain Jesulus's guest diary on using a script to find interesting activity in DShield honeypot logs, Filippo Valsorda's yubikey-agent update that adds post-quantum SSH keys for YubiKeys, and Gabriele Digregorio's write-up of a zero-click remote code execution (RCE) chain in Google Messages that starts with an RCS path traversal.<br/>\nHow One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary]<br/>\nSANS.edu intern Alain Jesulus describes hunt.py, a script he designed with help from Claude to summarize DShield sensor web, SSH, Telnet, and firewall logs so interesting activity stands out. Johannes notes that truncated request bodies can hide details, as happened with the NemesIIS vulnerability when the honeypot did not always record the full URL.<br/>\n<a href=\"https://isc.sans.edu/diary/How%20One%20Script%20Turned%20Thousands%20of%20Honeypot%20Events%20Into%20Attack%20Observations%20%5BGuest%20Diary%5D/33644\">https://isc.sans.edu/diary/How%20One%20Script%20Turned%20Thousands%20of%20Honeypot%20Events%20Into%20Attack%20Observations%20%5BGuest%20Diary%5D/33644</a><br/>\nYubiKey-Agent, Now with Post-Quantum SSH Keys<br/>\nFilippo Valsorda released yubikey-agent v0.2.0, which supports post-quantum hybrid SSH keys on current YubiKey 4 and 5 models and on the upcoming YubiKey 6, so older hardware keys can be used with post-quantum SSH. Johannes notes that Filippo also points out differences in which key algorithms each version of SSH supports.<br/>\n<a href=\"https://words.filippo.io/yubikey-agent-pqc/\">https://words.filippo.io/yubikey-agent-pqc/</a><br/>\nFrom RCS Path Traversal to Zero-Click RCE in Google Messages<br/>\nGabriele Digregorio details a zero-click remote code execution chain in Google Messages that uses a path traversal in Rich Communication Services (RCS) attachment filenames to plant files that are later executed, but only when the message goes through the spam classifier used for senders who are not contacts. The write-up does not include proof-of-concept code but is detailed, and Google has fixed the entry point and changed Google Messages to break the chain.<br/>\n<a href=\"https://towerofhanoi.it/writeups/google-messages-rcs-rce/\">https://towerofhanoi.it/writeups/google-messages-rcs-rce/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-22T02:00:02.000Z",
+    "duration": 374,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10228.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10228,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10228"
+  },
+  {
     "id": "proactive-leadership-communication-mitel-and-sonicwall-0-days-litellm-patch-dec-",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
