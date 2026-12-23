@@ -1,5 +1,22 @@
 [
   {
+    "id": "replay-broken-access-control-and-idor-owasp-top-10-part-1-or-ep-179",
+    "podcastId": "the-cyber-threat-perspective",
+    "title": "[Replay] Broken Access Control and IDOR: OWASP Top 10 Part 1 | Ep 179",
+    "description": "<p>Broken access control is the #1 risk on the OWASP Top 10, and our pen testers keep finding it in real applications. In this replay, with a new intro from Brad, Brad Causey and web app pen tester Jordan Natter kick off our OWASP Top 10 series with A01: Broken Access Control.</p><p>They share stories from real engagements, including a healthcare app where editing a token was enough to become an admin, and a university app where a student account could switch into a teacher's. They also explain why the OWASP Top 10 is an awareness document, not a pen test checklist.</p><p>In this episode:</p><ul><li>What OWASP is, and what the Top 10 is and isn't</li><li>What broken access control means and why it covers so many findings</li><li>How an unvalidated JWT gave a normal user admin access</li><li>An MFA setup that sent the same code across accounts</li><li>Why trusting all of AWS let us load our own malicious code</li><li>How IDOR led from a student account to a staff account</li><li>How exposed files in cloud storage revealed protected health information</li><li>Why hiding a menu option isn't security</li></ul><p>Chapters:<br />00:00 - Replay intro from Brad<br />00:37 - OWASP Top 10 Part 1: why we're starting with A01<br />02:44 - What is OWASP?<br />04:26 - What the OWASP Top 10 is not<br />08:13 - What is broken access control?<br />09:14 - Healthcare app: editing a JWT to become admin<br />12:07 - The MFA code that didn't change<br />14:57 - Controlling which sources your app trusts<br />17:31 - Getting past the policy with an S3 bucket<br />18:11 - IDOR: from student to staff account<br />22:08 - IDOR beyond numbers: exposed files and PHI<br />25:25 - Admin PDFs open to anyone with the URL<br />27:05 - Hiding a menu option isn't security<br />28:29 - A freight app that got security right</p><p>Resources:</p><ul><li>OWASP Top 10 (2025): <a href=\"https://owasp.org/Top10/\" rel=\"noopener noreferrer nofollow\">https://owasp.org/Top10/</a></li></ul><p>Originally aired April 30, 2026. The full 10-part series is now available, ending with Ep 206.</p><p>Need a web app pen test? <a href=\"https://securit360.com\" rel=\"noopener noreferrer nofollow\">https://securit360.com</a><br />Blog: <a href=\"https://offsec.blog/\" rel=\"noopener noreferrer nofollow\">https://offsec.blog/</a><br />YouTube: <a href=\"https://www.youtube.com/@cyberthreatpov\" rel=\"noopener noreferrer nofollow\">https://www.youtube.com/@cyberthreatpov</a></p>",
+    "publishedAt": "2026-12-23T19:30:09.000Z",
+    "duration": 1767,
+    "audioUrl": "https://api.riverside.com/hosting-analytics/media/9b3b5d66a31144fb1cba72fbada36e8656aed932e122305eab6a7861b115a883/eyJlcGlzb2RlSWQiOiJmMzA3YzUzNC02NGQxLTQ4NWItOTZmMC1hMmY4YzcwY2FlMGEiLCJwb2RjYXN0SWQiOiIwMGJkN2RjZS02NWI0LTQ1MWYtYjkxNC01MzY2MmY3MWZiNmUiLCJhY2NvdW50SWQiOiI2YWVhMzg2MzQwYmFhOTNlOTZjZTNjY2EiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyYzFkNzExMTBjYjdjNTI4ZmRhMGQxL2N5YmVyLXRocmVhdC1wZXJzcGVjdGl2ZS0wZzYxNS0yMDI2LTEyLTIzX18xOS0xMy01My5tcDMifQ==.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://hosting-media.riverside.com/media/podcasts/00bd7dce-65b4-451f-b914-53662f71fb6e/logos/67ec1de1-da98-4be9-8f18-98501539796e.jpeg",
+    "episodeNumber": null,
+    "seasonNumber": 1,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": null
+  },
+  {
     "id": "replay-the-crowdstrike-settings-that-actually-stop-us-or-ep-191",
     "podcastId": "the-cyber-threat-perspective",
     "title": "[Replay] The CrowdStrike Settings That Actually Stop Us | Ep 191",
