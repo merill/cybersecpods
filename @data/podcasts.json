@@ -613,7 +613,16 @@
         "ratingCount": 15,
         "fetchedAt": "2026-12-23T06:19:53.186Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Must have podcast for Defenders",
+        "content": "Good listen all around.  Best podcast I’ve found for Azure, Microsoft 365 security topics.  Show notes let you dig deep into topics.",
+        "author": "Rljohnson5",
+        "updatedAt": "2023-05-23T14:47:20-07:00"
+      }
+    ]
   },
   {
     "id": "bluehat-podcast",
@@ -1466,8 +1475,8 @@
     "cadence": "daily",
     "format": "interview",
     "authors": [],
-    "lastEpisodeDate": "2026-12-22T15:57:42.000Z",
-    "firstEpisodeDate": "2026-04-23T13:41:24.000Z",
+    "lastEpisodeDate": "2026-12-23T13:00:08.000Z",
+    "firstEpisodeDate": "2026-04-24T13:20:22.000Z",
     "episodeCount": 500,
     "hasVideo": false,
     "isActive": true,
