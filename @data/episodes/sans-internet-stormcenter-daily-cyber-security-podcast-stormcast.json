@@ -1,5 +1,22 @@
 [
   {
+    "id": "1111-blocked-in-belgium-apple-emergency-patch-skillssh-infostealer-good-bye-dec-",
+    "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
+    "title": "1.1.1.1 Blocked in Belgium; Apple Emergency Patch; skills.sh Infostealer; Good Bye (Dec 23rd, 2026)",
+    "description": "<br/>\nIn this episode of the SANS Internet Storm Center Stormcast, we cover Cloudflare's 1.1.1.1 DNS resolver being blocked in Belgium and the impact on IoT devices, Apple's emergency updates for an exploited MobileBackup flaw, BoringSSL, and WebKit, thousands of malicious AI skills on skills.sh delivering a Windows infostealer, shutting down non-critical systems over the holidays as Signal Iduna did, and a farewell from Johannes.<br/>\n1.1.1.1 Leaves Belgium: What About Your IoT Devices?<br/>\nFrom January 9, 2027, Cloudflare's public DNS resolver 1.1.1.1 will stop answering Belgian IP addresses after a Brussels court ordered Cloudflare, Google, and Cisco to block illegal sports streaming sites. IoT devices with hard-coded DNS servers may not pick up a new resolver from DHCP, so Xavier Mertens shows how to find affected devices and redirect their DNS queries with network address translation (NAT).<br/>\n<a href=\"https://isc.sans.edu/diary/1111+Leaves+Belgium+What+About+Your+IoT+Devices/33648/\">https://isc.sans.edu/diary/1111+Leaves+Belgium+What+About+Your+IoT+Devices/33648/</a><br/>\nApple Emergency Updates (CVE-2026-114015, CVE-2026-145459, CVE-2026-145443)<br/>\nOn Monday, December 21, Apple released emergency updates for all of its operating systems, fixing three vulnerabilities. The MobileBackup flaw (CVE-2026-145459), which affects mobile operating systems and can lead to arbitrary code execution through a crafted SQLite database, is already being exploited, while the BoringSSL certificate validation issue (CVE-2026-114015) and the WebKit Private Relay IP address leak (CVE-2026-145443) were publicly known.<br/>\n<a href=\"https://support.apple.com/en-us/150281\">https://support.apple.com/en-us/150281</a><br/>\nMalicious Top Rated Skills on skills.sh<br/>\nJFrog found more than 8,000 malicious AI skills on skills.sh, manipulated to the top of its leaderboards and using name confusion, that deliver a Windows information stealer. Many of the skills have been removed or blocked, but the attack appears to be ongoing, with JFrog reporting newly published skills following the same pattern.<br/>\n<a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a><br/>\nProtect against cyberattacks: Shut down systems, as Signal Iduna does<br/>\nAhead of the holidays, consider shutting down non-critical systems to reduce your attack surface. German insurer Signal Iduna is doing just that, taking its mobile app, customer portal, and other online services offline from December 22, 2026, through January 4, 2027, as a preventive measure.<br/>\n<a href=\"https://www.heise.de/en/news/Protect-against-cyberattacks-Shut-down-systems-as-Signal-Iduna-does-11568969.html\">https://www.heise.de/en/news/Protect-against-cyberattacks-Shut-down-systems-as-Signal-Iduna-does-11568969.html</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>",
+    "publishedAt": "2026-12-23T02:00:02.000Z",
+    "duration": 565,
+    "audioUrl": "https://traffic.libsyn.com/securitypodcast/10230.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": 10230,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://isc.sans.edu/podcastdetail/10230"
+  },
+  {
     "id": "honeypot-log-analysis-script-post-quantum-yubikey-ssh-google-messages-rcs-rce-de",
     "podcastId": "sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
     "title": "Honeypot Log Analysis Script; Post-Quantum YubiKey SSH; Google Messages RCS RCE (Dec 22nd, 2026)",
