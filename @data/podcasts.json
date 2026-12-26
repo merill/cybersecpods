@@ -1608,9 +1608,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-25T06:00:00.000Z",
+    "lastEpisodeDate": "2026-12-26T08:00:00.000Z",
     "firstEpisodeDate": "2015-12-21T20:19:00.000Z",
-    "episodeCount": 3864,
+    "episodeCount": 3865,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1707,16 +1707,7 @@
         "ratingCount": 2,
         "fetchedAt": "2026-12-26T06:18:20.199Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Excellent summary of important infosec news",
-        "content": "Great job.  Thank you for doing this. I’m sure it takes a lot of time and I appreciate it.  I listen almost every day and read the show notes if I don’t listen.\n\nThe Defensive Security podcast is excellent as always also.",
-        "author": "Rygorr",
-        "updatedAt": "2026-10-13T04:33:43-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "darknet-diaries",
@@ -2812,16 +2803,7 @@
         "ratingCount": 4,
         "fetchedAt": "2026-12-26T06:18:28.805Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 5,
-        "title": "Must-Listen for Identity Pros",
-        "content": "For anyone working in identity security, IAM, or cybersecurity leadership, this podcast offers valuable insights into modern threats, resilience strategies, and the importance of protecting hybrid environments.",
-        "author": "Ilse ☺️",
-        "updatedAt": "2026-02-27T06:06:05-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "identity-at-the-center",

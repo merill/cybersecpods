@@ -1,5 +1,22 @@
 [
   {
+    "id": "youve-been-mutedpermanently-encore",
+    "podcastId": "cyberwire-daily",
+    "title": "You've been muted...permanently. [Encore]",
+    "description": "<p>As we take a short break for the holidays, please enjoy this encore episode of Research Saturday. </p>\n<p><a href=\"https://www.linkedin.com/in/ivalenzuela/\">Ismael Valenzuela⁠</a>, <a href=\"https://www.linkedin.com/company/arcticwolf/\">⁠Arctic Wolf⁠</a>’s VP of Labs, Threat Research and Intelligence, discusses their work on \"BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector.\" Arctic Wolf researchers uncovered a sophisticated campaign by North Korean threat group Lazarus Group subgroup BlueNoroff that targets cryptocurrency and Web3 executives through fake Zoom and Microsoft Teams meetings, using typo-squatted links, ClickFix-style attacks, and AI-generated deepfakes to steal credentials and cryptocurrency-related data. </p>\n<p>The attackers built a self-reinforcing operation that captures victims’ webcam footage and Telegram sessions, then repurposes those assets alongside AI-generated images to create increasingly convincing fake meeting participants for future attacks. Researchers identified more than 100 victims across 20 countries, with the campaign primarily targeting CEOs, founders, investors, and senior leaders in the cryptocurrency, blockchain, and financial sectors as part of a long-running effort to steal digital assets and gain access to high-value networks.</p>\n<p><strong>The research and executive brief can be found here:</strong></p>\n<ul>\n  <li><a href=\"https://arcticwolf.com/resources/blog/bluenoroff-uses-clickfix-fileless-powershell-and-ai-generated-zoom-meetings-to-target-web3-sector/\">⁠BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector</a></li>\n</ul>",
+    "publishedAt": "2026-12-26T08:00:00.000Z",
+    "duration": 1262,
+    "audioUrl": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW4070388294.mp3",
+    "videoUrl": null,
+    "imageUrl": "https://megaphone-images.spotifycdn.com/podcasts/9fd73724-f8c8-11f1-8cfa-172de1a191f4/image/95b72a93c2ffaf8ff900d662a9bd3735.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+    "episodeNumber": 428,
+    "seasonNumber": 10,
+    "explicit": false,
+    "episodeType": "bonus",
+    "appleEpisodeId": null,
+    "link": "https://thecyberwire.com/podcasts/research-saturday/428/notes"
+  },
+  {
     "id": "spying-to-steal-the-nvidia-affair-spycast",
     "podcastId": "cyberwire-daily",
     "title": "Spying to Steal: The Nvidia Affair [SpyCast]",
