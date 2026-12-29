@@ -43,7 +43,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 72,
-        "fetchedAt": "2026-12-28T06:27:45.947Z"
+        "fetchedAt": "2026-12-29T06:19:44.886Z"
       }
     },
     "recentReviews": [
@@ -129,7 +129,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 55,
-        "fetchedAt": "2026-12-28T06:27:46.372Z"
+        "fetchedAt": "2026-12-29T06:19:45.735Z"
       }
     },
     "recentReviews": [
@@ -213,7 +213,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 20,
-        "fetchedAt": "2026-12-28T06:27:46.937Z"
+        "fetchedAt": "2026-12-29T06:19:46.440Z"
       }
     }
   },
@@ -260,7 +260,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 38,
-        "fetchedAt": "2026-12-28T06:27:47.452Z"
+        "fetchedAt": "2026-12-29T06:19:46.865Z"
       }
     },
     "recentReviews": [
@@ -350,7 +350,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 1,
-        "fetchedAt": "2026-12-28T06:27:49.385Z"
+        "fetchedAt": "2026-12-29T06:19:47.467Z"
       }
     },
     "submittedBy": "gregclermont"
@@ -399,7 +399,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 12,
-        "fetchedAt": "2026-12-28T06:27:49.897Z"
+        "fetchedAt": "2026-12-29T06:19:47.854Z"
       }
     },
     "recentReviews": [
@@ -470,7 +470,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 25,
-        "fetchedAt": "2026-12-28T06:27:50.526Z"
+        "fetchedAt": "2026-12-29T06:19:48.296Z"
       }
     }
   },
@@ -516,7 +516,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 142,
-        "fetchedAt": "2026-12-28T06:27:51.271Z"
+        "fetchedAt": "2026-12-29T06:19:48.823Z"
       }
     },
     "recentReviews": [
@@ -602,7 +602,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 15,
-        "fetchedAt": "2026-12-28T06:27:51.756Z"
+        "fetchedAt": "2026-12-29T06:19:49.365Z"
       }
     }
   },
@@ -648,7 +648,7 @@
       "apple": {
         "averageRating": 4.1,
         "ratingCount": 12,
-        "fetchedAt": "2026-12-28T06:27:52.094Z"
+        "fetchedAt": "2026-12-29T06:19:50.094Z"
       }
     },
     "recentReviews": [
@@ -733,7 +733,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 3,
-        "fetchedAt": "2026-12-28T06:27:53.290Z"
+        "fetchedAt": "2026-12-29T06:19:50.742Z"
       }
     }
   },
@@ -784,7 +784,7 @@
       "apple": {
         "averageRating": 4.1,
         "ratingCount": 7,
-        "fetchedAt": "2026-12-28T06:27:53.803Z"
+        "fetchedAt": "2026-12-29T06:19:51.220Z"
       }
     }
   },
@@ -832,7 +832,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 195,
-        "fetchedAt": "2026-12-28T06:27:54.578Z"
+        "fetchedAt": "2026-12-29T06:19:51.740Z"
       }
     },
     "recentReviews": [
@@ -915,7 +915,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 49,
-        "fetchedAt": "2026-12-28T06:27:55.414Z"
+        "fetchedAt": "2026-12-29T06:19:52.374Z"
       }
     },
     "recentReviews": [
@@ -993,7 +993,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 425,
-        "fetchedAt": "2026-12-28T06:27:55.940Z"
+        "fetchedAt": "2026-12-29T06:19:52.809Z"
       }
     },
     "recentReviews": [
@@ -1076,7 +1076,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 57,
-        "fetchedAt": "2026-12-28T06:27:56.806Z"
+        "fetchedAt": "2026-12-29T06:19:53.388Z"
       }
     },
     "recentReviews": [
@@ -1162,10 +1162,17 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 30,
-        "fetchedAt": "2026-12-28T06:27:57.457Z"
+        "fetchedAt": "2026-12-29T06:19:54.071Z"
       }
     },
     "recentReviews": [
+      {
+        "rating": 4,
+        "title": "Good",
+        "content": "Enjoy, but music in the background is annoying..",
+        "author": "Bobazon889",
+        "updatedAt": "2026-05-28T13:07:55-07:00"
+      },
       {
         "rating": 5,
         "title": "My favorite cybersecurity podcast",
@@ -1193,13 +1200,6 @@
         "content": "Love the interview style, research and plain language your team uses. Fun and interesting. The interviews of experts are smooth and professional and your storytelling is great!",
         "author": "Zackmn",
         "updatedAt": "2023-12-29T17:15:14-07:00"
-      },
-      {
-        "rating": 5,
-        "title": "Greatest cyber show",
-        "content": "We all enjoy this at the club. We laugh along and are shocked by the findings. Who knew there was so much on the dark web! Love it!",
-        "author": "XavierGate34",
-        "updatedAt": "2023-12-28T20:10:47-07:00"
       }
     ]
   },
@@ -1297,10 +1297,24 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 142,
-        "fetchedAt": "2026-12-28T06:27:58.577Z"
+        "fetchedAt": "2026-12-29T06:19:54.988Z"
       }
     },
     "recentReviews": [
+      {
+        "rating": 2,
+        "title": "Great, a few suggestions though",
+        "content": "Sigh. Please get rid of the AI voices. I want to listen to people, not robots. Some of the human guest hosts are also hit-or-miss. The “Department of Know” segments I would honestly suggest moving to its own show rather than gluing it onto this one. Some of the opinions on that show can be a bit questionable, aggressive, or ill-advised as well. The show is starting to go too far down the AI rabbit hole, and it’s really hurting things.",
+        "author": "DataOnTheInternet",
+        "updatedAt": "2026-12-18T09:00:17-07:00"
+      },
+      {
+        "rating": 3,
+        "title": "AI???",
+        "content": "Is Ned Dimmrock AI?  Bc if not, you need to work with them on delivery. I’m giving this one more listen, the. Will drop if ‘Ned’ continues delivering the news.",
+        "author": "Security in OH",
+        "updatedAt": "2026-12-09T06:57:38-07:00"
+      },
       {
         "rating": 3,
         "title": "Please",
@@ -1316,25 +1330,11 @@
         "updatedAt": "2025-08-06T09:41:53-07:00"
       },
       {
-        "rating": 4,
-        "title": "Great daily recap",
-        "content": "The daily security news is great. Some of the hosts need to work on their awkward/incorrect pronunciations of words, acronyms and initialisms however. Hearing them read incorrectly gets grating over time.",
-        "author": "DataOnTheInternet",
-        "updatedAt": "2025-03-20T09:48:17-07:00"
-      },
-      {
         "rating": 3,
         "title": "Lauren Verno",
         "content": "Several months ago this podcast was part of my morning listening but since Lauren has been reading I can’t deal with her “broadcast voice”. \n\nI feel like listening to the evening local news.",
         "author": "Scindog",
         "updatedAt": "2024-07-29T06:48:24-07:00"
-      },
-      {
-        "rating": 5,
-        "title": "Great, right?, quick daily news, right?, about cybersecurity, Right?",
-        "content": "Right? March 8, 2024 Week in review episode, right? Geez, right? Please don't have have guests, right?, that say “right” in almost every sentence, right? Right? Omg… right? I enjoy listening to the daily 5-7 minute podcast about the latest in cybersecurity. Also, the week in review 20-30 minute podcasts are a great way to sum up the week.",
-        "author": "[REDACTED] USER",
-        "updatedAt": "2024-03-09T06:51:56-07:00"
       }
     ]
   },
@@ -1384,7 +1384,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 101,
-        "fetchedAt": "2026-12-28T06:27:59.099Z"
+        "fetchedAt": "2026-12-29T06:19:55.423Z"
       }
     },
     "recentReviews": [
@@ -1467,7 +1467,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 22,
-        "fetchedAt": "2026-12-28T06:27:59.537Z"
+        "fetchedAt": "2026-12-29T06:19:55.829Z"
       }
     },
     "recentReviews": [
@@ -1539,7 +1539,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 25,
-        "fetchedAt": "2026-12-28T06:28:00.231Z"
+        "fetchedAt": "2026-12-29T06:19:56.256Z"
       }
     },
     "recentReviews": [
@@ -1608,9 +1608,9 @@
     "cadence": "daily",
     "format": "news-brief",
     "authors": [],
-    "lastEpisodeDate": "2026-12-28T06:00:00.000Z",
+    "lastEpisodeDate": "2026-12-29T06:00:00.000Z",
     "firstEpisodeDate": "2015-12-21T20:19:00.000Z",
-    "episodeCount": 3868,
+    "episodeCount": 3869,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1618,7 +1618,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 1028,
-        "fetchedAt": "2026-12-28T06:28:00.918Z"
+        "fetchedAt": "2026-12-29T06:19:56.932Z"
       }
     },
     "recentReviews": [
@@ -1705,9 +1705,18 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 2,
-        "fetchedAt": "2026-12-28T06:28:01.527Z"
+        "fetchedAt": "2026-12-29T06:19:57.290Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Excellent summary of important infosec news",
+        "content": "Great job.  Thank you for doing this. I’m sure it takes a lot of time and I appreciate it.  I listen almost every day and read the show notes if I don’t listen.\n\nThe Defensive Security podcast is excellent as always also.",
+        "author": "Rygorr",
+        "updatedAt": "2026-10-13T04:33:43-07:00"
+      }
+    ]
   },
   {
     "id": "darknet-diaries",
@@ -1756,45 +1765,45 @@
     "ratings": {
       "apple": {
         "averageRating": 4.9,
-        "ratingCount": 8174,
-        "fetchedAt": "2026-12-28T06:28:02.528Z"
+        "ratingCount": 8175,
+        "fetchedAt": "2026-12-29T06:19:58.500Z"
       }
     },
     "recentReviews": [
       {
-        "rating": 1,
-        "title": "What is up with the barely audible background noise? Makes it hard to hear you talk",
-        "content": "Cannot hear you as all my attention goes to the background music",
-        "author": "Good Humor Fan",
-        "updatedAt": "2026-04-29T06:48:41-07:00"
-      },
-      {
         "rating": 5,
-        "title": "Best Podcast Ever.",
-        "content": "Thank you Jack for all of the hard work you put into this show. I’ve been obsessed for months now and can’t stop listening. I’m always excited when I see a new episode is out, and your show brings me join. Keep doing what you’re doing, you are amazing!",
-        "author": "An Apple Usr",
-        "updatedAt": "2026-04-25T20:15:56-07:00"
+        "title": "Awesome. Love this podcast.",
+        "content": "Extremely interesting stories with a great host. 👍",
+        "author": "PaulSchmitt",
+        "updatedAt": "2026-12-23T00:01:08-07:00"
       },
       {
         "rating": 4,
-        "title": "Great show! Knocked off one star",
-        "content": "Subtracted a star for the Cyberreason Episode. Unlistenable ad for some company. Other than that, this is the best cybersecurity pod out there by a mile.",
-        "author": "WillKosh1234",
-        "updatedAt": "2026-04-25T15:21:15-07:00"
+        "title": "Good podcast, but curses too much",
+        "content": "I love this podcast! But I would appreciate it if you could try to keep some of the language a little cleaner.",
+        "author": "Jgwhitehead",
+        "updatedAt": "2026-12-04T04:27:52-07:00"
       },
       {
         "rating": 5,
-        "title": "WOW!!",
-        "content": "I don’t believe I’ve ever left a review for a podcast but for Darknet Diaries, I definitely had to. Amazing show. Very entertaining. I even subscribed so I can get the bonus episodes!!",
-        "author": "TNguyen1993",
-        "updatedAt": "2026-04-22T15:26:38-07:00"
+        "title": "Excellent",
+        "content": "As the title of my review states, this podcast is excellent. It was recommended to me by whatever AI chatbot I was using at the time when I asked for highly rated educational tech podcasts. Jack speaks about all things IT in a way that makes it easy to understand, even when you have no experience in this world. 10/10.",
+        "author": "BeardedRanger",
+        "updatedAt": "2026-12-01T12:55:05-07:00"
       },
       {
         "rating": 5,
-        "title": "Best show ever",
-        "content": "I love this show",
-        "author": "jdidjjsnfjkenvnnd",
-        "updatedAt": "2026-03-26T18:21:56-07:00"
+        "title": "Best educational podcast",
+        "content": "Thanks for making this podcast so interesting! You probably won’t ever know the great impact you’re making on people’s lives.",
+        "author": "Lomanas",
+        "updatedAt": "2026-11-28T07:12:32-07:00"
+      },
+      {
+        "rating": 1,
+        "title": "Zionist 👎",
+        "content": "I was loving the podcast and even got past the weird fake Hispanic voice inflection when trying to sound sincere. Fortunately I was able to listen to most of the catalog before I hit the one where it is really hard to hear Jake with Israel’s…..influence in his mouth. Free Palestine!",
+        "author": "selven7",
+        "updatedAt": "2026-11-24T19:23:01-07:00"
       }
     ]
   },
@@ -1849,7 +1858,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 3,
-        "fetchedAt": "2026-12-28T06:28:01.974Z"
+        "fetchedAt": "2026-12-29T06:19:57.900Z"
       }
     }
   },
@@ -1903,7 +1912,7 @@
       "apple": {
         "averageRating": 4.4,
         "ratingCount": 9,
-        "fetchedAt": "2026-12-28T06:28:02.911Z"
+        "fetchedAt": "2026-12-29T06:19:58.922Z"
       }
     }
   },
@@ -1999,7 +2008,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 77,
-        "fetchedAt": "2026-12-28T06:28:04.061Z"
+        "fetchedAt": "2026-12-29T06:20:02.723Z"
       }
     },
     "recentReviews": [
@@ -2086,7 +2095,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 371,
-        "fetchedAt": "2026-12-28T06:28:04.509Z"
+        "fetchedAt": "2026-12-29T06:20:03.118Z"
       }
     },
     "recentReviews": [
@@ -2176,7 +2185,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 57,
-        "fetchedAt": "2026-12-28T06:28:04.985Z"
+        "fetchedAt": "2026-12-29T06:20:03.646Z"
       }
     }
   },
@@ -2224,7 +2233,7 @@
       "apple": {
         "averageRating": 4.3,
         "ratingCount": 95,
-        "fetchedAt": "2026-12-28T06:28:05.964Z"
+        "fetchedAt": "2026-12-29T06:20:04.527Z"
       }
     },
     "recentReviews": [
@@ -2310,7 +2319,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 14,
-        "fetchedAt": "2026-12-28T06:28:06.475Z"
+        "fetchedAt": "2026-12-29T06:20:04.954Z"
       }
     },
     "recentReviews": [
@@ -2485,7 +2494,7 @@
       "apple": {
         "averageRating": 4.5,
         "ratingCount": 192,
-        "fetchedAt": "2026-12-28T06:28:08.147Z"
+        "fetchedAt": "2026-12-29T06:20:06.833Z"
       }
     },
     "recentReviews": [
@@ -2632,7 +2641,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 62,
-        "fetchedAt": "2026-12-28T06:28:09.208Z"
+        "fetchedAt": "2026-12-29T06:20:08.007Z"
       }
     },
     "recentReviews": [
@@ -2717,7 +2726,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 322,
-        "fetchedAt": "2026-12-28T06:28:09.772Z"
+        "fetchedAt": "2026-12-29T06:20:08.522Z"
       }
     },
     "recentReviews": [
@@ -2810,9 +2819,18 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 4,
-        "fetchedAt": "2026-12-28T06:28:10.527Z"
+        "fetchedAt": "2026-12-29T06:20:08.966Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Must-Listen for Identity Pros",
+        "content": "For anyone working in identity security, IAM, or cybersecurity leadership, this podcast offers valuable insights into modern threats, resilience strategies, and the importance of protecting hybrid environments.",
+        "author": "Ilse ☺️",
+        "updatedAt": "2026-02-27T06:06:05-07:00"
+      }
+    ]
   },
   {
     "id": "identity-at-the-center",
@@ -2855,7 +2873,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 41,
-        "fetchedAt": "2026-12-28T06:28:11.183Z"
+        "fetchedAt": "2026-12-29T06:20:09.814Z"
       }
     },
     "recentReviews": [
@@ -2947,7 +2965,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 4,
-        "fetchedAt": "2026-12-28T06:28:11.865Z"
+        "fetchedAt": "2026-12-29T06:20:10.161Z"
       }
     }
   },
@@ -3044,7 +3062,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 50,
-        "fetchedAt": "2026-12-28T06:28:13.041Z"
+        "fetchedAt": "2026-12-29T06:20:11.174Z"
       }
     },
     "recentReviews": [
@@ -3127,7 +3145,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 929,
-        "fetchedAt": "2026-12-28T06:28:13.643Z"
+        "fetchedAt": "2026-12-29T06:20:11.777Z"
       }
     },
     "recentReviews": [
@@ -3212,7 +3230,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 1,
-        "fetchedAt": "2026-12-28T06:28:14.075Z"
+        "fetchedAt": "2026-12-29T06:20:12.241Z"
       }
     }
   },
@@ -3259,7 +3277,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 25,
-        "fetchedAt": "2026-12-28T06:28:14.639Z"
+        "fetchedAt": "2026-12-29T06:20:12.725Z"
       }
     },
     "recentReviews": [
@@ -3328,7 +3346,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 57,
-        "fetchedAt": "2026-12-28T06:28:15.217Z"
+        "fetchedAt": "2026-12-29T06:20:13.270Z"
       }
     },
     "recentReviews": [
@@ -3410,7 +3428,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 17,
-        "fetchedAt": "2026-12-28T06:28:15.559Z"
+        "fetchedAt": "2026-12-29T06:20:13.646Z"
       }
     },
     "recentReviews": [
@@ -3497,7 +3515,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 4,
-        "fetchedAt": "2026-12-28T06:28:16.327Z"
+        "fetchedAt": "2026-12-29T06:20:14.127Z"
       }
     },
     "submittedBy": "bastienperez"
@@ -3544,7 +3562,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 40,
-        "fetchedAt": "2026-12-28T06:28:17.219Z"
+        "fetchedAt": "2026-12-29T06:20:14.869Z"
       }
     },
     "recentReviews": [
@@ -3695,7 +3713,7 @@
       "apple": {
         "averageRating": 4.2,
         "ratingCount": 20,
-        "fetchedAt": "2026-12-28T06:28:18.414Z"
+        "fetchedAt": "2026-12-29T06:20:16.228Z"
       }
     },
     "recentReviews": [
@@ -3765,7 +3783,7 @@
       "apple": {
         "averageRating": 4.8,
         "ratingCount": 21,
-        "fetchedAt": "2026-12-28T06:28:18.980Z"
+        "fetchedAt": "2026-12-29T06:20:16.620Z"
       }
     },
     "recentReviews": [
@@ -3851,7 +3869,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 20,
-        "fetchedAt": "2026-12-28T06:28:19.749Z"
+        "fetchedAt": "2026-12-29T06:20:17.398Z"
       }
     },
     "recentReviews": [
@@ -3950,7 +3968,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 49,
-        "fetchedAt": "2026-12-28T06:28:20.108Z"
+        "fetchedAt": "2026-12-29T06:20:17.856Z"
       }
     },
     "recentReviews": [
@@ -4023,7 +4041,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 397,
-        "fetchedAt": "2026-12-28T06:28:21.140Z"
+        "fetchedAt": "2026-12-29T06:20:19.032Z"
       }
     },
     "recentReviews": [
@@ -4113,7 +4131,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 17,
-        "fetchedAt": "2026-12-28T06:28:20.573Z"
+        "fetchedAt": "2026-12-29T06:20:18.438Z"
       }
     }
   },
@@ -4170,7 +4188,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 680,
-        "fetchedAt": "2026-12-28T06:28:21.592Z"
+        "fetchedAt": "2026-12-29T06:20:19.943Z"
       }
     }
   },
@@ -4218,7 +4236,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 1,
-        "fetchedAt": "2026-12-28T06:28:22.156Z"
+        "fetchedAt": "2026-12-29T06:20:20.520Z"
       }
     }
   },
@@ -4287,7 +4305,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 80,
-        "fetchedAt": "2026-12-28T06:28:22.751Z"
+        "fetchedAt": "2026-12-29T06:20:21.144Z"
       }
     }
   },
@@ -4426,7 +4444,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 2030,
-        "fetchedAt": "2026-12-28T06:28:24.451Z"
+        "fetchedAt": "2026-12-29T06:20:22.756Z"
       }
     },
     "recentReviews": [
@@ -4513,7 +4531,7 @@
       "apple": {
         "averageRating": 4,
         "ratingCount": 56,
-        "fetchedAt": "2026-12-28T06:28:25.499Z"
+        "fetchedAt": "2026-12-29T06:20:23.728Z"
       }
     },
     "recentReviews": [
@@ -4596,7 +4614,7 @@
       "apple": {
         "averageRating": 4.3,
         "ratingCount": 16,
-        "fetchedAt": "2026-12-28T06:28:24.870Z"
+        "fetchedAt": "2026-12-29T06:20:23.159Z"
       }
     }
   },
@@ -4645,7 +4663,7 @@
       "apple": {
         "averageRating": 4.4,
         "ratingCount": 33,
-        "fetchedAt": "2026-12-28T06:28:26.397Z"
+        "fetchedAt": "2026-12-29T06:20:24.400Z"
       }
     }
   },
@@ -4694,10 +4712,17 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 44,
-        "fetchedAt": "2026-12-28T06:28:27.056Z"
+        "fetchedAt": "2026-12-29T06:20:25.067Z"
       }
     },
     "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Awesome insights",
+        "content": "This show always delivers relevant and practical topics to cybersecurity practitioners. They always summarize very practical recommendations",
+        "author": "Maocol99",
+        "updatedAt": "2026-07-24T14:37:37-07:00"
+      },
       {
         "rating": 5,
         "title": "For Practitioners By Practitioners",
@@ -4725,13 +4750,6 @@
         "content": "I love being able to get my weekly cybersecurity news in addition to a more detailed analysis from Digital Shadows’ analysts, engineers, etc. As someone new to the cybersecurity industry, this podcast has helped me learn a ton about the industry.",
         "author": "anymonos",
         "updatedAt": "2018-07-02T13:51:30-07:00"
-      },
-      {
-        "rating": 5,
-        "title": "Easy to listen to",
-        "content": "I really enjoy the background and analysis in this podcast.  It’s quite punny which makes it easy to listen to.",
-        "author": "Jdbjdnd",
-        "updatedAt": "2018-01-16T14:53:46-07:00"
       }
     ]
   },
@@ -4780,7 +4798,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 29,
-        "fetchedAt": "2026-12-28T06:28:27.535Z"
+        "fetchedAt": "2026-12-29T06:20:25.706Z"
       }
     },
     "recentReviews": [
@@ -4865,7 +4883,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 316,
-        "fetchedAt": "2026-12-28T06:28:28.436Z"
+        "fetchedAt": "2026-12-29T06:20:26.165Z"
       }
     },
     "recentReviews": [
@@ -5006,7 +5024,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 14,
-        "fetchedAt": "2026-12-28T06:28:29.669Z"
+        "fetchedAt": "2026-12-29T06:20:27.331Z"
       }
     },
     "recentReviews": [
@@ -5216,7 +5234,7 @@
       "apple": {
         "averageRating": 3,
         "ratingCount": 7,
-        "fetchedAt": "2026-12-28T06:28:31.026Z"
+        "fetchedAt": "2026-12-29T06:20:29.163Z"
       }
     }
   },
@@ -5279,9 +5297,46 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 17,
-        "fetchedAt": "2026-12-28T06:28:31.441Z"
+        "fetchedAt": "2026-12-29T06:20:30.224Z"
       }
     },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Great information and presentation",
+        "content": "Highly recommend if you are a network defender.",
+        "author": "Rygorr",
+        "updatedAt": "2026-07-17T14:09:41-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Great cybersecurity podcast!",
+        "content": "Awesome and well produced podcast with useful cybersecurity and pentesting content.",
+        "author": "Dave McCollough",
+        "updatedAt": "2025-12-12T06:46:41-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Love it",
+        "content": "Lots of great helpful and actionable cybersecurity content. Easy to follow and well produced.",
+        "author": "dareyoutomove",
+        "updatedAt": "2024-10-12T09:27:57-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Pentesting 101",
+        "content": "My go to podcast for understanding the nuts/bolts of pentesting. Appreciate you guys!",
+        "author": "Rich-Barr",
+        "updatedAt": "2023-11-01T04:42:09-07:00"
+      },
+      {
+        "rating": 5,
+        "title": "Worth a listen",
+        "content": "Great insight and advice and actually very entertaining.",
+        "author": "Chris Y Doyle",
+        "updatedAt": "2022-09-14T12:09:26-07:00"
+      }
+    ],
     "submittedBy": "techspence"
   },
   {
@@ -5377,7 +5432,7 @@
       "apple": {
         "averageRating": 4.5,
         "ratingCount": 149,
-        "fetchedAt": "2026-12-28T06:28:32.561Z"
+        "fetchedAt": "2026-12-29T06:20:31.650Z"
       }
     },
     "recentReviews": [
@@ -5460,7 +5515,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 47,
-        "fetchedAt": "2026-12-28T06:28:33.008Z"
+        "fetchedAt": "2026-12-29T06:20:32.207Z"
       }
     }
   },
@@ -5524,7 +5579,7 @@
       "apple": {
         "averageRating": 4.9,
         "ratingCount": 63,
-        "fetchedAt": "2026-12-28T06:28:33.444Z"
+        "fetchedAt": "2026-12-29T06:20:33.152Z"
       }
     }
   },
@@ -5572,7 +5627,7 @@
       "apple": {
         "averageRating": 4.7,
         "ratingCount": 39,
-        "fetchedAt": "2026-12-28T06:28:33.954Z"
+        "fetchedAt": "2026-12-29T06:20:33.931Z"
       }
     },
     "recentReviews": [
@@ -5666,7 +5721,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 15,
-        "fetchedAt": "2026-12-28T06:28:34.381Z"
+        "fetchedAt": "2026-12-29T06:20:34.522Z"
       }
     }
   },
@@ -5713,7 +5768,7 @@
       "apple": {
         "averageRating": 4.6,
         "ratingCount": 137,
-        "fetchedAt": "2026-12-28T06:28:35.300Z"
+        "fetchedAt": "2026-12-29T06:20:35.088Z"
       }
     },
     "recentReviews": [
@@ -5810,7 +5865,7 @@
       "apple": {
         "averageRating": 5,
         "ratingCount": 2,
-        "fetchedAt": "2026-12-28T06:28:35.796Z"
+        "fetchedAt": "2026-12-29T06:20:35.702Z"
       }
     },
     "submittedBy": "BardSEC"
