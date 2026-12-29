@@ -1,5 +1,22 @@
 [
   {
+    "id": "interviews-from-the-owasp-appsec-global-usa-conference-2026-scott-clinton-anusha",
+    "podcastId": "application-security-weekly",
+    "title": "Interviews from the OWASP AppSec Global USA Conference 2026 - Scott Clinton, Anusha Vajha, Moshe Siman Tov Bustan, Petra Vukmirovic - ASW #415",
+    "description": "<p>I had the opportunity to talk with some speakers at this year's OWASP Global AppSec USA conference in San Francisco.</p> <p>Scott Clinton shared an update on how much the OWASP GenAI Project has grown and how it continues to grow with research partnerships this year.</p> <p>This segment is sponsored by The OWASP GenAI Security Project. Visit <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/owasp\">https://securityweekly.com/owasp</a> to learn more about them!</p> <p>Anusha Vajha gave a preview of her talk on \"Context Confusion\" and what failure modes look like when adding agents to workflows that require access controls (in other words, just about any important workflow out there!).</p> <p>Moshe Siman Tov Bustan talked about the research he and the OX Security team did with \"Model Context Points of Failure: MCP Security Meets Scale\" -- and it was indeed at a large scale of over 15,000 MCP instances.</p> <p>Petra Vukmirovic explained how safety engineering informs threat modeling exercises as a part of her talk on \"Modelling for Agentic Failure: When Attack Trees Meet Safety Engineering\"</p> <p>It's no surprise to see LLMs and agents in just about every part of these appsec conversations, but there was still a theme of human collaboration in understanding how orgs need to address these topics and how so many effective solutions have been known about before LLMs and remain effective in the presence of LLMs.</p> <p>Show Notes: <a rel=\"noopener\" target=\"_blank\" href= \"https://securityweekly.com/asw-415\">https://securityweekly.com/asw-415</a></p>",
+    "publishedAt": "2026-12-29T10:00:00.000Z",
+    "duration": 3857,
+    "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/aswaudio/ASW_415_1--3226b1ef-7bd8-4c76-af93-bdce9bc68685--audio-converted--ef29e565-446b-4d04-be8a-59fd761249f6.mp3?dest-id=626765",
+    "videoUrl": null,
+    "imageUrl": "https://static.libsyn.com/p/assets/7/9/4/2/7942a487eb47f07be55e3c100dce7605/ASW_415_Thumbnail_ASW_1920x1920_b3e95ad2-4ac5-4879-8b5f-631329c4e5da.jpg",
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://aswaudio.libsyn.com/interviews-from-the-owasp-appsec-global-usa-conference-2026-scott-clinton-anusha-vajha-moshe-siman-tov-bustan-petra-vukmirovic-asw-415"
+  },
+  {
     "id": "curls-odyssey-through-vuln-noise-vuln-volume-and-software-quality-daniel-stenber",
     "podcastId": "application-security-weekly",
     "title": "Curl's Odyssey through Vuln Noise, Vuln Volume, and Software Quality - Daniel Stenberg - ASW #414",
