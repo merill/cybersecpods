@@ -1929,9 +1929,9 @@
         "name": "Lindsey O’Donnell-Welch"
       }
     ],
-    "lastEpisodeDate": "2026-12-22T05:00:00.000Z",
+    "lastEpisodeDate": "2026-12-30T19:52:42.000Z",
     "firstEpisodeDate": "2018-08-01T19:00:00.000Z",
-    "episodeCount": 410,
+    "episodeCount": 411,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
@@ -1941,16 +1941,7 @@
         "ratingCount": 9,
         "fetchedAt": "2026-12-30T06:23:34.632Z"
       }
-    },
-    "recentReviews": [
-      {
-        "rating": 3,
-        "title": "Like it but HORRIBLE audio issues",
-        "content": "Particularly in ep12 there are multiple examples where there are people talking over one another and then periods of silence. There’s some very annoying background noise like someone has a TV or Radio on while recording. \n\nDudes. Clean it up... 🙃",
-        "author": "btaroli",
-        "updatedAt": "2019-02-03T22:19:04-07:00"
-      }
-    ]
+    }
   },
   {
     "id": "decoding-security",
@@ -2512,7 +2503,7 @@
     "firstEpisodeDate": "2024-12-01T23:13:28.000Z",
     "episodeCount": 24,
     "hasVideo": false,
-    "isActive": true,
+    "isActive": false,
     "featured": false,
     "ratings": {
       "apple": {
