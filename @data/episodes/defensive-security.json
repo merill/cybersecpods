@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-vs-encryption-cryptography-just-got-an-expiration-date",
+    "podcastId": "defensive-security",
+    "title": "AI Vs Encryption: Cryptography Just Got an Expiration Date",
+    "description": "<p>The NSA names vulnerable cryptographic algorithms, NIST accelerates migration deadlines, and we explore what security teams should prioritize, from passkeys to practical post-quantum migration planning.</p>\n<p>December 30 joint statement<br />https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography</p>\n<p>NIST cryptographic algorithm transitions (live guidance, check for revisions before recording)<br />https://csrc.nist.gov/projects/crypto-transitions</p>\n<p>FIDO Alliance on passkeys, December 14<br />https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/</p>\n<p>December 2 NSA announcement<br />https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</p>\n<p>NIST response to the research, December 3<br />https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security</p>\n<p>TLS 1.3 protocol reference<br />https://www.rfc-editor.org/rfc/rfc8446.html</p>",
+    "publishedAt": "2026-12-31T17:34:29.000Z",
+    "duration": 1135,
+    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/riverside_magic_episode_copy_for_the_video_build_no_capti_defsec_s_studio.mp3",
+    "videoUrl": null,
+    "imageUrl": null,
+    "episodeNumber": null,
+    "seasonNumber": null,
+    "explicit": false,
+    "episodeType": "full",
+    "appleEpisodeId": null,
+    "link": "https://defensivesecurity.org/ai-vs-encryption-cryptography-just-got-an-expiration-date/"
+  },
+  {
     "id": "ai-vs-encryption-how-worried-should-security-leaders-actually-be",
     "podcastId": "defensive-security",
     "title": "AI vs. Encryption: How Worried Should Security Leaders Actually Be?",
@@ -3381,22 +3398,5 @@
     "episodeType": "full",
     "appleEpisodeId": null,
     "link": "https://defensivesecurity.org/defensive-security-podcast-episode-170/"
-  },
-  {
-    "id": "defensive-security-podcast-episode-169",
-    "podcastId": "defensive-security",
-    "title": "Defensive Security Podcast Episode 169",
-    "description": "http://www.csoonline.com/article/3110975/techology-business/how-do-you-measure-success-when-it-comes-to-stopping-phishing-attacks.html\n\nhttp://www.databreachtoday.com/equation-group-hacking-tool-dump-5-lessons-a-9358\n\nhttp://www.csoonline.com/article/3109982/security/attackers-dont-need-vulnerabilities-when-the-basics-work-just-as-well.html\n\nhttp://www.securityweek.com/attacker-uses-virtual-machine-hide-malicious-activity\n\nhttp://www.networkworld.com/article/3110653/security/imperva-application-layer-ddos-attacks-are-on-the-rise.html\n\nhttp://arstechnica.com/security/2016/08/actively-exploited-ios-flaws-that-hijack-iphones-likely-spread-for-years/",
-    "publishedAt": "2016-08-30T11:52:55.000Z",
-    "duration": 2690,
-    "audioUrl": "https://media.blubrry.com/1463551/content.blubrry.com/1463551/defensive-security-podcast-episode-169.mp3",
-    "videoUrl": null,
-    "imageUrl": null,
-    "episodeNumber": null,
-    "seasonNumber": null,
-    "explicit": false,
-    "episodeType": "full",
-    "appleEpisodeId": null,
-    "link": "https://defensivesecurity.org/defensive-security-podcast-episode-169/"
   }
 ]
