@@ -1878,7 +1878,16 @@
         "ratingCount": 3,
         "fetchedAt": "2026-12-31T06:20:24.127Z"
       }
-    }
+    },
+    "recentReviews": [
+      {
+        "rating": 5,
+        "title": "Jack is awesome",
+        "content": "Congrats on launch of Spanish version.",
+        "author": "Gotchayeah",
+        "updatedAt": "2025-05-22T18:24:35-07:00"
+      }
+    ]
   },
   {
     "id": "decipher-security-podcast",
@@ -1920,9 +1929,9 @@
         "name": "Lindsey O’Donnell-Welch"
       }
     ],
-    "lastEpisodeDate": "2026-12-30T19:52:42.000Z",
+    "lastEpisodeDate": "2026-12-22T05:00:00.000Z",
     "firstEpisodeDate": "2018-08-01T19:00:00.000Z",
-    "episodeCount": 411,
+    "episodeCount": 410,
     "hasVideo": false,
     "isActive": true,
     "featured": false,
